@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    tools:context=".Rating">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        app:cardElevation="6dp"
+        app:cardCornerRadius="10dp"
+        app:cardBackgroundColor="@color/colorPrimary"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_centerHorizontal="true"
+                    android:visibility="visible"
+                    android:src="@drawable/top_stars">
+                </ImageView>
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/thanks_for_using_our_app"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textSize="18sp">
+
+                </TextView>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/please_rate_us_5_star"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textSize="18sp">
+                </TextView>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:gravity="center"
+                    android:id="@+id/stars"
+                    android:layout_height="wrap_content">
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:id="@+id/star_one"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/rating_star"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:id="@+id/star_two"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/rating_star"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:id="@+id/star_three"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/rating_star"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="18dp"
+                        android:id="@+id/star_four"
+                        app:srcCompat="@drawable/rating_star"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:id="@+id/star_five"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/rating_star"
+                        android:layout_height="35dp" />
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:visibility="gone"
+                    android:layout_marginBottom="30dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+
+                        app:srcCompat="@drawable/e_1"
+                        android:layout_marginLeft="18dp"
+
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/e_2"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/e_3"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/e_4"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/e_5"
+                        android:layout_height="35dp" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+
+    </androidx.cardview.widget.CardView>
+
+
+</FrameLayout>

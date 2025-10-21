@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nature Photo Frames and Editor</string>
+    <string name="subscribe_now">Langgan Sekarang</string>
+    <string name="your_subscription_is_auto_renewable_and_you_will_be_charged">Langganan anda adalah auto-renewable dan anda akan dikenakan caj</string>
+    <string name="at_each_billing_cycle_cancel_anytime">pada setiap kitaran bil. Batal pada bila-bila masa</string>
+    <string name="remind_me_later">Ingatkan Saya Kemudian</string>
+    <string name="unlimited_access">Akses Tanpa Had</string>
+    <string name="ad_free_content">Kandungan Bebas Iklan</string>
+    <string name="watermark_free_result">Hasil Bebas Watermark</string>
+    <string name="dual_faceswap">Pertukaran Wajah Dual</string>
+    <string name="f_swap">Pertukaran Wajah</string>
+    ```xml
+    <string name="face_swap_n_amp_nsingle_frames"><![CDATA[Tukar Wajah\n& \nBingkai Tunggal]]></string>
+    ```
+    <string name="choose_language">Pilih Bahasa</string>
+    <string name="face_swap_magic">Magik Pertukaran Wajah</string>
+    <string name="see_the_world_through_a_different_face">Lihat dunia melalui wajah yang berbeza</string>
+    <string name="let_nature_frame_your_beauty">Biarkan alam semula jadi menyerlahkan kecantikan anda</string>
+    <string name="blend_photo">Gabungkan Foto</string>
+    <string name="merge_memories_create_magic">Gabungkan kenangan, cipta keajaiban</string>
+    <string name="unlimited_faceswaps_and_frames">Pertukaran Wajah dan Bingkai Tanpa Had</string>
+    <string name="overall_app_no_ads_experience">Pengalaman Aplikasi Tanpa Iklan Keseluruhan</string>
+    <string name="faster_result_and_more_enhancement">Keputusan Lebih Pantas  Penambahbaikan</string>
+    <string name="export_avatar_into_high_resolution">Eksport Avatar ke Resolusi Tinggi</string>
+    <string name="Demo">Demo</string>
+    <string name="Gallery_permission_denied">Kebenaran galeri ditolak</string>
+    <string name="No_Internet_Connection">Tiada sambungan Internet</string>
+    <string name="deleted">dihapus</string>
+    <string name="Facebook_not_found">Facebook tidak dijumpai</string>
+    <string name="WhatsApp_not_found">WhatsApp tidak dijumpai</string>
+    <string name="Twitter">Twitter tidak dijumpai</string>
+    <string name="Instagram">Instagram tidak dijumpai</string>
+    <string name="Not_Supported">Tidak disokong</string>
+    <string name="Wallpaper_set_successfully">Wallpaper berjaya ditetapkan</string>
+    <string name="Failed_wallpaper">Gagal menetapkan wallpaper</string>
+    <string name="Failed_image">Gagal menyimpan imej</string>
+    <string name="No_imag">Tiada imej untuk disimpan</string>
+    <string name="Gallery_denied">Kebenaran galeri ditolak</string>
+    <string name="Please_select">Sila pilih imej</string>
+    <string name="Camera_permission">Kebenaran kamera ditolak</string>
+    <string name="Permission_denied">Kebenaran ditolak</string>
+    <string name="Please_select_image_first">Sila pilih imej dahulu</string>
+    <string name="Please_upload">Sila muat naik imej</string>
+    <string name="Upload_Another_Image">Muat naik imej lain</string>
+
+
+    <string name="onboarding_slide1_title">Tajuk 1</string>
+    <string name="onboarding_slide1_subtitle">Peramal Bayi Masa Depan</string>
+    <string name="onboarding_slide1_desc">Cipta bayi impian anda dalam beberapa saat!</string>
+
+    <string name="onboarding_slide2_title">Tajuk 2</string>
+    <string name="onboarding_slide2_subtitle">Sentuhan Alam Semula Jadi</string>
+    <string name="onboarding_slide2_desc">Imbas wajah anda, ketahui usia sebenar anda!</string>
+
+    <string name="onboarding_slide3_title">Tajuk 3</string>
+    <string name="onboarding_slide3_subtitle">Penukar Umur AI</string>
+    <string name="onboarding_slide3_desc">Lihat usia anda dalam beberapa saat!</string>
+
+    <string name="face_grouping">Pengelompokan Wajah</string>
+    <string name="only_upload_your_own_photos_or_authorizeda">Hanya muat naik foto anda sendiri atau yang dibenarkan</string>
+
+    <string name="please_grant_storage_access_to_faceswap_magic_go_to_settings_faceswap_magic_permissions_storage"><![CDATA[Sila benarkan akses storan kepada FaceSwap Magic. Pergi ke Tetapan > FaceSwap Magic > Kebenaran > Storan.]]></string>
+    <string name="oops_it_looks_like_we_don_t_have_permission_to_access_your_storage">Oops! Nampaknya kami tidak mempunyai kebenaran untuk mengakses storan anda</string>
+
+    <string name="grant_gallery_permission">Benarkan Akses Galeri</string>
+
+    <string name="please_grant_storage_access_to_ai_baby_maker_go_to_settings_faceswap_magic_permissions_storage"><![CDATA[Sila benarkan akses storan kepada AI Baby Maker. Pergi ke Tetapan > FaceSwap Magic > Kebenaran > Storan.]]></string>
+
+    <string name="upload_another_photo">Muat naik foto lain</string>
+    <string name="please_upload_an_image_with_a_face">Sila muat naik imej dengan wajah</string>
+    <string name="face_is_too_small">Wajah terlalu kecil</string>
+
+    <string name="please_upload_an_photo_with_a_clear_face_for_best_results_provide_a_close_up_with_a_close_face">Sila muat naik foto dengan wajah yang jelas.\nUntuk hasil terbaik, berikan foto jarak dekat dengan wajah yang jelas.</string>
+
+    <string name="more_people_in_image">Terlalu ramai orang dalam imej</string>
+    <string name="this_image_exceeds_the_limit_of_4_faces_please_upload_a_photo_with_4_people_or_fewer">Imej ini melebihi had 4 wajah.\nSila muat naik foto dengan 4 orang atau kurang.</string>
+
+    <string name="try_another_image">Cuba imej lain</string>
+
+    <string name="tip_find_the_image_that_best_captures_your_essence_select_one_image_to_swap_your_face">Petua: Cari imej yang paling menggambarkan diri anda.\nPilih satu imej untuk menukar wajah anda.</string>
+
+    <string name="face_detection_failed">Pengesanan wajah gagal</string>
+
+    <string name="app_name_new" translatable="false">Bingkai Foto Alam Semulajadi</string>
+    <string name="take_camera">Ambil daripada Kamera</string>
+    <string name="select_gallery">Pilih daripada Galeri</string>
+    <string name="new_picture">Gambar Baharu</string>
+    <string name="from_camera">Daripada Kamera anda</string>
+    <string name="select_option">Pilih Pilihan</string>
+    <string name="cancel">Batal</string>
+    <string name="permission_request">Permintaan kebenaran.</string>
+    <string name="permission_request_msg">Tanpa kebenaran apl tidak akan berfungsi dengan baik.</string>
+    <string name="no_internet">Semak sambungan Internet!</string>
+    <string name="authentication_failed">Pengesahan gagal.</string>
+    <string name="single_frame">Single Frames</string>
+    <string name="blend_frame">Blend Frames</string>
+    <string name="double_frame">Double Frames</string>
+    <string name="bullet_points" translatable="false">&#8226; Klik Pada Bingkai Untuk Menambah Imej.\n<br />
+                                  &#8226; Klik Dua Kali Untuk Mengganti Imej.\n<br />
+                                  &#8226; Seret imej ke keseluruhan jika tidak kelihatan sepenuhnya.<br />
+     </string>
+
+    <string name="exit_msg">Terima kasih kerana menggunakan apl kami.</string>
+    <string name="exit_msg_dis">Bagaimana pengalaman anda dengan \n Bingkai Foto Alam Semulajadi kami!.</string>
+    <string name="exit">Keluar</string>
+    <string name="rate_us">Nilai Kami</string>
+    <string name="double_frames">Double Frames</string>
+    <string name="album">Album</string>
+    <string name="share">Share</string>
+    <string name="save">Simpan</string>
+    <string name="text">Teks</string>
+    <string name="filters">Filter</string>
+    <string name="border">Border</string>
+    <string name="stickers">Pelekat</string>
+    <string name="frames">Bingkai</string>
+    <string name="add">Tambah</string>
+    <string name="creations">Creations</string>
+    <string name="more">Lagi</string>
+    <string name="check_our_more_applications_here">Semak lebih banyak aplikasi kami di sini</string>
+    <string name="please_encourage_us_by_giving_5_star_rating">Sila galakkan kami dengan memberikan penilaian 5 bintang</string>
+    <string name="blend_your_photos_in_the_frame">Campur foto anda dalam bingkai</string>
+    <string name="collection_of_your_creations">Koleksi ciptaan anda</string>
+    <string name="make_good_frames_with_your_photos">Buat bingkai yang bagus dengan foto anda</string>
+    <string name="language_settings">Tetapan Bahasa</string>
+    <string name="select_language">Pilih Bahasa</string>
+    <string name="enter_text">Masukkan Teks..</string>
+    <string name="style">Gaya :</string>
+    <string name="color">Warna :</string>
+    <string name="shadow">Shadow :</string>
+    <string name="update">KEMASKINI</string>
+    <string name="update_msg">Versi baharu tersedia. Kemas kini apl untuk mendapatkan lebih banyak ciri dan pembetulan pepijat.</string>
+    <string name="blend">Blend</string>
+    <string name="download_msg">Adakah anda pasti, anda mahu memuat turun ?</string>
+    <string name="require_attention">Muat turun Imej!</string>
+    <string name="require_change_image">Tukar Imej!</string>
+    <string name="facebook">Facebook</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="twitter">Twitter</string>
+    <string name="instagram">Instagram</string>
+    <string name="my_album">Album Saya</string>
+    <string name="my_creations">Album Saya</string>
+    <string name="no_imgaes">Tiada Imgaes untuk ditunjukkan</string>
+    <string name="downloading_frame">Memuat turun Bingkai</string>
+    <string name="change_image">Tukar Imej!</string>
+    <string name="change_img_msg">Jika anda ingin menukar imej anda, klik dua kali pada imej anda!</string>
+    <string name="change_msg">Adakah anda pasti, Adakah anda mahu menukar imej?</string>
+    <string name="ok">OK</string>
+
+    <string name="mark_text">Adakah anda pasti mahu menyimpan dengan tera air atau tiada tera air. Untuk mendapatkan tiada tera air, teruskan ke video ganjaran.</string>
+    <string name="mark_true">Mari</string>
+    <string name="mark_false">Tiada Tanda</string>
+    <string name="occasion_frames">Occasion Frames</string>
+    <string name="vertical">Creasi Lain</string>
+    <string name="horizontal">Penciptaan Alam Semulajadi</string>
+
+    <string name="photo_mixer">Photo Mixer</string>
+    <string name="mix_your_photos_with_your_background">Campur foto anda dengan latar belakang anda</string>
+    <string name="blend_frames">Blend Frames</string>
+    <string name="photo_blend">Photo Blend</string>
+    <string name="start_mixing">Mulakan Campuran</string>
+    <string name="photo_collage">Foto Collage</string>
+    <string name="make_amazing_photos_with_college">Buat Foto yang menakjubkan dengan kolej.</string>
+    <string name="our_apps">Apl Kami</string>
+    <string name="explore_more_apps_form_us">Teroka lebih banyak apl daripada kami.</string>
+    <string name="add_foreground">Tambah Latar Depan</string>
+    <string name="add_background">Tambah Latar Belakang</string>
+    <string name="back">Kembali</string>
+    <string name="fore">Fore</string>
+    <string name="single_photo_frame">Single Photo Frames</string>
+    <string name="blend_photo_frame">Blend Photo Frames</string>
+    <string name="double_photo_frame">Double Photo Frames</string>
+    <string name="trending">Trending</string>
+    <string name="mountain">Gunung</string>
+    <string name="cake">Kek</string>
+    <string name="bike">Bike</string>
+    <string name="cup">Cup</string>
+    <string name="village">Kampung</string>
+    <string name="beach">Pantai</string>
+    <string name="hoarding">Hoarding</string>
+    <string name="waterfall">Air terjun</string>
+    <string name="wild">Liar</string>
+    <string name="romantic">Romantik</string>
+    <string name="garden">Taman</string>
+    <string name="hor_frames">Bingkai Mendatar</string>
+    <string name="ver_frames">Bingkai Menegak</string>
+    <string name="add_new">Tambah</string>
+    <string name="swap">Tukar</string>
+    <string name="delete">Padam</string>
+    <string name="fill">Isi</string>
+    <string name="inside">Inside</string>
+    <string name="horizontal_b">mendatar</string>
+    <string name="vertical_b">Menegak</string>
+    <string name="zoom_in">Zum Masuk</string>
+    <string name="zoom_out">Zum Keluar</string>
+    <string name="select_a_grid_to_edit">Pilih grid untuk diedit.</string>
+    <string name="select_another_grid_to_swap">Pilih grid lain untuk ditukar!</string>
+    <string name="right">Kanan</string>
+    <string name="up">Up</string>
+    <string name="down">Down</string>
+    <string name="left">Kiri</string>
+    <string name="layout">Layout</string>
+    <string name="blur">Blur</string>
+    <string name="background">Latar belakang</string>
+    <string name="space">Space</string>
+    <string name="ratio">Nisbah</string>
+    <string name="text_c">Teks</string>
+    <string name="filter">Filter</string>
+    <string name="corner">Corner</string>
+    <string name="space_sp">Space</string>
+    <string name="size_sp">Saiz</string>
+    <string name="save_cimg">Adakah anda ingin menyimpan imej ?</string>
+    <string name="no">Tidak</string>
+    <string name="cancel_ne">Batal</string>
+    <string name="yes">Ya</string>
+    <string name="saving_img">Menyimpan imej...</string>
+    <string name="please_rate_us_5_star">Sila Nilaikan Kami 5 Bintang</string>
+    <string name="choose_an_action">Pilih Tindakan</string>
+    <string name="share_beautiful_fram">Kongsi Bingkai Foto Cantik Anda</string>
+    <string name="try_now">Cuba Sekarang</string>
+    <string name="home">Home</string>
+    <string name="loading_ad">Memuatkan AD . . .</string>
+    <string name="loading">Memuatkan...</string>
+    <string name="let_s_start">Mari Mulakan</string>
+    <string name="blend_your_photos_nin_frames">Campur foto anda \nin bingkai</string>
+    <string name="make_beautiful_single_nphoto_frames">Buat single \nbingkai foto</string> yang cantik
+    <string name="make_beautiful_double_nphoto_frames">Buat double \nbingkai foto</string> yang cantik
+    <string name="please_select_photo_with_nhuman_faces">Sila pilih foto dengan \nwajah manusia</string>
+    <string name="single_frame_categories">Kategori Bingkai Tunggal</string>
+    <string name="double_frame_categories">Kategori Bingkai Berganda</string>
+    <string name="photo_blend_categories">Kategori Campuran Foto</string>
+    <string name="explore_more_apps_from_us">Teroka lebih banyak apl daripada kami</string>
+    <string name="preview">Pratonton</string>
+    <string name="the_transparency_will_be_off_once_the_image_identified_adjusted">Ketelusan akan dimatikan sebaik sahaja imej dikenal pasti/Dilaraskan</string>
+    <string name="no_creations_to_show">Tiada ciptaan untuk ditunjukkan</string>
+    <string name="languages">Bahasa</string>
+    <string name="nature_photo_editor_side">Alam Semulajadi\n Editor Foto</string>
+    <string name="nature_photo_editor_head">Editor Foto Alam Semulajadi</string>
+    <string name="frame_categories">Kategori Bingkai</string>
+    <string name="single_frame_frames">Tunggal\nBingkai</string>
+    <string name="double_frame_frames">Berganda\nBingkai</string>
+    <string name="blend_frame_frames">Adun\nBingkai</string>
+    <string name="see_all">Lihat semua</string>
+    <string name="font_new">fon</string>
+    <string name="shadow_new">Bayang-bayang</string>
+    <string name="color_new">Warna</string>
+    <string name="nter_text">Masukkan Teks</string>
+
+    <string name="add_image">Tambah Imej</string>
+    <string name="saved_succesfully_album">Berjaya disimpan dalam Album</string>
+    <string name="try_again">Cuba lagi</string>
+
+    <string name="try_demo_images">Cuba Imej Demo</string>
+    <string name="choose_image_from">Pilih imej daripada</string>
+    <string name="camera">Kamera</string>
+    <string name="gallery">Galeri</string>
+    <string name="are_you_sure_want_to_cancel">Adakah anda pasti mahu membatalkan?</string>
+    <string name="s">Ya</string>
+    <string name="n">Tidak</string>
+    <string name="_2d_cartoon">Kartun 3D</string>
+    <string name="caricature">Karikatur</string>
+    <string name="arcane">Arcane</string>
+    <string name="pixar">Pixar</string>
+    <string name="comic">Komik</string>
+    <string name="illustration">Illustration</string>
+    <string name="hello">Hello</string>
+    <string name="inconvenience_acknowledged">Kesulitan diakui</string>
+    <string name="sorry_for_the_inconvenience_please_try_again_later">Maaf atas kesulitan ini. Sila cuba lagi kemudian.</string>
+    <string name="got_it">Faham</string>
+    <string name="choose_a_clear_photo">Pilih foto yang jelas</string>
+    <string name="noface_warning">Sila muat naik foto yang jelas dengan wajah manusia</string>
+    <string name="applying_filter_to_you_image">Memohon Penapis pada Imej anda</string>
+    <string name="preparing_your_toonify_image">Menyediakan imej toonify anda</string>
+    <string name="loading_ad_please_wait">Memuatkan IKLAN Sila Tunggu</string>
+    <string name="before">Sebelum</string>
+    <string name="after">After</string>
+    <string name="share_image">Kongsi Imej</string>
+    <string name="remove_watermark">Alih keluar Tera Air</string>
+    <string name="watch_ad_to_remove_watermark">Tonton video untuk mengalih keluar Tera Air</string>
+    <string name="remove_watermarkk">Alih keluar Tera Air</string>
+    <string name="cart">Bingkai kartun</string>
+    <string name="cartoon_types">Jenis Kartun</string>
+    <string name="toonify_yourself">Toonify Yourself</string>
+    <string name="make_cartoon">Buat watak kartun anda sendiri</string>
+    <string name="arcane_card">Arcane</string>
+    <string name="caricature_card">Karikatur</string>
+    <string name="pixar_card">Pixar</string>
+    <string name="illustration_card">Illustration</string>
+    <string name="comic_card">Komik</string>
+    <string name="cartoon_card">Kartun 3D</string>
+    <string name="set_frame">Tetapkan Bingkai</string>
+    <string name="cartoonizer_limits_reached">Had kartunizer telah dicapai</string>
+    <string name="request_msg">Pada masa ini, saya terlibat dengan permintaan yang berterusan, Cuba selepas beberapa ketika</string>
+    <string name="choose_frame_type">Pilih Jenis Bingkai</string>
+    <string name="ai_cartoon">Ciri AI</string>
+    <string name="your_changes_will_be_lost">Perubahan anda akan hilang</string>
+    <string name="do_you_want_to_exit">Adakah anda mahu keluar?</string>
+    <string name="done_erase">selesai</string>
+    <string name="zoom_erase">Zum Imej</string>
+    <string name="eraser_erase">Pemadam</string>
+    <string name="erase_background">Padam Latar Belakang</string>
+    <string name="remg_background">Mengalih keluar Latar Belakang</string>
+    <string name="next">Seterusnya</string>
+    <string name="try_another">Cuba yang lain</string>
+    <string name="creations_my">ciptaan saya</string>
+    <string name="upgrade_to">Naik taraf kepada</string>
+    <string name="week_new">Setiap minggu</string>
+    <string name="week">/Minggu</string>
+    <string name="year_new">setiap tahun</string>
+    <string name="new_1799_00_year">₹1799.00/Tahun</string>
+    <string name="_3_days_free_trial">7 Hari Percubaan Percuma</string>
+    <string name="most_popular">Paling popular</string>
+    <string name="renews_automatically_cancle_anytime">Diperbaharui secara automatik. Batalkan bila-bila masa</string>
+    <string name="terms_of_use">Syarat penggunaan</string>
+    <string name="restore">Pulihkan</string>
+    <string name="iap_continue">teruskan</string>
+    <string name="no_purchases_found">Tiada Pembelian Ditemui</string>
+    <string name="you_have_not_made_any">Anda belum membuat apa-apa</string>
+    <string name="subcriptions_yet">Langganan lagi.</string>
+    <string name="year">/Tahun</string>
+    <string name="ai_enhancer">Penambah AI</string>
+    <string name="choose_sticker">Pilih Pelekat</string>
+    <string name="done">Selesai</string>
+    <string name="save_image">Menyimpan Imej</string>
+    <string name="warning">Amaran!</string>
+    <string name="changes_will_lost_if_you_go_back">Perubahan akan hilang, jika anda kembali</string>
+    <string name="enhancer_card">Penambah</string>
+    <string name="you_ve_hit_your_daily_limit">Aduh! nampaknya anda telah sampai</string>
+    <string name="your_limit">had penggunaan harian anda</string>
+    <string name="upgrade_topreme">Naik taraf kepada Premium untuk Akses Tanpa Had</string>
+    <string name="go_photo_frames_pro">Pergi Photo Frames Pro</string>
+    <string name="backgrounds">Latar belakang</string>
+    <string name="select_backgrounds">Latar Belakang Terpilih</string>
+    <string name="take_a_picture">Ambil gambar</string>
+    <string name="choose_from_gallery">Pilih daripada galeri</string>
+    <string name="congratulation">tahniah</string>
+    <string name="your_pic_saved_sucessfully">Gambar anda disimpan \ndengan jayanya</string>
+    <string name="set_as_wallpaper">Ditetapkan sebagai\nKertas dinding</string>
+    <string name="change">Ubah</string>
+    <string name="pro">Pro</string>
+    <string name="crop">Potong</string>
+    <string name="server_unavailable">Aduh! Sesuatu telah berlaku.</string>
+    <string name="face_swap">Faceswap</string>
+    <string name="try_this">Cuba ini</string>
+    <string name="try_this_style">Try this style</string>
+    <string name="add_your_photo">Tambahkan foto anda</string>
+    <string name="your_image">Imej Anda</string>
+    <string name="style_you_picked">Gaya yang anda pilih</string>
+    <string name="replace_image">Gantikan imej</string>
+    <string name="generate_your_avatar">Hasilkan avatar anda</string>
+    <string name="processing">Memproses</string>
+    <string name="your_artwork_being_generated">Karya seni anda sedang dihasilkan...</string>
+    <string name="result">Hasilnya</string>
+    <string name="save_to_gallery">Simpan ke galeri</string>
+    <string name="saved_image">Imej Disimpan</string>
+    <string name="share_on_social_media">Kongsi di media sosial</string>
+    <string name="image_will_not_save_ru_back">Imej tidak akan disimpan \n Adakah anda pasti untuk kembali?</string>
+    <string name="no_face_found">Tiada muka ditemui</string>
+    <string name="please_select_image_with_one_face">Sila pilih Imej dengan satu muka</string>
+    <string name="more_than_one_face">Lebih daripada satu muka dalam Imej</string>
+    <string name="no_internet_connection">Tiada sambungan internet</string>
+    <string name="you_re_offline_n_internet_is_off_turn_on_your_internet_to_continue">Anda di luar talian\di Internet dimatikan - hidupkan Internet anda untuk meneruskan.</string>
+    <string name="open_settings">Buka Tetapan</string>
+    <string name="upload_photo_example">Muat naik contoh foto</string>
+    <string name="the_best_photo_upload">Peluang terbaik untuk mencapai hasil yang optimum ialah \n dengan memuat naik foto terbaik</string>
+    <string name="good_photo_example">Contoh Foto yang Baik</string>
+    <string name="bad_photo_example">Contoh Foto Buruk</string>
+    <string name="watch_ad_for_enhance">Tonton video untuk meningkatkan foto</string>
+    <string name="enhance_photo">Tingkatkan foto</string>
+    <string name="language">Bahasa</string>
+    <string name="upload_your_image">Muat naik imej anda</string>
+    <string name="with_enhance">Dengan meningkatkan</string>
+    <string name="without_enhance">Tanpa peningkatan</string>
+    <string name="tutSub1" >Face Swap AI menambah kelainan aneh pada keindahan alam semula jadi yang tenang.</string>
+    <string name="tutSub2" >Bingkai kenangan anda dengan warna-warna luar yang hebat.</string>
+    <string name="tutSub3" >Di mana foto anda menjadi satu dengan keindahan alam semula jadi.</string>
+    <string name="photo_frame_saved">Bingkai Foto Disimpan</string>
+    <string name="running_face_detection">Menjalankan Pengesanan Wajah...</string>
+    <string name="download_hd">Muat turun HD</string>
+    <string name="standard_download">Muat Turun Standard</string>
+    <string name="notification_1">Ubah rupa, tulis semula cerita anda. Wajah baru, peluang baru!</string>
+    <string name="notification_2">Padam yang biasa, peluk yang luar biasa – tukar wajah, sebarkan senyuman!</string>
+    <string name="notification_3">Buka dunia wajah – di mana setiap pertukaran menceritakan kisah baru.</string>
+    <string name="notification_4">Hidupkan semula realiti dengan sentuhan mudah – wajah baru, pengembaraan tanpa henti!</string>
+    <string name="notification_5">Dua bingkai, dua wajah – redefinisi realiti dengan setiap sentuhan!</string>
+    <string name="notification_6">Dua wajah, satu ketika – dua kali bingkai, dua kali kegembiraan!</string>
+    <string name="notification_7">Gabung dan muncul – di mana wajah berbaur menjadi arca ekspresi!</string>
+    <string name="notification_8">Di alam wajah, jadilah tuan cerita pertukaran anda sendiri</string>
+    <string name="notification_9">Wajah berpaduan, ekspresi seiring – selamat datang ke revolusi bingkai tunggal!</string>
+    <string name="click_to_open">Klik untuk buka</string>
+    <string name="go_premium">Pergi Premium</string>
+    <string name="faceIssue">Imej Tidak Dikenalpasti</string>
+    <string name="faceIssue_two">Sila pilih Imej dengan muka yang betul</string>
+    <string name="unlicenced_copy_detected">Salinan Tidak Berlesen Dikesan</string>
+    <string name="the_copy_of_the">Salinan Bingkai Foto Alam semula jadi tidak berlesen</string>
+    <string name="please_visit_playstore">Sila lawat kedai main dan muat turun salinan yang berlesen</string>
+    <string name="go_play_store">Pergi ke kedai main</string>
+    <string name="trending_frames">Bingkai Trending</string>
+    <string name="daily_limit_reached">Daily Linit Reached</string>
+    <string name="daily_limit_reached_new">Had harian dicapai</string>
+    <string name="you_ve_hit_your_daily_limit_new">Anda telah mencapai had harian anda</string>
+    <string name="erveryday_you_can_generate">Anda boleh menghasilkan imej secara harian. Naik taraf ke Pro untuk akses tanpa had.</string>
+    <string name="get_nature_photo_editor_pro">Dapatkan Nature Photo Editor Pro</string>
+    <string name="please_give_us_some_feedback">Sila berikan kami beberapa maklum balas</string>
+    <string name="best_we_can_get">Yang terbaik yang kami boleh dapatkan</string>
+    <string name="no_thanks">Tidak, Terima kasih</string>
+    <string name="get_pro">Dapatkan Pro</string>
+    <string name="processing_notify">please wait we are processing you image and we will notify you</string>
+    <string name="processing_completed">Pemprosesan Selesai</string>
+    <string name="are_you_sure_see_your_pic">Adakah anda berminat untuk melihat representasi diri anda?</string>
+    <string name="image_is_processing">Pemprosesan imej sedang berjalan. Anda boleh menunggu atau pilih notifikasi.</string>
+    <string name="wait">Tunggu</string>
+    <string name="notify">Beritahu</string>
+    <string name="instantly_swap_faces_for_endless_laugh">Tukar wajah secara langsung untuk \ngelak tanpa henti! Faceswap, \nrekanan keseronokan anda</string>
+    <string name="single_frame_frames_main">Bingkai Tunggal</string>
+    <string name="elevate_your_photos_with_dual_frames">Meningkatkan Foto Anda Dengan \nBingkai Dual</string>
+    <string name="blend_your_photos_with_backgrounds">Campur Foto Anda Dengan \nLatar Belakang</string>
+    <string name="face_swap_new">Tukar Wajah</string>
+    <string name="multiple">Pelbagai</string>
+    <string name="please_wait">Sila tunggu...</string>
+    <string name="transform_your_saved_images">Transformasi gambar yang anda simpan \nke dalam galeri inspirasi yang disusun dengan rapi.</string>
+    <string name="my_creations_new">Ciptaan Saya</string>
+    <string name="multiple_faces">Pelbagai wajah</string>
+    <string name="continue_new">Teruskan</string>
+    <string name="select_image">Pilih Gambar</string>
+    <string name="do_you_want_really_exit">Adakah anda benar-benar mahu keluar dari aplikasi kami?\n</string>
+    <string name="go_back">Pergi Kembali</string>
+    <string name="ai_frames">Bingkai AI</string>
+    <string name="dual_ai_frames">Bingkai Dua AI</string>
+    <string name="transform_memories">Transformasi saat dengan \nBingkai Dua AI.</string>
+    <string name="thanks_for_using_our_app">Terima kasih kerana menggunakan aplikasi kami</string>
+    <string name="selected_frame">Frame Dipilih</string>
+    <string name="select_category">Pilih Kategori</string>
+    <string name="effortlessly_enhance">Meningkatkan bingkai gambar individu dengan alat penyuntingan presisi dengan mudah.</string>
+    <string name="effortlessly_two">Mengedit dua bingkai gambar secara serentak untuk peningkatan yang diselaraskan.</string>
+    <string name="individual_moment">Momen Individu</string>
+    <string name="dual_frames">Bingkai Berkembar</string>
+    <string name="try_premium">Cuba Premium</string>
+    <string name="single">Tunggal</string>
+    <string name="doublessss">Dwibahasa</string>
+    <string name="are_you_sure_want_to_exit">Adakah anda pasti mahu keluar?</string>
+    <string name="close">Tutup</string>
+    <string name="confirm_delete">Sahkan Padam...</string>
+    <string name="are_sure_delete_image">Adakah anda pasti ingin memadamkan imej dari album</string>
+    <string name="wellcome_to_gateway">Selamat datang ke Pintu Gerbang</string>
+    <string name="faceswap_ai_ads">Face Swap Ai menambah sentuhan riang ke \nkeindahan semula jadi yang tenang</string>
+    <string name="unleash_your_imagination">Lepaskan imaginasi anda</string>
+    <string name="frame_your_memories">"Abadikan memori anda dengan warna \nhubungan semula jadi"</string>
+    <string name="tailor_your_ai">Sesuaikan pengalaman AI anda</string>
+    <string name="where_your_photos">Di mana foto anda bersatu dengan \nkeindahan alam semula jadi</string>
+    <string name="Single_Face_Swap_Frames">Tukar Wajah Tunggal &amp; \n Bingkai</string>
+    <string name="Double_Face_Swap_Frames">Tukar Dua Wajah &amp; \nBingkai</string>
+    <string name="Blend_Photo_Frames">Gabung Foto\nBingkai</string>
+    <string name="Creations">Kreasi</string>
+    <string name="Pro">Pro</string>
+    <string name="Choose_photo">Pilih foto</string>
+    <string name="Recently_Used">Baru-baru ini digunakan</string>
+    <string name="Camera_Roll">Roll Kamera</string>
+    <string name="Background">Latar belakang</string>
+
+
+    <string-array name="lang_arr">
+        <item>English</item>
+        <item>Français</item>
+        <item>Español</item>
+        <item>Deutsch</item>
+        <item>Gaeilge</item>
+        <item>Brasil</item>
+        <item>हिंदी</item>
+        <item>తెలుగు</item>
+        <item>اردو</item>
+        <item>বাংলা</item>
+        <item>عربي</item>
+        <item>नेपाली</item>
+        <item>Melayu</item>
+        <item>italiana</item>
+        <item>मराठी</item>
+        <item>தமிழ்</item>
+        <item>ગુજરાતી</item>
+        <item>ಕನ್ನಡ</item>
+        <item>മലയാളം</item>
+        <item>ଓଡିଆ</item>
+    </string-array>
+</resources>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="20dp"
+    android:layout_marginEnd="20dp"
+    tools:context=".Rating">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_marginBottom="20dp"
+        app:cardElevation="6dp"
+        app:cardCornerRadius="10dp"
+        android:layout_marginTop="20dp"
+        app:cardBackgroundColor="@color/colorPrimary"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/cancel_new"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:src="@drawable/close_new"></ImageView>
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_centerHorizontal="true"
+                    android:src="@drawable/top_stars">
+                </ImageView>
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/please_give_us_some_feedback"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textSize="18sp">
+                </TextView>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:gravity="center"
+                    android:id="@+id/stars"
+                    android:layout_height="wrap_content">
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:id="@+id/star_one"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/rating_star"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:id="@+id/star_two"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/rating_star"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:id="@+id/star_three"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/rating_star"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="18dp"
+                        android:id="@+id/star_four"
+                        app:srcCompat="@drawable/rating_star"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:id="@+id/star_five"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/rating_star"
+                        android:layout_height="35dp" />
+
+                </LinearLayout>
+                <!-- <RelativeLayout
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"
+                     android:gravity="center_vertical"
+                     android:orientation="horizontal">
+                     <TextView
+                         android:layout_width="wrap_content"
+                         android:layout_height="wrap_content"
+                         android:text="@string/best_we_can_get"
+                         android:id="@+id/for_design"
+
+                         android:textSize="16sp"
+                         android:layout_marginTop="10dp"
+                         android:layout_marginLeft="50dp"
+                         android:textColor="@color/selected_star">
+                     </TextView>
+                     <ImageView
+                         android:layout_width="50dp"
+                         android:layout_height="50dp"
+                         android:layout_marginLeft="10dp"
+                         android:layout_toRightOf="@+id/for_design"
+
+
+                         android:src="@drawable/best_five_star">
+                     </ImageView>
+
+                 </RelativeLayout>
+                 <TextView
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"
+                     android:text="@string/rate_us"
+                     android:id="@+id/rate_us_text"
+                     android:background="@drawable/ic_gradient_with_corner_radius"
+                     android:textColor="@color/white"
+                     android:textSize="16sp"
+                     android:layout_marginTop="10dp"
+                     android:paddingBottom="10dp"
+                     android:paddingTop="10dp"
+                     android:paddingRight="50dp"
+                     android:paddingLeft="50dp">
+                 </TextView>-->
+                <!-- <RelativeLayout
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content"
+                    >
+
+                     <TextView
+                         android:id="@+id/exit_msg"
+                         android:layout_width="match_parent"
+                         android:layout_height="wrap_content"
+                         android:textSize="16sp"
+                         android:textAlignment="center"
+                         android:layout_toLeftOf="@+id/cancel"
+                         android:layout_marginTop="10dp"
+                         android:textColor="@color/white"
+                         android:textStyle="bold"
+                         android:text="@string/exit_msg_dis"/>
+                     <ImageView
+                         android:layout_width="20dp"
+                         android:layout_height="20dp"
+                         android:layout_alignParentRight="true"
+                         android:layout_marginTop="10dp"
+                         android:layout_marginRight="10dp"
+                         android:id="@+id/cancel"
+                         android:src="@drawable/close_new"></ImageView>
+
+
+                 </RelativeLayout>-->
+
+                <!-- <TextView
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"
+                     android:id="@+id/cancel"
+                     android:text="@string/no_thanks"
+                     android:textColor="@color/white"
+                     android:layout_marginTop="20dp"
+                     android:paddingTop="10dp"
+                     android:paddingBottom="10dp"
+                     android:paddingLeft="50dp"
+                     android:paddingRight="50dp"
+                     android:layout_marginBottom="5dp"
+                     android:textSize="16sp">
+                 </TextView>-->
+                <!-- <View
+                     android:layout_width="match_parent"
+                     android:layout_height="1dp"
+                     android:background="@color/white_smoke"
+                     android:layout_marginTop="10dp"
+
+                     >
+                 </View>-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:visibility="gone"
+                    android:layout_marginBottom="30dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+
+                        app:srcCompat="@drawable/e_1"
+                        android:layout_marginLeft="18dp"
+
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/e_2"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/e_3"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/e_4"
+                        android:layout_height="35dp" />
+                    <ImageView
+                        android:layout_width="35dp"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="18dp"
+                        app:srcCompat="@drawable/e_5"
+                        android:layout_height="35dp" />
+
+                </LinearLayout>
+
+                <!--  <Button
+                      android:layout_width="150dp"
+                      android:layout_height="40dp"
+                      android:textAlignment="center"
+                      android:text="SUBMIT"
+                      android:visibility="gone"
+                      android:id="@+id/submit"
+                      android:textColor="@color/white"
+                      android:layout_marginTop="20dp"
+                      android:layout_marginBottom="10dp"
+                      android:elevation="6dp"
+                      android:background="@drawable/brect1"/>-->
+                <!-- <Button
+                     android:layout_width="150dp"
+                     android:layout_height="40dp"
+                     android:textAlignment="center"
+                     android:text="@string/cancel"
+                     android:id="@+id/cancel"
+                     android:textColor="@color/white"
+                     android:layout_marginBottom="20dp"
+                     android:elevation="6dp"
+                     android:background="@drawable/green_round"/>-->
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+
+    </androidx.cardview.widget.CardView>
+
+
+</FrameLayout>

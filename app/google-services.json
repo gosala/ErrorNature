@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "946665451218",
+    "firebase_url": "https://nature-photo-frames-7a460.firebaseio.com",
+    "project_id": "nature-photo-frames-7a460",
+    "storage_bucket": "nature-photo-frames-7a460.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946665451218:android:b23715ef66b8caecaa070b",
+        "android_client_info": {
+          "package_name": "com.vihas.naturephotoeditor.nature.photo.frames.editor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "946665451218-nmrh1mm48515asejib5r0scd1fi98mbt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0UcbCvi_xsbcZkJAxgmGvcvKURy3FwfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "946665451218-nmrh1mm48515asejib5r0scd1fi98mbt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

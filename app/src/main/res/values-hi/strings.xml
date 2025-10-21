@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nature Photo Frames and Editor</string>
+    <string name="add">जोड़ना</string>
+    <string name="subscribe_now">अब सब्सक्राइब करें</string>
+    <string name="your_subscription_is_auto_renewable_and_you_will_be_charged">आपकी सदस्यता स्वचालित रूप से नवीनीकृत होगी और आपको शुल्क लिया जाएगा</string>
+    <string name="at_each_billing_cycle_cancel_anytime">प्रत्येक बिलिंग चक्र में। किसी भी समय रद्द करें</string>
+    <string name="remind_me_later">मुझे बाद में याद दिलाएं</string>
+    <string name="unlimited_access">असीमित एक्सेस</string>
+    <string name="ad_free_content">विज्ञापन मुक्त सामग्री</string>
+    <string name="watermark_free_result">वॉटरमार्क मुक्त परिणाम</string>
+    <string name="dual_faceswap">डुअल फेस स्वैप</string>
+    <string name="f_swap">फेस स्वैप</string>
+    <string name="choose_language">भाषा चुनें</string>
+    <string name="face_swap_magic">चेहरे की अदला-बदली का जादू</string>
+    <string name="see_the_world_through_a_different_face">दूसरे चेहरे से दुनिया को देखें</string>
+    <string name="let_nature_frame_your_beauty">प्रकृति को आपकी सुंदरता का फ्रेम बनने दें।</string>
+    <string name="blend_photo">फोटो मिलाएं</string>
+    <string name="merge_memories_create_magic">यादों को मिलाएं, जादू बनाएं।</string>
+    <string name="unlimited_faceswaps_and_frames">अनलिमिटेड फेसस्वैप्स और फ्रेम्स</string>
+    <string name="overall_app_no_ads_experience">एप में बिना विज्ञापन का अनुभव</string>
+    <string name="faster_result_and_more_enhancement">तेजी से परिणाम और अधिक सुधार</string>
+    <string name="export_avatar_into_high_resolution">अवतार को उच्च रिज़ॉल्यूशन में निर्यात करें</string>
+    <string name="Demo">डेमो</string>
+    <string name="Gallery_permission_denied">गैलरी अनुमति अस्वीकारित</string>
+    <string name="No_Internet_Connection">इंटरनेट कनेक्शन नहीं है</string>
+    <string name="deleted">हटाया गया</string>
+    <string name="Facebook_not_found">फेसबुक नहीं मिला</string>
+    <string name="WhatsApp_not_found">व्हाट्सएप नहीं मिला</string>
+    <string name="Twitter">ट्विटर नहीं मिला</string>
+    <string name="Instagram">इंस्टाग्राम नहीं मिला</string>
+    <string name="Not_Supported">समर्थित नहीं है</string>
+    <string name="Wallpaper_set_successfully">वॉलपेपर सफलतापूर्वक सेट हुआ</string>
+    <string name="Failed_wallpaper">वॉलपेपर सेट करने में विफल</string>
+    <string name="Failed_image">छवि सहेजने में विफल</string>
+    <string name="No_imag">सहेजने के लिए कोई छवि नहीं</string>
+    <string name="Gallery_denied">गैलरी अनुमति अस्वीकारित</string>
+    <string name="Please_select">कृपया एक छवि चुनें</string>
+    <string name="Camera_permission">कैमरा अनुमति अस्वीकारित</string>
+    <string name="Permission_denied">अनुमति अस्वीकारित</string>
+    <string name="Please_select_image_first">कृपया पहले एक छवि चुनें</string>
+    <string name="Please_upload">कृपया छवि अपलोड करें</string>
+    <string name="Upload_Another_Image">एक और छवि अपलोड करें</string>
+
+    <string name="onboarding_slide1_title">शीर्षक 1</string>
+    <string name="onboarding_slide1_subtitle">भविष्य के बच्चे की भविष्यवाणी</string>
+    <string name="onboarding_slide1_desc">सिर्फ कुछ सेकंड्स में अपने सपनों का बच्चा बनाएं!</string>
+
+    <string name="onboarding_slide2_title">शीर्षक 2</string>
+    <string name="onboarding_slide2_subtitle">प्राकृतिक माहौल</string>
+    <string name="onboarding_slide2_desc">चेहरे का स्कैन आपकी असली उम्र बताएगा!</string>
+
+    <string name="onboarding_slide3_title">शीर्षक 3</string>
+    <string name="onboarding_slide3_subtitle">एआई उम्र परिवर्तक</string>
+    <string name="onboarding_slide3_desc">देखें कैसे कुछ सेकंड्स में आप बूढ़े हो जाते हैं!</string>
+
+    <string name="face_grouping">चेहरे का समूह बनाना</string>
+    <string name="only_upload_your_own_photos_or_authorizeda">केवल अपनी या स्वीकृत तस्वीरें ही अपलोड करें</string>
+
+    <string name="please_grant_storage_access_to_faceswap_magic_go_to_settings_faceswap_magic_permissions_storage"><![CDATA[कृपया FaceSwap Magic को स्टोरेज एक्सेस दें। जाएं Settings > FaceSwap Magic > Permissions > Storage.]]></string>
+
+    <string name="oops_it_looks_like_we_don_t_have_permission_to_access_your_storage">उफ़! हमें आपके स्टोरेज तक पहुंचने की अनुमति नहीं है</string>
+    <string name="grant_gallery_permission">गैलरी अनुमति दें</string>
+
+    <string name="please_grant_storage_access_to_ai_baby_maker_go_to_settings_faceswap_magic_permissions_storage"><![CDATA[कृपया AI Baby Maker को स्टोरेज एक्सेस दें। जाएं Settings > FaceSwap Magic > Permissions > Storage.]]></string>
+
+    <string name="upload_another_photo">एक और फोटो अपलोड करें</string>
+    <string name="please_upload_an_image_with_a_face">कृपया एक ऐसा चित्र अपलोड करें जिसमें चेहरा हो</string>
+    <string name="face_is_too_small">चेहरा बहुत छोटा है</string>
+
+    <string name="please_upload_an_photo_with_a_clear_face_for_best_results_provide_a_close_up_with_a_close_face">कृपया एक स्पष्ट चेहरे वाला फोटो अपलोड करें।\nसर्वोत्तम परिणाम के लिए, क्लोज़-अप फोटो दें जिसमें चेहरा पास से दिखे।</string>
+
+    <string name="more_people_in_image">फोटो में अधिक लोग हैं</string>
+    <string name="this_image_exceeds_the_limit_of_4_faces_please_upload_a_photo_with_4_people_or_fewer">इस फोटो में 4 से अधिक चेहरे हैं\nकृपया 4 या उससे कम लोगों वाला फोटो अपलोड करें।</string>
+
+    <string name="try_another_image">दूसरी फोटो आज़माएं</string>
+    <string name="tip_find_the_image_that_best_captures_your_essence_select_one_image_to_swap_your_face">टिप : ऐसी फोटो चुनें जो आपकी पहचान को सबसे अच्छे से दिखाए\nचेहरे की अदला-बदली के लिए एक फोटो चुनें</string>
+
+    <string name="face_detection_failed">चेहरा पहचानने में विफल</string>
+
+    <string name="album">एल्बम</string>
+    <string name="blend_frame">ब्लेंड फ्रेम्स</string>
+    <string name="blend_your_photos_in_the_frame">फ्रेम में अपनी तस्वीरों को ब्लेंड करें</string>
+    <string name="border">सीमा</string>
+    <string name="check_our_more_applications_here">हमारे और अधिक एप्लिकेशन यहां देखें</string>
+    <string name="collection_of_your_creations">अपनी रचनाओं का संग्रह</string>
+    <string name="creations">सृष्टि</string>
+    <string name="face_swap_n_amp_nsingle_frames"><![CDATA[चेहरा बदलें\n& \nएकल फ्रेम्स]]></string>
+
+    <string name="double_frame">डबल फ्रेम्स</string>
+    <string name="double_frames">डबल फ्रेम्स</string>
+    <string name="exit">बाहर जाएं</string>
+    <string name="exit_msg">हमारे एप्लिकेशन का उपयोग करने के लिए धन्यवाद।</string>
+    <string name="exit_msg_dis">आपका अनुभव हमारे साथ कैसा रहा प्रकृति फोटो फ्रेम्स !.</string>
+    <string name="filters">फिल्टर</string>
+    <string name="frames">फ्रेम्स</string>
+    <string name="make_good_frames_with_your_photos">अपनी तस्वीरों के साथ अच्छे फ्रेम बनाएं</string>
+    <string name="more">अधिक</string>
+    <string name="ok">ठीक</string>
+    <string name="please_encourage_us_by_giving_5_star_rating">कृपया हमें 5 स्टार रेटिंग देकर प्रोत्साहित करें</string>
+    <string name="rate_us">हमें रेटिंग दें</string>
+    <string name="save">सहेजें</string>
+    <string name="share">शेयर</string>
+    <string name="single_frame">एकल फ्रेम</string>
+    <string name="stickers">स्टिकर</string>
+    <string name="text">टेक्स्ट</string>
+    <string name="color">रंग :</string>
+    <string name="enter_text">लिखना प्रारम्भ करें..</string>
+    <string name="from_camera">अपने कैमरे से</string>
+    <string name="new_picture">नया चित्र</string>
+    <string name="select_gallery">गैलरी से चयन करें</string>
+    <string name="select_option">विकल्प चुनें</string>
+    <string name="shadow">साया :</string>
+    <string name="style">अंदाज :</string>
+    <string name="take_camera">कैमरा से ले लो</string>
+    <string name="cancel">रद्द करना</string>
+    <string name="permission_request">अनुमति अनुरोध।</string>
+    <string name="permission_request_msg">अनुमति एप्लिकेशन के साथ ठीक से काम नहीं करेगा।</string>
+    <string name="no_internet">इंटरनेट कनेक्शन की जाँच करें!</string>
+    <string name="authentication_failed">प्रमाणीकरण विफल हो गया।</string>
+    <string name="language_settings">भाषा सेटिंग</string>
+    <string name="select_language">भाषा का चयन करें</string>
+    <string name="update">अपडेट करें</string>
+    <string name="update_msg">नया संस्करण उपलब्ध है। अधिक सुविधाओं और बग फिक्स के लिए अपडेट ऐप।</string>
+    <string name="blend">मिश्रण</string>
+    <string name="download_msg">क्या आप वाकई डाउनलोड करना चाहते हैं?</string>
+    <string name="facebook">फेसबुक</string>
+    <string name="no_imgaes">दिखाने के लिए कोई इमेजिस नहीं</string>
+    <string name="twitter">ट्विटर</string>
+    <string name="instagram">इंस्टाग्राम</string>
+    <string name="my_album">मेरे एल्बम</string>
+    <string name="my_creations">मेरे एल्बम</string>
+    <string name="whatsapp">व्हाट्स एप</string>
+    <string name="downloading_frame">डाउनलोडिंग फ़्रेम</string>
+    <string name="change_msg">क्या आप निश्चित हैं, क्या आप छवि बदलना चाहते हैं?</string>
+    <string name="change_image">चित्र को बदलें!</string>
+    <string name="change_img_msg">यदि आप अपनी छवि बदलना चाहते हैं, तो अपनी छवि पर डबल क्लिक करें!</string>
+    <string name="mark_text">क्या आप वाकई वॉटरमार्क या बिना वॉटरमार्क के साथ बचत करना चाहते हैं। कोई वॉटरमार्क प्राप्त करने के लिए वीडियो को पुरस्कृत करने के लिए आगे बढ़ें।</string>
+    <string name="mark_true">निशान</string>
+    <string name="mark_false">कोई निशान नहीं</string>
+    <string name="require_attention">छवि डाउनलोड करें!</string>
+    <string name="occasion_frames">Occasion Frames</string>
+    <string name="vertical">अन्य रचनाएँ</string>
+    <string name="horizontal">प्रकृति कृतियाँ</string>
+    <string name="photo_mixer">फोटो मिक्सर</string>
+    <string name="mix_your_photos_with_your_background">अपनी तस्वीरों को अपनी पृष्ठभूमि के साथ मिलाएं</string>
+    <string name="blend_frames">मिश्रित फ़्रेम</string>
+    <string name="photo_blend">फ़ोटो ब्लेंड</string>
+    <string name="start_mixing">मिक्स करना शुरू करें</string>
+    <string name="photo_collage">फ़ोटो कोलाज़</string>
+    <string name="make_amazing_photos_with_college">कॉलेज के साथ अद्भुत फ़ोटो बनाएं।</string>
+    <string name="our_apps">हमारे ऐप्स</string>
+    <string name="explore_more_apps_form_us">हमारे द्वारा तैयार किए गए अधिक एप्लिकेशन देखें।</string>
+    <string name="add_foreground">अग्रभूमि जोड़ें</string>
+    <string name="add_background">पृष्ठभूमि जोड़ें</string>
+    <string name="back">पीछे</string>
+    <string name="fore">आगे</string>
+    <string name="single_photo_frame">एकल फ़ोटो फ़्रेम</string>
+    <string name="blend_photo_frame">मिश्रित फ़ोटो फ़्रेम</string>
+    <string name="double_photo_frame">डबल फोटो फ्रेम्स</string>
+    <string name="trending">ट्रेंडिंग</string>
+    <string name="mountain">पर्वत</string>
+    <string name="cake">केक</string>
+    <string name="bike">बाइक</string>
+    <string name="cup">कप</string>
+    <string name="village">गाँव</string>
+    <string name="beach">समुद्र तट</string>
+    <string name="hoarding">होर्डिंग</string>
+    <string name="waterfall">झरना</string>
+    <string name="wild">जंगली</string>
+    <string name="romantic">रोमांटिक</string>
+    <string name="garden">बगीचा</string>
+    <string name="hor_frames">क्षैतिज फ्रेम्स</string>
+    <string name="ver_frames">कार्यक्षेत्र फ्रेम्स</string>
+    <string name="add_new">जोड़ना</string>
+    <string name="swap">स्वैप करें</string>
+    <string name="delete">डिलीट करें</string>
+    <string name="fill">भरें</string>
+    <string name="inside">अंदर</string>
+    <string name="horizontal_b">क्षैतिज</string>
+    <string name="vertical_b">ऊर्ध्वाधर</string>
+    <string name="zoom_in">ज़ूम इन करें</string>
+    <string name="zoom_out">ज़ूम आउट करें</string>
+    <string name="select_a_grid_to_edit">संपादित करने के लिए एक ग्रिड चुनें।</string>
+    <string name="select_another_grid_to_swap">स्वैप करने के लिए कोई अन्य ग्रिड चुनें!</string>
+    <string name="right">दाएं</string>
+    <string name="up">ऊपर</string>
+    <string name="down">नीचे</string>
+    <string name="left">बाएं</string>
+    <string name="layout">लेआउट</string>
+    <string name="blur">धुंधला</string>
+    <string name="background">पृष्ठभूमि</string>
+    <string name="space">स्पेस</string>
+    <string name="ratio">अनुपात</string>
+    <string name="text_c">टेक्स्ट</string>
+    <string name="filter">फ़िल्टर करें</string>
+    <string name="corner">कोने</string>
+    <string name="space_sp">स्पेस</string>
+    <string name="size_sp">आकार</string>
+    <string name="save_cimg">क्या आप इमेज सेव करना चाहेंगे?</string>
+    <string name="no">नहीं</string>
+    <string name="cancel_ne">रद्द करें</string>
+    <string name="yes">हां</string>
+    <string name="saving_img">छवि सहेजी जा रही है...</string>
+    <string name="please_rate_us_5_star">Please Rate Us 5 Star</string>
+
+    <string name="choose_an_action">एक क्रिया चुनें</string>
+    <string name="share_beautiful_fram">अपना सुंदर फोटो फ्रेम साझा करें</string>
+    <string name="require_change_image">चित्र को बदलें!</string>
+    <string name="try_now">अब कोशिश करो</string>
+    <string name="home" translatable="false">घर</string>
+    <string name="loading_ad">विज्ञापन लोड हो रहा है</string>
+    <string name="loading">लोड हो रहा है</string>
+    <string name="let_s_start">चलो शुरू करते हैं</string>
+    <string name="blend_your_photos_nin_frames">अपनी तस्वीरों को फ्रेम \nमें ब्लेंड करें</string>
+    <string name="make_beautiful_single_nphoto_frames">सुंदर एकल फोटो \nफ्रेम बनाएं</string>
+    <string name="make_beautiful_double_nphoto_frames">सुंदर डबल फोटो \nफ्रेम बनाएं</string>
+    <string name="please_select_photo_with_nhuman_faces">कृपया मानवीय चेहरों \nवाली तस्वीर चुनें</string>
+    <string name="single_frame_categories">सिंगल फ़्रेम श्रेणियाँ</string>
+    <string name="double_frame_categories">डबल फ्रेम श्रेणियाँ</string>
+    <string name="photo_blend_categories">फोटो ब्लेंड श्रेणियाँ</string>
+    <string name="explore_more_apps_from_us">हम से और ऐप्स एक्सप्लोर करें</string>
+    <string name="preview">पूर्वावलोकन</string>
+
+    <string name="the_transparency_will_be_off_once_the_image_identified_adjusted">छवि की पहचान/समायोजन के बाद पारदर्शिता बंद हो जाएगी</string>
+    <string name="no_creations_to_show">दिखाने के लिए कोई रचना नहीं है</string>
+    <string name="languages">भाषा</string>
+    <string name="nature_photo_editor_side">प्रकृति\n फोटो संपादक</string>
+    <string name="nature_photo_editor_head">प्रकृति फोटो संपादक</string>
+    <string name="frame_categories">फ़्रेम श्रेणियाँ</string>
+    <string name="single_frame_frames">सिंगल\nफ़्रेम</string>
+    <string name="double_frame_frames">डबल\nफ़्रेम</string>
+    <string name="blend_frame_frames">ब्लेंड\nफ़्रेम</string>
+    <string name="see_all">सभी देखें</string>
+    <string name="font_new">फ़ॉन्ट</string>
+    <string name="shadow_new">छाया</string>
+    <string name="color_new">रंग</string>
+    <string name="nter_text">पाठ दर्ज करें</string>
+
+    <string name="add_image">पुनः प्रयास करें</string>
+    <string name="saved_succesfully_album">एल्बम में सफलतापूर्वक सहेजा गया</string>
+    <string name="try_again">पुनः प्रयास करें</string>
+
+    <string name="try_demo_images">डेमो छवियाँ आज़माएँ</string>
+    <string name="choose_image_from">इसमें से छवि चुनें</string>
+    <string name="camera">कैमरा</string>
+    <string name="gallery">गैलरी</string>
+    <string name="are_you_sure_want_to_cancel">क्या आप वाकई रद्द करना चाहते हैं?</string>
+    <string name="s">हाँ</string>
+    <string name="n">नहीं</string>
+    <string name="_2d_cartoon">3D कार्टून</string>
+    <string name="caricature">कैरिकेचर</string>
+    <string name="arcane">Arcane</string>
+    <string name="pixar">पिक्सर</string>
+    <string name="comic">कॉमिक</string>
+    <string name="illustration">चित्रण</string>
+
+    <string name="hello">हैलो</string>
+
+    <string name="inconvenience_acknowledged">असुविधा स्वीकार की गई</string>
+    <string name="sorry_for_the_inconvenience_please_try_again_later">असुविधा के लिए खेद है। कृपया बाद में पुनः प्रयास करें।</string>
+    <string name="got_it">समझ गया</string>
+    <string name="choose_a_clear_photo">एक स्पष्ट फ़ोटो चुनें</string>
+    <string name="noface_warning">कृपया मानव चेहरे के साथ एक स्पष्ट फ़ोटो अपलोड करें</string>
+    <string name="applying_filter_to_you_image">अपनी छवि पर फ़िल्टर लागू करना</string>
+    <string name="preparing_your_toonify_image">अपनी toonify छवि तैयार कर रहा है</string>
+    <string name="loading_ad_please_wait">विज्ञापन लोड हो रहा है कृपया प्रतीक्षा करें</string>
+    <string name="before">पहले</string>
+    <string name="after">बाद</string>
+    <string name="share_image">छवि साझा करें</string>
+    <string name="remove_watermark">वॉटरमार्क हटाएं</string>
+    <string name="watch_ad_to_remove_watermark">वॉटरमार्क हटाने के लिए वीडियो देखें</string>
+    <string name="remove_watermarkk">वॉटरमार्क हटाएं</string>
+    <string name="cart">कार्टून फ्रेम</string>
+    <string name="cartoon_types">कार्टून प्रकार</string>
+    <string name='toonify_yourself'>खुद को Toonify करें</string>
+    <string name='make_cartoon'>अपना खुद का कार्टून चरित्र बनाएं</string>
+    <string name = "arcane_card"> रहस्यमय</string>
+    <string name="caricature_card">कैरिकेचर</string>
+    <string name="pixar_card">पिक्सर</string>
+    <string name = "illustration_card">चित्रण</string>
+    <string name = "comic_card">कॉमिक</string>
+    <string name="cartoon_card">3D कार्टून</string>
+    <string name='set_frame'>फ़्रेम सेट करें</string>
+    <string name='cartoonizer_limits_reached'>कार्टूनाइज़र की सीमाएं पूरी हो गईं</string>
+    <string name = "request_msg">वर्तमान में, मैं चल रहे अनुरोधों से जुड़ा हुआ हूं, कुछ समय बाद प्रयास करें</string>
+    <string name='choose_frame_type'>फ़्रेम प्रकार चुनें</string>
+    <string name='ai_cartoon'>एआई विशेषताएं</string>
+    <string name="your_changes_will_be_lost">आपके परिवर्तन खो जायेंगे</string>
+    <string name="do_you_want_to_exit">क्या आपको बाहर निकलना है?</string>
+    <string name="done_erase">हो गया</string>
+    <string name="zoom_erase">छवि ज़ूम करें</string>
+    <string name="eraser_erase">रबड़</string>
+    <string name="erase_background">पृष्ठभूमि मिटाएँ</string>
+    <string name="remg_background">पृष्ठभूमि हटाना</string>
+    <string name="next">अगला</string>
+    <string name="try_another">कोई दूसरा आज़माएं</string>
+    <string name="creations_my">मेरी रचनाएँ</string>
+    <string name="upgrade_to">में अपग्रेड</string>
+    <string name="week_new">साप्ताहिक</string>
+    <string name="week">/सप्ताह</string>
+    <string name="year_new">सालाना</string>
+    <string name="new_1799_00_year">₹1799.00/वर्ष</string>
+    <string name="_3_days_free_trial">7 दिन का निःशुल्क परीक्षण</string>
+    <string name="most_popular">सबसे लोकप्रिय</string>
+    <string name="renews_automatically_cancle_anytime">स्वचालित रूप से नवीनीकृत होता है। किसी भी समय रद्द करें</string>
+    <string name="terms_of_use">उपयोग की शर्तें</string>
+    <string name="restore">पुनर्स्थापित करना</string>
+    <string name="iap_continue">जारी रखना</string>
+    <string name="no_purchases_found">कोई खरीदारी नहीं मिली</string>
+    <string name="you_have_not_made_any">आपने कोई नहीं बनाया</string>
+    <string name="subcriptions_yet">सदस्यता अभी बाकी है.</string>
+    <string name="year">/वर्ष</string>
+    <string name="ai_enhancer">एआई एन्हांसर</string>
+    <string name="choose_sticker">स्टिकर चुनें</string>
+    <string name="done">हो गया</string>
+    <string name="save_image">छवि सहेजी जा रही है</string>
+    <string name="warning">चेतावनी !</string>
+    <string name="changes_will_lost_if_you_go_back">यदि आप वापस जाएंगे तो परिवर्तन खो जाएंगे</string>
+    <string name="enhancer_card">बढ़ाने</string>
+    <string name="you_ve_hit_your_daily_limit">उफ़! ऐसा लगता है कि आप पहुंच गए हैं</string>
+    <string name="your_limit">आपके उपयोग की दैनिक सीमा</string>
+    <string name="upgrade_topreme">असीमित एक्सेस के लिए प्रीमियम में अपग्रेड करें</string>
+    <string name="go_photo_frames_pro">गो फोटो फ्रेम्स प्रो</string>
+    <string name="backgrounds">पृष्ठभूमि</string>
+    <string name="select_backgrounds">चयनित पृष्ठभूमि</string>
+    <string name="take_a_picture">एक तस्वीर ले लो</string>
+    <string name="choose_from_gallery">गैलरी से चयन करो</string>
+    <string name="congratulation">बधाई हो</string>
+    <string name="your_pic_saved_sucessfully">आपकी तस्वीर सहेज ली गई है \nसफलतापूर्वक</string>
+    <string name="set_as_wallpaper">के रूप में सेट करें\nवॉलपेपर</string>
+    <string name="change">परिवर्तन</string>
+    <string name="pro">समर्थक</string>
+    <string name="crop">काटना</string>
+    <string name="server_unavailable">उफ़! कुछ गलत हो गया।</string>
+    <string name="face_swap">चेहरे बदलना</string>
+    <string name="try_this">ये कोशिश करें</string>
+    <string name="try_this_style">इस स्टाइल को आज़माएं</string>
+    <string name="add_your_photo">अपना फ़ोटो जोड़ें</string>
+    <string name="your_image">आपकी छवि</string>
+    <string name="style_you_picked">आपके द्वारा चुनी गई शैली</string>
+    <string name="replace_image">छवि बदलें</string>
+    <string name="generate_your_avatar">अपना अवतार उत्पन्न करें</string>
+    <string name="processing">प्रसंस्करण</string>
+    <string name="your_artwork_being_generated">आपकी कलाकृति तैयार की जा रही है...</string>
+    <string name="result">परिणाम</string>
+    <string name="save_to_gallery">गैलरी में सहेजें</string>
+    <string name="saved_image">सहेजी गई छवि</string>
+    <string name="share_on_social_media">सोशल मीडिया पर साझा करें</string>
+    <string name="image_will_not_save_ru_back">छवि सहेजी नहीं जाएगी \n क्या आप निश्चित रूप से वापस जाएंगे?</string>
+    <string name="no_face_found">कोई चेहरा नहीं मिला</string>
+    <string name="please_select_image_with_one_face">कृपया एक चेहरे वाली छवि का चयन करें</string>
+    <string name="more_than_one_face">छवि में एक से अधिक चेहरे</string>
+    <string name="no_internet_connection">कोई इंटरनेट कनेक्शन नहीं</string>
+    <string name="you_re_offline_n_internet_is_off_turn_on_your_internet_to_continue">आप ऑफ़लाइन हैं \n इंटरनेट बंद है - जारी रखने के लिए अपना इंटरनेट चालू करें।</string>
+    <string name="open_settings">खुली सेटिंग</string>
+    <string name="upload_photo_example">फोटो उदाहरण अपलोड करें</string>
+    <string name="the_best_photo_upload">सर्वोत्तम परिणाम प्राप्त करने का सबसे अच्छा मौका सर्वोत्तम फोटो अपलोड करना है</string>
+    <string name="good_photo_example">अच्छा फोटो उदाहरण</string>
+    <string name="bad_photo_example">ख़राब फ़ोटो उदाहरण</string>
+    <string name="watch_ad_for_enhance">फोटो को बेहतर बनाने के लिए वीडियो देखें</string>
+    <string name="enhance_photo">फ़ोटो बढ़ाएँ</string>
+    <string name="language">भाषा</string>
+    <string name="upload_your_image">अपनी छवि अपलोड करें</string>
+    <string name="with_enhance">वृद्धि के साथ</string>
+    <string name="without_enhance">बिना बढ़ाए</string>
+    <string name="tutSub1" >फेस स्वैप एआई प्राकृतिक दुनिया की शांत सुंदरता में एक सनकी मोड़ जोड़ता है।</string>
+    <string name="tutSub2" >अपनी यादों को महान आउटडोर के रंगों से सजाएँ।</string>
+    <string name="tutSub3" >जहां आपकी तस्वीरें प्राकृतिक दुनिया की सुंदरता से एकाकार हो जाती हैं।</string>
+    <string name="photo_frame_saved">फ़ोटो फ़्रेम सहेजा गया</string>
+    <string name="running_face_detection">फेस डिटेक्शन चल रहा है...</string>
+    <string name="download_hd">एचडी डाउनलोड करें</string>
+    <string name="standard_download">मानक डाउनलोड</string>
+    <string name="notification_1">अपनी देखभाल बदलें, अपनी कहानी फिर से लिखें। नया चेहरा, नई संभावनाएँ!</string>
+    <string name="notification_2">साधारित को मिटाएं, असाधारित को गले लगाएं – चेहरे बदलें, मुस्कानें फैलाएं!</string>
+    <string name="notification_3">एक चेहरे की दुनिया खोलें – जहाँ हर बदलाव एक नई कहानी सुनाता है।</string>
+    <string name="notification_4">सिर्फ एक टैप के साथ युगल रूप में – नया चेहरा, अनगिनत साहस!</string>
+    <string name="notification_5">दोहरे फ्रेम्स, दोहरे चेहरे – प्रत्येक टैप के साथ यहाँ-वहाँ की तब्दीली!</string>
+    <string name="notification_6">दो चेहरे, एक पल – दोहरे फ्रेम्स, दोहरी उत्साह!</string>
+    <string name="notification_7">मिलाएं और प्रकट हों – जहाँ चेहरे अभिव्यक्ति की एक श्रेष्ठग्रंथ में मिलते हैं!</string>
+    <string name="notification_8">चेहरों के राज्य में, अपनी खुद की बदले की कहानी का मास्टर बनें</string>
+    <string name="notification_9">फ्यूजन में चेहरे, हारमोनी में अभिव्यक्तियाँ – एकल फ्रेम की क्रांति में आपका स्वागत है!</string>
+    <string name="click_to_open">खोलने के लिए क्लिक करें</string>
+    <string name="go_premium">प्रीमियम पर जाएं</string>
+    <string name="faceIssue">छवि पहचान नहीं की गई</string>
+    <string name="faceIssue_two">कृपया उचित चेहरा वाली छवि का चयन करें</string>
+    <string name="unlicenced_copy_detected">अनाधिकृत प्रतिलिपि का पता लगाया गया</string>
+    <string name="the_copy_of_the">प्रकृति फोटो फ्रेमों की प्रतिलिपि अनाधिकृत है</string>
+    <string name="please_visit_playstore">कृपया प्ले स्टोर पर जाएं और लाइसेंसीयत प्रतिलिपि डाउनलोड करें</string>
+    <string name="go_play_store">प्ले स्टोर पर जाएं</string>
+    <string name="trending_frames">प्रचलित फ्रेम्स</string>
+    <string name="daily_limit_reached">Daily Linit Reached</string>
+    <string name="daily_limit_reached_new">दैनिक सीमा पहुंच गई</string>
+    <string name="you_ve_hit_your_daily_limit_new">आपने अपनी दैनिक सीमा को पहुंचा लिया है</string>
+    <string name="erveryday_you_can_generate">आप दैनिक आधार पर छवियों को उत्पन्न कर सकते हैं। असीमित उपयोग के लिए प्रो पर अपग्रेड करें।</string>
+    <string name="get_nature_photo_editor_pro">प्राकृतिक फोटो संपादक प्रो प्राप्त करें</string>
+    <string name="please_give_us_some_feedback">कृपया हमें कुछ प्रतिक्रिया दें</string>
+    <string name="best_we_can_get">हम जो सबसे अच्छा प्राप्त कर सकते हैं</string>
+    <string name="no_thanks">नहीं, धन्यवाद</string>
+    <string name="get_pro">प्राप्त करें प्रो</string>
+    <string name="processing_notify">please wait we are processing you image and we will notify you</string>
+    <string name="processing_completed">प्रोसेसिंग पूर्ण हुई</string>
+    <string name="are_you_sure_see_your_pic">क्या आप अपने प्रतिनिधि को देखने में रुचि रखते हैं?</string>
+    <string name="image_is_processing">छवि प्रोसेसिंग प्रगति में है। आप प्रतीक्षा कर सकते हैं या सूचना का विकल्प चुन सकते हैं।</string>
+    <string name="wait">प्रतीक्षा करें</string>
+    <string name="notify">सूचित करें</string>
+    <string name="instantly_swap_faces_for_endless_laugh">अनंत हँसी के लिए तुरंत चेहरे \nबदलें! फेसस्वैप, आपका मनोरंजनीय \nसाथी</string>
+    <string name="single_frame_frames_main">एकल फ्रेम्स</string>
+    <string name="elevate_your_photos_with_dual_frames">दोहरे फ्रेम्स के साथ अपनी फोटो \nको उच्च बनाएं</string>
+    <string name="blend_your_photos_with_backgrounds">अपनी फोटो को पृष्ठभूमि के साथ \nमिलाएं</string>
+    <string name="face_swap_new">चेहरे बदलें</string>
+    <string name="multiple">बहु</string>
+    <string name="please_wait">कृपया प्रतीक्षा करें...</string>
+    <string name="transform_your_saved_images">अपनी सहेजी हुई छवियों को \nप्रेरणा की एक चुनी हुई गैलरी में परिवर्तित करें।</string>
+    <string name="my_creations_new">मेरी रचनाएँ</string>
+    <string name="multiple_faces">बहुभावियों</string>
+    <string name="continue_new">जारी रखें</string>
+    <string name="select_image">छवि का चयन करें</string>
+    <string name="do_you_want_really_exit">क्या आप वास्तव में हमारे एप्लिकेशन से बाहर निकलना चाहते हैं?\n</string>
+    <string name="go_back">वापस जाएं</string>
+    <string name="ai_frames">एआई फ्रेम्स</string>
+    <string name="dual_ai_frames">ड्यूल एआई फ्रेम्स</string>
+    <string name="transform_memories">ड्यूल एआई फ्रेम्स के साथ पल बदलें।</string>
+    <string name="thanks_for_using_our_app">हमारे ऐप का उपयोग करने के लिए धन्यवाद</string>
+    <string name="selected_frame">चयनित फ्रेम</string>
+    <string name="select_category">श्रेणी चुनें</string>
+    <string name="effortlessly_enhance">अन्यथा अन्यथा छवि फ्रेम को संवेदनशीलता के साथ \nसंपादन उपकरणों के साथ सुधारें।</string>
+    <string name="effortlessly_two">समकालिक सुधारों के लिए दो छवि \nफ्रेमों को संपादित करें।</string>
+    <string name="individual_moment">व्यक्तिगत पल</string>
+    <string name="dual_frames">दोहरे फ्रेम</string>
+    <string name="try_premium">प्रीमियम ट्राय करें</string>
+    <string name="single">एकल</string>
+    <string name="doublessss">दोहरा</string>
+
+    <string name="are_you_sure_want_to_exit">क्या आप निश्चित हैं कि आप बाहर जाना चाहते हैं?</string>
+    <string name="close">बंद करें </string>
+    <string name="confirm_delete">पुष्टि करें हटाएं...</string>
+    <string name="are_sure_delete_image">क्या आप वाकई चित्र को एल्बम से हटाना चाहते हैं</string>
+    <string name="wellcome_to_gateway">गेटवे में आपका स्वागत है</string>
+    <string name="faceswap_ai_ads">Face Swap Ai प्राकृतिक सुंदरता में एक \nमनोरंजक ट्विस्ट जोड़ता है</string>
+    <string name="unleash_your_imagination">अपनी कल्पना को मुक्त करें</string>
+    <string name="frame_your_memories">"बाहरी दुनिया के रंगों से \nअपनी यादों को सजाएँ"</string>
+    <string name="tailor_your_ai">अपने AI अनुभव को अनुकूलित करें</string>
+    <string name="where_your_photos">जहाँ आपकी तस्वीरें प्राकृतिक दुनिया की \nखूबसूरती में घुलमिल जाती हैं</string>
+    <string name="Single_Face_Swap_Frames">एकल चेहरा बदलें &amp; \n फ्रेम्स</string>
+    <string name="Double_Face_Swap_Frames">दो चेहरे बदलें &amp; \nफ्रेम्स</string>
+    <string name="Blend_Photo_Frames">फोटो मिश्रण\nफ्रेम्स</string>
+    <string name="Creations">रचनाएँ</string>
+    <string name="Pro">प्रो</string>
+    <string name="Choose_photo">फ़ोटो चुनें</string>
+    <string name="Recently_Used">हाल ही में उपयोग किया गया</string>
+    <string name="Camera_Roll">कैमरा रोल</string>
+    <string name="Background">पृष्ठभूमि</string>
+
+
+
+
+    <string-array name="lang_arr">
+        <item>English</item>
+        <item>Français</item>
+        <item>Español</item>
+        <item>Deutsch</item>
+        <item>Gaeilge</item>
+        <item>Brasil</item>
+        <item>हिंदी</item>
+        <item>తెలుగు</item>
+        <item>اردو</item>
+        <item>বাংলা</item>
+        <item>عربي</item>
+        <item>नेपाली</item>
+        <item>Melayu</item>
+        <item>italiana</item>
+        <item>मराठी</item>
+        <item>தமிழ்</item>
+        <item>ગુજરાતી</item>
+        <item>ಕನ್ನಡ</item>
+        <item>മലയാളം</item>
+        <item>ଓଡିଆ</item>
+    </string-array>
+</resources>

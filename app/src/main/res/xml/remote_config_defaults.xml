@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?><!-- START xml_defaults -->
+<defaultsMap>
+    <entry>
+        <key>nature_frames_remote_config</key>
+        <value>{
+            "dynframes": [
+            ],
+            "AdRotationPolicy": "true",
+            "AdRotationPolicyNative": "true",
+            "InterstitialOnlyFB": "false",
+            "InterstitialOnlyGoogle": "false",
+            "NativeOnlyFB": "false",
+            "NativeOnlyGoogle": "false",
+            "EnableWatermarkReward": "false",
+            "OurApps": {
+            "ourApp1Link": "https://play.google.com/store/apps/developer?id=Hangover+Studios",
+            "ourApp1icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/mobile.png",
+            "ourApp2Link": "https://play.google.com/store/apps/developer?id=Hangover+Studios",
+            "ourApp2icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/mobile.png",
+            "ourApp3Link": "https://play.google.com/store/apps/developer?id=Deeku+Apps",
+            "ourApp3icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/ryan/calendar.png",
+            "ourApp4Link": "https://play.google.com/store/apps/developer?id=Golden+Eagle+Apps",
+            "ourApp4icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/dlinfo.png",
+            "ourApp5Link": "https://play.google.com/store/apps/developer?id=Ryan+Leo+Apps",
+            "ourApp5icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/suntuz/village.png",
+            "ourApp6Link": "https://play.google.com/store/apps/developer?id=Hangover+Studios",
+            "ourApp6icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/suntuz/funlearn.png",
+            "ourApp7Link": "https://play.google.com/store/apps/developer?id=Hangover+Studios",
+            "ourApp7icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/suntuz/vehicleinfo.png",
+            "ourApp8Link": "https://play.google.com/store/apps/developer?id=Ryan+Leo+Apps",
+            "ourApp8icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/suntuz/age.png",
+            "ourApp9Link": "https://play.google.com/store/apps/developer?id=Ryan+Leo+Apps",
+            "ourApp9icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/business.png"
+            },
+            "OurAppsInterstitial": {
+            "ourApp1Link":
+            "https://play.google.com/store/apps/details?id=com.vihasapps.rtovehicleinformationapp.vehicleregistrationdetails.vehicleinfo.rtovehicledetail",
+            "ourApp1icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/gadi/interstitial/rtogame.png",
+            "ourApp2Link":
+            "https://play.google.com/store/apps/details?id=com.vihasapps.rtovehicleinformationapp.vehicleregistrationdetails.vehicleinfo.rtovehicledetail",
+            "ourApp2icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/gadi/interstitial/rtogame.png",
+            "ourApp3Link":
+            "https://play.google.com/store/apps/details?id=com.vihasapps.rtovehicleinformationapp.vehicleregistrationdetails.vehicleinfo.rtovehicledetail",
+            "ourApp3icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/gadi/interstitial/rtogame.png",
+            "ourApp4Link":
+            "https://play.google.com/store/apps/details?id=com.vihasapps.rtovehicleinformationapp.vehicleregistrationdetails.vehicleinfo.rtovehicledetail",
+            "ourApp4icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/gadi/interstitial/rtogame.png",
+            "ourApp5Link":
+            "https://play.google.com/store/apps/details?id=com.vihasapps.rtovehicleinformationapp.vehicleregistrationdetails.vehicleinfo.rtovehicledetail",
+            "ourApp5icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/gadi/interstitial/rtogame.png",
+            "ourApp6Link":
+            "https://play.google.com/store/apps/details?id=com.vihasapps.rtovehicleinformationapp.vehicleregistrationdetails.vehicleinfo.rtovehicledetail",
+            "ourApp6icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/gadi/interstitial/rtogame.png",
+            "ourApp7Link":
+            "https://play.google.com/store/apps/details?id=com.vihasapps.rtovehicleinformationapp.vehicleregistrationdetails.vehicleinfo.rtovehicledetail",
+            "ourApp7icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/gadi/interstitial/rtogame.png",
+            "ourApp8Link":
+            "https://play.google.com/store/apps/details?id=com.vihasapps.rtovehicleinformationapp.vehicleregistrationdetails.vehicleinfo.rtovehicledetail",
+            "ourApp8icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/gadi/interstitial/rtogame.png",
+            "ourApp9Link":
+            "https://play.google.com/store/apps/details?id=com.vihasapps.rtovehicleinformationapp.vehicleregistrationdetails.vehicleinfo.rtovehicledetail",
+            "ourApp9icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/gadi/interstitial/rtogame.png"
+            },
+            "OurAppsSlides": {
+            "ourApp1Link": "https://play.google.com/store/apps/developer?id=Manogna+Apps",
+            "ourApp1icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/slides/mobile.png",
+            "ourApp2Link":
+            "https://play.google.com/store/apps/developer?id=Golden+Eagle+Apps+Games",
+            "ourApp2icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/slides/ryan/funnyvideos.png",
+            "ourApp3Link": "https://play.google.com/store/apps/developer?id=Ryan+Leo+Apps",
+            "ourApp3icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/slides/vehicleinfo.png",
+            "ourApp4Link": "https://play.google.com/store/apps/developer?id=Hangover+Studios",
+            "ourApp4icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/slides/funlearn1.png",
+            "ourApp5Link": "https://play.google.com/store/apps/developer?id=Ryan+Leo+Apps",
+            "ourApp5icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/slides/village.png",
+            "ourApp6Link": "https://play.google.com/store/apps/developer?id=Manogna+Apps",
+            "ourApp6icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/slides/ryan/mirror.png",
+            "ourApp7Link":
+            "https://play.google.com/store/apps/developer?id=Golden+Eagle+Apps+Games",
+            "ourApp7icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/slides/ryan/funnyvideos.png",
+            "ourApp8Link": "https://play.google.com/store/apps/developer?id=Ryan+Leo+Apps",
+            "ourApp8icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/slides/business.png",
+            "ourApp9Link": "https://play.google.com/store/apps/developer?id=Deeku+Apps",
+            "ourApp9icon":
+            "https://raw.githubusercontent.com/Samarasa/appicons/master/images/slides/ryan/calendar.png"
+            },
+            "customRating ": "true",
+            "geag_contactEmail": "siriramisetty1255@gmail.com",
+            "geag_packageName":
+            "com.trendingapps.rtovehicleinformationapp.vehicleregistrationdetails",
+            "geag_ratingDelay": "7000",
+            "geag_ratingFrequency": "1",
+            "geag_showInterstitialAd": "true",
+            "geag_showInterstitialOnLaunch": "false",
+            "geag_showInterstitialOnLaunchFBAd": "false",
+            "geag_showNativeAd": "true",
+            "geag_showBannerAd": "true",
+            "geag_showNativeAdOnMainScreen": "true",
+            "geag_showOurAppIcons": "false",
+            "geag_showOurAppInterstitials": "true",
+            "geag_showOurAppSlides": "false",
+            "geag_upgrade_appMessage": "Improved quality, please update the app",
+            "frameUrl": "",
+            "blendUrl": "",
+            "frameCount": "0",
+            "newFrameCount": "40",
+            "newBlendCount": "20",
+            "geag_appOpenAdFrequency": "2",
+            "serverCoordinates":
+            "48_700;250,47_300;215,46_700;250,45_700;250,44_330;275,43_525;300,42_700;320,41_740;320,40_850;75,39_850;150,38_555;175,37_600;170,36_350;200,35_880;10,34_880;10,33_880;50,32_880;10,31_880;10,30_630;100,29_834;50,28_200;50,27_752;75,26_800;275,25_800;275,24_800;275,23_200;50,22_340;50,21_800;30,20_270;200,19_281;50,18_250;50,17_256;80,16_250;50,15_800;150,14_250;150,13_800;150,12_502;157,11_800;50,10_550;175,9_550;20,8_250;50,7_250;50,6_850;50,5_850;50,4_300;75,3_850;50,2_250;100,1_850;50",
+            "geag_upgrade_appVersion": "1",
+            "interstitialAfterDownload":"true",
+            "interstitialAfterSave":"true",
+            "promoImgSingle":"",
+            "promoUrlSingle":"",
+            "promoImgDouble":"",
+            "promoUrlDouble":"",
+            "promoImgBlend":"",
+            "promoUrlBlend":"",
+
+            "OccationFeature":"false",
+            "OccationBanner":"",
+            "OccationName":"",
+            "OccationPath":"",
+            "OccationCount":"0",
+            "OccasionHeader":"",
+            "Ourpromotion":"",
+            "TrendingSingleCount":"60",
+            "enableAppopenAd":"",
+            "downloadframefromeditscreen":"false",
+            "downloadframefromeditscreenvalue":"2",
+            "rewardAtDownload":"false",
+            "nativeOnFeatures":"true",
+            "downloadDialogDelay":"5000"
+            }
+        </value>
+
+        <key>IndianOurApps</key>
+        <value>{"ourApp1Link":"https://play.google.com/store/apps/details?id=com.trendingapps.rtovehicleinformationapp.vehicleregistrationdetails","ourApp1icon":"https://raw.githubusercontent.com/Samarasa/appicons/master/images/vihasapps/vehicleinfo.png","ourApp2Link":"https://play.google.com/store/apps/details?id=com.vihas.drivinglicencetest.practice.rtoexam","ourApp2icon":"https://raw.githubusercontent.com/Samarasa/appicons/master/images/vihasapps/exam.png","ourApp3Link":"","ourApp3icon":"","ourApp4Link":"","ourApp4icon":""}</value>
+
+        <key>NonIndianOurApps</key>
+        <value>{"ourApp1Link":"https://play.google.com/store/apps/details?id=com.vihas.mehndi.ka.design.latest.mehndidesigns","ourApp1icon":"https://raw.githubusercontent.com/Samarasa/appicons/master/images/vihasapps/mehndi.png","ourApp2Link":"https://play.google.com/store/apps/details?id=com.vihas.phone.caller.ringtone.mynameringtonemaker","ourApp2icon":"https://raw.githubusercontent.com/Samarasa/appicons/master/images/vihasapps/ringtone.png","ourApp3Link":"","ourApp3icon":"","ourApp4Link":"","ourApp4icon":""}</value>
+
+        <key>mainFramePath</key>
+        <value></value>
+
+        <key>thumbFramePath</key>
+        <value></value>
+
+        <key>giftBox</key>
+        <value></value>
+
+        <key>showInterstitialAd</key>
+        <value></value>
+        <key>showInterstitialOnLaunch</key>
+        <value></value>
+        <key>interstitialAfterDownload</key>
+        <value></value>
+        <key>interstitialAfterSave</key>
+        <value></value>
+        <key>showBannerAd</key>
+        <value></value>
+        <key>showBannerAdOnMainscreen</key>
+        <value></value>
+        <key>showNativeAd</key>
+        <value></value>
+        <key>showNativeAdOnMainScreen</key>
+        <value></value>
+        <key>nativeOnFeatures</key>
+        <value></value>
+        <key>nativeAdOnDownloadDailog</key>
+        <value></value>
+        <key>removeWatermarkOnReward</key>
+        <value></value>
+        <key>rewardCount</key>
+        <value></value>
+        <key>rewardAtDownload</key>
+        <value></value>
+        <key>ratingAfterShare</key>
+        <value></value>
+        <key>ratingAtHome</key>
+        <value></value>
+        <key>enableNewOurApps</key>
+        <value></value>
+
+        <key>clickCountForAd</key>
+        <value></value>
+        <key>rewardAd</key>
+        <value></value>
+        <key>rewardAdAfterCount</key>
+        <value></value>
+        <key>crtnurlfromFB</key>
+        <value></value>
+        <key>arcaneUrl</key>
+        <value></value>
+        <key>comicUrl</key>
+        <value></value>
+        <key>pixarUrl</key>
+        <value></value>
+        <key>caricatureUrl</key>
+        <value></value>
+        <key>illustrationUrl</key>
+        <value></value>
+        <key>enableToonifyFeature</key>
+        <value></value>
+        <key>showInterstitialAtCFilters</key>
+        <value></value>
+        <key>rewardToRemoveWaterMark</key>
+        <value></value>
+        <key>showReawardforFilters</key>
+        <value></value>
+        <key>natureToonBaseurl</key>
+        <value></value>
+        <key>cartoonurl</key>
+        <value></value>
+        <key>splashdelay</key>
+        <value></value>
+
+        <key>dailyLimit</key>
+        <value></value>
+        <key>enableIAPDailogfromGallery</key>
+        <value></value>
+        <key>enableInterstitialOnClosingIAPInEditScreen</key>
+        <value></value>
+        <key>enhancerBaseurl</key>
+        <value></value>
+        <key>enhancerSuburl</key>
+        <value></value>
+
+        <key>toonifyCartoon</key>
+        <value></value>
+        <key>toonifyCaricature</key>
+        <value></value>
+
+        <key>toonifyPixar</key>
+        <value></value>
+
+        <key>enableIAPDailogAfterSplash</key>
+        <value></value>
+
+        <key>enableFaceSwap</key>
+        <value></value>
+        <key>faceSwapUrl</key>
+        <value></value>
+        <key>faceSwapCategoriesJson</key>
+        <value></value>
+        <key>faceSwapCategoriesThumbsJson</key>
+        <value></value>
+        <key>rewardAtenhancer</key>
+        <value></value>
+        <key>faceSwapTookenUrl</key>
+        <value></value>
+        <key>enhanceUrlNew</key>
+        <value></value>
+
+        <key>faceSwapCategoriesJson</key>
+        <value></value>
+        <key>faceSwapCategoriesThumbsJson</key>
+        <value></value>
+        <key>enableFaceSwapWithEnhancer</key>
+        <value></value>
+
+        <key>apiProcessingTime</key>
+        <value></value>
+        <key>enableScreenInterstitials</key>
+        <value></value>
+
+        <key>ad_banner</key>
+        <value></value>
+        <key>ad_interstitial</key>
+        <value></value>
+        <key>ad_native</key>
+        <value></value>
+        <key>ad_reward</key>
+        <value></value>
+
+        <key>showRatingDialogCount</key>
+        <value></value>
+        <key>appCheckEnable</key>
+        <value></value>
+
+        <key>enableFramesCategories</key>
+        <value></value>
+
+        <key>enableDoubleFaceSwap</key>
+        <value></value>
+        <key>DoublefaceSwapCategoriesJson</key>
+        <value></value>
+        <key>NewSinglefaceSwapCategoriesJson</key>
+        <value></value>
+        <key>enableTutorial</key>
+        <value></value>
+        <key>frameSelectionInterstitial</key>
+        <value></value>
+
+
+    </entry>
+</defaultsMap>

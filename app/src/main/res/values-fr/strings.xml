@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add">Ajouter</string>
+    <string name="album">Album</string>
+    <string name="subscribe_now">S\'abonner maintenant</string>
+    <string name="your_subscription_is_auto_renewable_and_you_will_be_charged">Votre abonnement est renouvelable automatiquement et vous serez facturé</string>
+    <string name="at_each_billing_cycle_cancel_anytime">à chaque cycle de facturation. Annulez à tout moment</string>
+    <string name="remind_me_later">Me rappeler plus tard</string>
+    <string name="unlimited_access">Accès illimité</string>
+    <string name="ad_free_content">Contenu sans publicité</string>
+    <string name="watermark_free_result">Résultat sans filigrane</string>
+    <string name="dual_faceswap">Échange de visages double</string>
+    <string name="f_swap">Échange de visages</string>
+    <string name="face_swap_n_amp_nsingle_frames"><![CDATA[Échange de visages\n& \nCadres individuels]]></string>
+
+    <string name="Demo">Démo</string>
+    <string name="Gallery_permission_denied">Autorisation de la galerie refusée</string>
+    <string name="No_Internet_Connection">Pas de connexion Internet</string>
+    <string name="deleted">supprimé</string>
+    <string name="Facebook_not_found">Facebook introuvable</string>
+    <string name="WhatsApp_not_found">WhatsApp introuvable</string>
+    <string name="Twitter">Twitter introuvable</string>
+    <string name="Instagram">Instagram introuvable</string>
+    <string name="Not_Supported">Non pris en charge</string>
+    <string name="Wallpaper_set_successfully">Fond d\'écran défini avec succès</string>
+    <string name="Failed_wallpaper">Échec de la définition du fond d\'écran</string>
+    <string name="Failed_image">Échec de l\'enregistrement de l\'image</string>
+    <string name="No_imag">Aucune image à enregistrer</string>
+    <string name="Gallery_denied">Autorisation de la galerie refusée</string>
+    <string name="Please_select">Veuillez sélectionner une image</string>
+    <string name="Camera_permission">Autorisation de la caméra refusée</string>
+    <string name="Permission_denied">Autorisation refusée</string>
+    <string name="Please_select_image_first">Veuillez d\'abord sélectionner une image</string>
+    <string name="Please_upload">Veuillez télécharger l\'image</string>
+    <string name="Upload_Another_Image">Télécharger une autre image</string>
+
+    <string name="choose_language">Choisir la langue</string>
+    <string name="face_swap_magic">Magie du changement de visage</string>
+    <string name="see_the_world_through_a_different_face">Voir le monde à travers un visage différent</string>
+    <string name="let_nature_frame_your_beauty">Laissez la nature encadrer votre beauté.</string>
+    <string name="blend_photo">Fusionner la photo</string>
+    <string name="merge_memories_create_magic">Fusionnez les souvenirs, créez de la magie.</string>
+    <string name="unlimited_faceswaps_and_frames">Échanges de visages et cadres illimités</string>
+    <string name="overall_app_no_ads_experience">Expérience sans publicité dans lapplication</string>
+    <string name="faster_result_and_more_enhancement">Résultats plus rapides et plus daméliorations</string>
+    <string name="export_avatar_into_high_resolution">Exporter lavatar en haute résolution</string>
+
+    <string name="onboarding_slide1_title">Titre 1</string>
+    <string name="onboarding_slide1_subtitle">Prédiction du bébé futur</string>
+    <string name="onboarding_slide1_desc">Créez votre bébé rêvé en quelques secondes !</string>
+
+    <string name="onboarding_slide2_title">Titre 2</string>
+    <string name="onboarding_slide2_subtitle">Ambiance naturelle</string>
+    <string name="onboarding_slide2_desc">Le scan de visage révèle votre véritable âge !</string>
+
+    <string name="onboarding_slide3_title">Titre 3</string>
+    <string name="onboarding_slide3_subtitle">Changeur dâge AI</string>
+    <string name="onboarding_slide3_desc">Voyez-vous vieillir en quelques secondes !</string>
+
+    <string name="face_grouping">Regroupement des visages</string>
+    <string name="only_upload_your_own_photos_or_authorizeda">Veuillez télécharger uniquement vos propres photos ou des photos autorisées</string>
+
+    <string name="please_grant_storage_access_to_faceswap_magic_go_to_settings_faceswap_magic_permissions_storage"><![CDATA[Veuillez accorder à FaceSwap Magic laccès au stockage. Allez dans Paramètres > FaceSwap Magic > Permissions > Stockage.]]></string>
+
+    <string name="oops_it_looks_like_we_don_t_have_permission_to_access_your_storage">Oups ! Nous navons pas lautorisation daccéder à votre stockage</string>
+    <string name="grant_gallery_permission">Accorder lautorisation de la galerie</string>
+
+    <string name="please_grant_storage_access_to_ai_baby_maker_go_to_settings_faceswap_magic_permissions_storage"><![CDATA[Veuillez accorder à AI Baby Maker laccès au stockage. Allez dans Paramètres > FaceSwap Magic > Permissions > Stockage.]]></string>
+
+    <string name="upload_another_photo">Télécharger une autre photo</string>
+    <string name="please_upload_an_image_with_a_face">Veuillez télécharger une image avec un visage</string>
+    <string name="face_is_too_small">Le visage est trop petit</string>
+
+    <string name="please_upload_an_photo_with_a_clear_face_for_best_results_provide_a_close_up_with_a_close_face">Veuillez télécharger une photo avec un visage clair.\nPour de meilleurs résultats, fournissez un gros plan du visage.</string>
+
+    <string name="more_people_in_image">Plus de personnes dans limage</string>
+    <string name="this_image_exceeds_the_limit_of_4_faces_please_upload_a_photo_with_4_people_or_fewer">Cette image dépasse la limite de 4 visages\nVeuillez télécharger une photo avec 4 personnes ou moins.</string>
+
+    <string name="try_another_image">Essayez une autre image</string>
+    <string name="tip_find_the_image_that_best_captures_your_essence_select_one_image_to_swap_your_face">Astuce : Trouvez limage qui capture le mieux votre essence\nSélectionnez une image pour changer votre visage</string>
+
+    <string name="face_detection_failed">Échec de la détection du visage</string>
+
+    <string name="app_name">Nature Photo Frames and Editor</string>
+    <string name="blend_frame">Cadres de mélange</string>
+    <string name="blend_your_photos_in_the_frame">Mélangez vos photos dans le cadre</string>
+    <string name="border">Frontière</string>
+    <string name="check_our_more_applications_here">Découvrez nos autres applications ici</string>
+    <string name="collection_of_your_creations">Collection de vos créations</string>
+    <string name="creations">créations</string>
+    <string name="double_frame">Cadres doubles</string>
+    <string name="double_frames">Cadres doubles</string>
+    <string name="exit">Sortie</string>
+    <string name="exit_msg">Merci d\'utiliser notre application.</string>
+    <string name="exit_msg_dis">Quelle a été votre expérience avec notre Cadres photo nature!.</string>
+    <string name="filters">Filtres</string>
+    <string name="frames">Cadres</string>
+    <string name="make_good_frames_with_your_photos">Faites de bons cadres avec vos photos</string>
+    <string name="more">Plus</string>
+    <string name="ok">D\'accord</string>
+    <string name="please_encourage_us_by_giving_5_star_rating">Veuillez nous encourager en donnant 5 étoiles</string>
+    <string name="rate_us">Évaluez nous</string>
+    <string name="save">sauvegarder</string>
+    <string name="share">Partager</string>
+    <string name="single_frame">Cadres simples</string>
+    <string name="stickers">Autocollants</string>
+    <string name="text">Texte</string>
+    <string name="color">Couleur :</string>
+    <string name="enter_text">Entrez du texte..</string>
+    <string name="from_camera">Depuis votre appareil photo</string>
+    <string name="new_picture">Nouvelle photo</string>
+    <string name="select_gallery">Sélectionnez dans la galerie</string>
+    <string name="select_option">Sélectionnez l\'option</string>
+    <string name="shadow">Ombre:</string>
+    <string name="style">Style:</string>
+    <string name="take_camera">Prendre de la caméra</string>
+    <string name="update_msg">Nouvelle version disponible. Mettez à jour l\'application pour plus de fonctionnalités et de corrections de bugs.</string>
+    <string name="update">MISE À JOUR</string>
+    <string name="select_language">Choisir la langue</string>
+    <string name="language_settings">Paramètres de langue</string>
+    <string name="authentication_failed">Authentification échouée.</string>
+    <string name="no_internet">Vérifiez la connexion Internet!</string>
+    <string name="permission_request_msg">Sans autorisation, l\'application ne fonctionnera pas correctement.</string>
+    <string name="permission_request">Demande d\'autorisation.</string>
+    <string name="cancel">Annuler</string>
+    <string name="blend">Mélange</string>
+    <string name="download_msg">Voulez-vous vraiment télécharger?</string>
+    <string name="facebook">Facebook</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="twitter">Twitter</string>
+    <string name="instagram">Instagram</string>
+    <string name="my_album">Mon album</string>
+    <string name="my_creations">Mon album</string>
+    <string name="no_imgaes">Aucun Imgaes à montrer</string>
+    <string name="downloading_frame">Cadre de téléchargement</string>
+    <string name="change_image">Changer l\'image!</string>
+    <string name="change_img_msg">Si vous souhaitez changer votre image, double-cliquez sur votre image!</string>
+    <string name="change_msg">Voulez-vous vraiment changer l\'image?</string>
+    <string name="mark_text">Voulez-vous vraiment enregistrer avec un filigrane ou sans filigrane. Pour obtenir aucun filigrane, procédez à la récompense de la vidéo.</string>
+    <string name="mark_true">marque</string>
+    <string name="mark_false">Pas de marque</string>
+    <string name="require_attention">Télécharger l\'image!</string>
+    <string name="occasion_frames">Cadres Occasionnels</string>
+    <string name="vertical">Autres créations</string>
+    <string name="horizontal">Créations de la nature</string>
+    <string name="photo_mixer">Mélangeur de photos</string>
+    <string name="mix_your_photos_with_your_background">Mélangez vos photos avec votre arrière-plan</string>
+    <string name="blend_frames">Mélanger les cadres</string>
+    <string name="photo_blend">Mélange de photos</string>
+    <string name="start_mixing">Commencer le mixage</string>
+    <string name="photo_collage">Collage de photos</string>
+    <string name="make_amazing_photos_with_college">Faites des photos incroyables avec le collège.</string>
+    <string name="our_apps">Nos applications</string>
+    <string name="explore_more_apps_form_us">Découvrez plus d\'applications de notre part.</string>
+    <string name="add_foreground">Ajouter un premier plan</string>
+    <string name="add_background">Ajouter un arrière-plan</string>
+    <string name="back">Arrière</string>
+    <string name="fore">Avant</string>
+    <string name="single_photo_frame">Cadres photo simples</string>
+    <string name="blend_photo_frame">Mélanger les cadres photo</string>
+    <string name="double_photo_frame">Cadres photo doubles</string>
+    <string name="trending">Tendance</string>
+    <string name="mountain">Montagne</string>
+    <string name="cake">Gâteau</string>
+    <string name="bike">Bicyclette</string>
+    <string name="cup">tasse</string>
+    <string name="village">Village</string>
+    <string name="beach">plage</string>
+    <string name="hoarding">Palissade</string>
+    <string name="waterfall">Cascade</string>
+    <string name="wild">Sauvage</string>
+    <string name="romantic">Romantique</string>
+    <string name="garden">Jardin</string>
+    <string name="hor_frames">Cadres horizontaux</string>
+    <string name="ver_frames">Cadres verticaux</string>
+    <string name="add_new">Ajouter</string>
+    <string name="swap">Échanger</string>
+    <string name="delete">Supprimer</string>
+    <string name="fill">Remplir</string>
+    <string name="inside">À l\'intérieur</string>
+    <string name="horizontal_b">horizontal</string>
+    <string name="vertical_b">Vertical</string>
+    <string name="zoom_in">Zoom avant</string>
+    <string name="zoom_out">Zoom arrière</string>
+    <string name="select_a_grid_to_edit">Sélectionnez une grille à modifier.</string>
+    <string name="select_another_grid_to_swap">Sélectionnez une autre grille à échanger !</string>
+    <string name="right">Droit</string>
+    <string name="up">Haut</string>
+    <string name="down">Bas</string>
+    <string name="left">Gauche</string>
+    <string name="layout">Mise en page</string>
+    <string name="blur">Flou</string>
+    <string name="background">Arrière-plan</string>
+    <string name="space">Espace</string>
+    <string name="ratio">Ratio</string>
+    <string name="text_c">Texte</string>
+    <string name="filter">Filtre</string>
+    <string name="corner">Coin</string>
+    <string name="space_sp">Espace</string>
+    <string name="size_sp">Taille</string>
+    <string name="save_cimg">Voulez-vous enregistrer l\'image ?</string>
+    <string name="no">Non</string>
+    <string name="cancel_ne">Annuler</string>
+    <string name="yes">Oui</string>
+    <string name="saving_img">Enregistrement de l\'image...</string>
+    <string name="please_rate_us_5_star">Please Rate Us 5 Star</string>
+    <string name="choose_an_action">Choisissez une action</string>
+    <string name="share_beautiful_fram">Partagez votre magnifique cadre photo</string>
+    <string name="require_change_image">Changer l\'image!</string>
+    <string name="try_now">Essayez maintenant</string>
+    <string name="loading_ad">Chargement de l\'annonce</string>
+    <string name="loading">Chargement</string>
+    <string name="let_s_start">Commençons</string>
+    <string name="home">Maison</string>
+    <string name="blend_your_photos_nin_frames">mélangez vos photos \ndans des cadres</string>
+    <string name="make_beautiful_single_nphoto_frames">Créez de beaux \ncadres photo uniques</string>
+    <string name="make_beautiful_double_nphoto_frames">Faites de beaux \ncadres photo doubles</string>
+    <string name="please_select_photo_with_nhuman_faces">Veuillez sélectionner une photo avec des visages humains</string>
+    <string name="single_frame_categories">Catégories de cadre unique</string>
+    <string name="double_frame_categories">Catégories de cadres doubles</string>
+    <string name="photo_blend_categories">Catégories de mélange de photos</string>
+    <string name="explore_more_apps_from_us">Explorez plus d\'applications de notre part</string>
+    <string name="preview">Aperçu</string>
+    <string name="the_transparency_will_be_off_once_the_image_identified_adjusted">La transparence sera désactivée une fois l\'image identifiée/ajustée</string>
+    <string name="no_creations_to_show">Aucune création à afficher</string>
+    <string name="languages">Langages</string>
+    <string name="nature_photo_editor_side">Éditeur de photos\n nature</string>
+    <string name="nature_photo_editor_head">Éditeur de photos naturelles</string>
+    <string name="frame_categories">Catégories de cadres</string>
+    <string name="single_frame_frames">Cadres\nuniques</string>
+    <string name="double_frame_frames">Cadres\ndoubles</string>
+    <string name="blend_frame_frames">Mélanger\nles cadres</string>
+    <string name="see_all">Voir tout</string>
+    <string name="font_new">Police de caractère</string>
+    <string name="shadow_new">Ombre</string>
+    <string name="color_new">Couleur</string>
+    <string name="nter_text">Entrez du texte</string>
+
+    <string name="add_image">Ajouter une image</string>
+    <string name="saved_succesfully_album">Enregistré avec succès dans l\'album</string>
+    <string name="try_again">Essayer à nouveau</string>
+
+    <string name="try_demo_images">Essayez les images de démonstration</string>
+    <string name="choose_image_from">Choisir l\'image de</string>
+    <string name="camera">Caméra</string>
+    <string name="gallery">Galerie</string>
+    <string name="are_you_sure_want_to_cancel">Voulez-vous vraiment annuler ?</string>
+    <string name="s">Oui</string>
+    <string name="n">Non</string>
+    <string name="_2d_cartoon">Dessin animé 3D</string>
+    <string name="caricature">Caricature</string>
+    <string name="arcane">Arcane</string>
+    <string name="pixar">Pixar</string>
+    <string name="comic">Comique</string>
+    <string name="illustration">Illustration</string>
+    <string name="hello">Bonjour</string>
+    <string name="inconvenience_acknowledged">Inconvénient reconnu</string>
+    <string name="sorry_for_the_inconvenience_please_try_again_later">Désolé pour le désagrément. Veuillez réessayer plus tard.</string>
+    <string name="got_it">Compris</string>
+    <string name="choose_a_clear_photo">Choisissez une photo claire</string>
+    <string name="noface_warning">Veuillez télécharger une photo claire avec un visage humain</string>
+    <string name="applying_filter_to_you_image">Appliquer un filtre à votre image</string>
+    <string name="preparing_your_toonify_image">Préparer votre image toonify</string>
+    <string name="loading_ad_please_wait">Chargement de l\'annonce, veuillez patienter</string>
+    <string name="before">Avant</string>
+    <string name="after">Après</string>
+    <string name="share_image">Partager l\'image</string>
+    <string name="remove_watermark">Supprimer le filigrane</string>
+    <string name="watch_ad_to_remove_watermark">Regarder la vidéo pour supprimer le filigrane</string>
+    <string name="remove_watermarkk">Supprimer le filigrane</string>
+    <string name="cart">Cadres de dessins animés</string>
+    <string name="cartoon_types">Types de dessins animés</string>
+    <string name="toonify_yourself">Toonify Yourself</string>
+    <string name="make_cartoon">Créez votre propre personnage de dessin animé</string>
+    <string name="arcane_card">Arcane</string>
+    <string name="caricature_card">Caricature</string>
+    <string name="pixar_card">Pixar</string>
+    <string name="illustration_card">Illustration</string>
+    <string name="comic_card">Comique</string>
+    <string name="cartoon_card">Dessin animé 3D</string>
+    <string name="set_frame">Définir le cadre</string>
+    <string name="cartoonizer_limits_reached">Limites du dessinateur atteintes</string>
+    <string name="request_msg">Actuellement, je suis engagé avec des demandes en cours, essayez après quelque temps</string>
+    <string name="choose_frame_type">Choisir le type de cadre</string>
+    <string name="ai_cartoon">Fonctionnalités IA</string>
+    <string name="your_changes_will_be_lost">Vos modifications seront perdues</string>
+    <string name="do_you_want_to_exit">Voulez-vous sortir?</string>
+    <string name="done_erase">faite</string>
+    <string name="zoom_erase">Zoomer l\'image</string>
+    <string name="eraser_erase">Gomme</string>
+    <string name="erase_background">Effacer l\'arrière-plan</string>
+    <string name="remg_background">Supprimer l\'arrière-plan</string>
+    <string name="next">Suivante</string>
+    <string name="try_another">Essaie un autre</string>
+    <string name="creations_my">Mes créations</string>
+    <string name="upgrade_to">Mettre à niveau vers</string>
+    <string name="week_new">Hebdomadaire</string>
+    <string name="week">/Semaine</string>
+    <string name="year_new">Annuelle</string>
+    <string name="new_1799_00_year">₹1799.00/an</string>
+    <string name="_3_days_free_trial">7 jours d\'essai gratuit</string>
+    <string name="most_popular">Le plus populaire</string>
+    <string name="renews_automatically_cancle_anytime">Se renouvelle automatiquement. Annulez à tout moment</string>
+    <string name="terms_of_use">Conditions d\'utilisation</string>
+    <string name="restore">Restaurer</string>
+    <string name="iap_continue">Continuer</string>
+    <string name="no_purchases_found">Aucun achat trouvé</string>
+    <string name="you_have_not_made_any">Vous n\'en avez fait aucun</string>
+    <string name="subcriptions_yet">Abonnements pour le moment.</string>
+    <string name="year">/Année</string>
+    <string name="ai_enhancer">Améliorateur d\'IA</string>
+    <string name="choose_sticker">Choisissez des autocollants</string>
+    <string name="done">Fait</string>
+    <string name="save_image">Enregistrement de l\'image</string>
+    <string name="warning">Avertissement !</string>
+    <string name="changes_will_lost_if_you_go_back">Les modifications seront perdues si vous revenez en arrière</string>
+    <string name="enhancer_card">Améliorateur</string>
+    <string name="you_ve_hit_your_daily_limit">Oops! il semble que vous ayez atteint</string>
+    <string name="your_limit">votre limite quotidienne d\'utilisation</string>
+    <string name="upgrade_topreme">Passez à Premium pour un accès illimité</string>
+    <string name="go_photo_frames_pro">Allez Cadres photo Pro</string>
+    <string name="backgrounds">Arrière-plans</string>
+    <string name="select_backgrounds">Arrière-plan sélectionné</string>
+    <string name="take_a_picture">Prendre une photo</string>
+    <string name="choose_from_gallery">Choisir depuis la galerie</string>
+    <string name="congratulation">Toutes nos félicitations</string>
+    <string name="your_pic_saved_sucessfully">Votre photo est enregistrée \navec succès</string>
+    <string name="set_as_wallpaper">Définir comme\nFond d\'écran</string>
+    <string name="change">Changement</string>
+    <string name="pro">Pro</string>
+    <string name="crop">Recadrer</string>
+    <string name="server_unavailable">Oops! Quelque chose s\'est mal passé.</string>
+    <string name="face_swap">Échange de visage</string>
+    <string name="try_this">Essaye ça</string>
+    <string name="try_this_style">Essayez ce style</string>
+    <string name="add_your_photo">Ajoutez votre photo</string>
+    <string name="your_image">Votre image</string>
+    <string name="style_you_picked">Style que vous avez choisi</string>
+    <string name="replace_image">Remplacer l\'image</string>
+    <string name="generate_your_avatar">Générez votre avatar</string>
+    <string name="processing">Traitement</string>
+    <string name="your_artwork_being_generated">Votre œuvre est en cours de génération...</string>
+    <string name="result">Résultat</string>
+    <string name="save_to_gallery">Sauvegarder dans la gallerie</string>
+    <string name="saved_image">Image enregistrée</string>
+    <string name="share_on_social_media">Partager sur les réseaux sociaux</string>
+    <string name="image_will_not_save_ru_back">L\'image ne sera pas enregistrée. \n Êtes-vous sûr de revenir en arrière ?</string>
+    <string name="no_face_found">Aucun visage trouvé</string>
+    <string name="please_select_image_with_one_face">Veuillez sélectionner Image avec un seul visage</string>
+    <string name="more_than_one_face">Plus d\'un visage dans l\'image</string>
+    <string name="no_internet_connection">Pas de connexion Internet</string>
+    <string name="you_re_offline_n_internet_is_off_turn_on_your_internet_to_continue">Vous êtes hors ligne/Internet est désactivé : activez votre connexion Internet pour continuer.</string>
+    <string name="open_settings">Ouvrir les paramètres</string>
+    <string name="upload_photo_example">Télécharger un exemple de photo</string>
+    <string name="the_best_photo_upload">La meilleure chance d\'obtenir des résultats optimaux est de télécharger la meilleure photo</string>
+    <string name="good_photo_example">Bon exemple de photo</string>
+    <string name="bad_photo_example">Mauvais exemple de photo</string>
+    <string name="watch_ad_for_enhance">Regardez la vidéo pour améliorer la photo</string>
+    <string name="enhance_photo">Améliorer la photo</string>
+    <string name="language">Langue</string>
+    <string name="upload_your_image">Téléchargez votre image</string>
+    <string name="with_enhance">Avec amélioration</string>
+    <string name="without_enhance">Sans rehausser</string>
+    <string name="tutSub1" >Face Swap AI ajoute une touche fantaisiste à la beauté sereine du monde naturel.</string>
+    <string name="tutSub2" >Encadrez vos souvenirs avec les couleurs des grands espaces.</string>
+    <string name="tutSub3" >Où vos photos ne font plus qu\'un avec la beauté du monde naturel.</string>
+    <string name="photo_frame_saved">Cadre photo enregistré</string>
+    <string name="running_face_detection">Exécution de la détection des visages...</string>
+    <string name="download_hd">Télécharger en HD</string>
+    <string name="standard_download">Téléchargement standard</string>
+
+
+    <string name="notification_1">Transformez votre look, réécrivez votre histoire. Nouveau visage, nouvelles possibilités !</string>
+    <string name="notification_2">Effacez l\'ordinaire, embrassez l\'extraordinaire – échangez des visages, répandez des sourires !</string>
+    <string name="notification_3">Débloquez un monde de visages – où chaque échange raconte une nouvelle histoire.</string>
+    <string name="notification_4">Revitalisez la réalité d\'un simple toucher – nouveau visage, aventures infinies !</string>
+    <string name="notification_5">Cadres doubles, visages doubles – redéfinissez la réalité à chaque toucher !</string>
+    <string name="notification_6">Deux visages, un moment – doublez les cadres, doublez l\'excitation !</string>
+    <string name="notification_7">Fusionnez et émergez – où les visages se fondent en un chef-d\'œuvre d\'expression !</string>
+    <string name="notification_8">Dans le royaume des visages, soyez le maître de votre propre histoire d\'échange</string>
+    <string name="notification_9">Visages en fusion, expressions en harmonie – bienvenue dans la révolution du cadre unique !</string>
+    <string name="click_to_open">Cliquez pour ouvrir</string>
+    <string name="go_premium">Passer à Premium</string>
+    <string name="faceIssue">Image non identifiée</string>
+    <string name="faceIssue_two">Veuillez sélectionner une image avec un visage approprié</string>
+    <string name="unlicenced_copy_detected">Copie non autorisée détectée</string>
+    <string name="the_copy_of_the">La copie des cadres photo de nature est non autorisée</string>
+    <string name="please_visit_playstore">Veuillez visiter le Play Store et télécharger une copie sous licence</string>
+    <string name="go_play_store">Aller au Play Store</string>
+    <string name="trending_frames">Cadres tendance</string>
+    <string name="daily_limit_reached">Daily Linit Reached</string>
+    <string name="daily_limit_reached_new">Limite quotidienne atteinte</string>
+    <string name="you_ve_hit_your_daily_limit_new">Vous avez atteint votre limite quotidienne</string>
+    <string name="erveryday_you_can_generate">Vous pouvez générer des images quotidiennement. Passez à la version Pro pour un accès illimité.</string>
+    <string name="get_nature_photo_editor_pro">Obtenez Nature Photo Editor Pro</string>
+    <string name="please_give_us_some_feedback">Merci de nous donner votre avis</string>
+    <string name="best_we_can_get">Le meilleur que nous puissions obtenir</string>
+    <string name="no_thanks">Non merci</string>
+    <string name="get_pro">Obtenir Pro</string>
+    <string name="processing_notify">please wait we are processing you image and we will notify you</string>
+    <string name="processing_completed">Traitement terminé</string>
+    <string name="are_you_sure_see_your_pic">Êtes-vous intéressé par la visualisation d\'une représentation de vous-même?</string>
+    <string name="image_is_processing">Traitement de l\'image en cours. Vous pouvez attendre ou opter pour une notification.</string>
+    <string name="wait">Attendre</string>
+    <string name="notify">Notifier</string>
+    <string name="instantly_swap_faces_for_endless_laugh">Échangez instantanément des visages pour \nrire sans fin ! Faceswap, votre compagnon \nde divertissement</string>
+    <string name="single_frame_frames_main">Cadres simples</string>
+    <string name="elevate_your_photos_with_dual_frames">Rehaussez vos photos avec des cadres \ndoubles</string>
+    <string name="blend_your_photos_with_backgrounds">Fusionnez vos photos avec des \narrière-plans</string>
+    <string name="face_swap_new">Échange de visage</string>
+    <string name="multiple">Multiple</string>
+    <string name="please_wait">Veuillez patienter...</string>
+    <string name="transform_your_saved_images">Transformez vos images enregistrées \ndans une galerie d\'inspiration.</string>
+    <string name="my_creations_new">Mes Créations</string>
+    <string name="multiple_faces">Visages multiples</string>
+    <string name="continue_new">Continuer</string>
+    <string name="select_image">Sélectionner une image</string>
+    <string name="do_you_want_really_exit">Voulez-vous vraiment quitter notre application?\n</string>
+    <string name="go_back">Retourner</string>
+    <string name="ai_frames">Cadres d\'IA</string>
+    <string name="dual_ai_frames">Cadres Double IA</string>
+    <string name="transform_memories">Transformez les moments avec \nCadres Double IA.</string>
+    <string name="thanks_for_using_our_app">Merci d\'utiliser notre application</string>
+    <string name="selected_frame">Cadre Sélectionné</string>
+    <string name="select_category">Sélectionner une catégorie</string>
+    <string name="effortlessly_enhance">Améliorez facilement les images individuelles \navec des outils de retouche précis.</string>
+    <string name="effortlessly_two">Modifiez facilement deux images simultanément \npour des améliorations synchronisées.</string>
+    <string name="individual_moment">Moments Individuels</string>
+    <string name="dual_frames">Cadres Doubles</string>
+    <string name="try_premium">Essayer Premium</string>
+    <string name="single">Unique</string>
+    <string name="doublessss">Double</string>
+    <string name="are_you_sure_want_to_exit">Êtes-vous sûr de vouloir quitter ?</string>
+    <string name="close">Fermer</string>
+    <string name="confirm_delete">Confirmer la suppression...</string>
+    <string name="are_sure_delete_image">Êtes-vous sûr de vouloir supprimer l\'image de l\'album</string>
+    <string name="wellcome_to_gateway">Bienvenue à la Porte</string>
+    <string name="faceswap_ai_ads">Face Swap Ai ajoute une touche fantaisiste à la \nbeauté sereine de la nature</string>
+    <string name="unleash_your_imagination">Libérez votre imagination</string>
+    <string name="frame_your_memories">"Encadrez vos souvenirs avec les couleurs \nde la nature"</string>
+    <string name="tailor_your_ai">Personnalisez votre expérience IA</string>
+    <string name="where_your_photos">Où vos photos fusionnent avec la \nbeauté du monde naturel</string>
+    <string name="Single_Face_Swap_Frames">Échange de visage unique &amp; \n Cadres</string>
+    <string name="Double_Face_Swap_Frames">Échange de deux visages &amp; \nCadres</string>
+    <string name="Blend_Photo_Frames">Fusion de photos\nCadres</string>
+    <string name="Creations">Créations</string>
+    <string name="Pro">Pro</string>
+    <string name="Choose_photo">Choisir une photo</string>
+    <string name="Recently_Used">Récemment utilisé</string>
+    <string name="Camera_Roll">Pellicule</string>
+    <string name="Background">Arrière-plan</string>
+
+
+
+    <string-array name="lang_arr">
+        <item>English</item>
+        <item>Français</item>
+        <item>Español</item>
+        <item>Deutsch</item>
+        <item>Gaeilge</item>
+        <item>Brasil</item>
+        <item>हिंदी</item>
+        <item>తెలుగు</item>
+        <item>اردو</item>
+        <item>বাংলা</item>
+        <item>عربي</item>
+        <item>नेपाली</item>
+        <item>Melayu</item>
+        <item>italiana</item>
+        <item>मराठी</item>
+        <item>தமிழ்</item>
+        <item>ગુજરાતી</item>
+        <item>ಕನ್ನಡ</item>
+        <item>മലയാളം</item>
+        <item>ଓଡିଆ</item>
+    </string-array>
+</resources>

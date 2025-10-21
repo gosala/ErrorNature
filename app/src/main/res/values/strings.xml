@@ -1,0 +1,674 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <string name="app_name">Nature Photo Frames and Editor</string>
+    <string name="app_name_new" translatable="false">Nature Photo Frames</string>
+
+    <!--    Test Ad's-->
+    <!--     <string name="admob_appopenad" translatable="false">ca-app-pub-3940256099942544/9257395921</string>-->
+    <!--    <string name="admob_banner" translatable="false">ca-app-pub-3940256099942544/6300978111</string>-->
+    <!--    <string name="admob_interstitial" translatable="false">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--    <string name="admob_reward" translatable="false">ca-app-pub-3940256099942544/5224354917</string>-->
+    <!--    <string name="admob_native" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="native_ob1" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="native_ob2" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="native_ob3" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>-->
+    <!--    <string name="language_n" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="native_ob1_n" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="native_ob2_n" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="native_ob3_n" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="native_full" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="home_n" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="home_back" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="save_img_n" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="in_app" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="crop_n" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="processing_n" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="result_back" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="choose_img" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="download_img" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="share_frame_n" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="common_n" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="splash_bottom" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="reward_n" translatable="false">ca-app-pub-3940256099942544/5224354917</string>-->
+    <!--    <string name="splash_lang" translatable="false">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--    <string name="splash_home" translatable="false">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--    <string name="result_inter_n" translatable="false">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--    <string name="frame_sec" translatable="false">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--    <string name="select_img" translatable="false">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--    <string name="common_inter" translatable="false">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--    <string name="language_high" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="splash_lang_high" translatable="false">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--    <string name="splash_home_high" translatable="false">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--    <string name="native_ob1_high" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="native_full_high" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="native_ob2_high" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="native_ob3_high" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="in_app_high" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+    <!--    <string name="result_inter_high" translatable="false">ca-app-pub-3940256099942544/1033173712</string>-->
+    <!--    <string name="reward_n_high" translatable="false">ca-app-pub-3940256099942544/5224354917</string>-->
+    <!--    <string name="splash_bottom_high" translatable="false">ca-app-pub-3940256099942544/2247696110</string>-->
+
+    <string name="take_camera">Take from Camera</string>
+    <string name="select_gallery">Select from Gallery</string>
+    <string name="new_picture">New Picture</string>
+    <string name="from_camera">From your Camera</string>
+    <string name="select_option">Select Option</string>
+    <string name="cancel">Cancel</string>
+    <string name="permission_request">Permission request.</string>
+    <string name="permission_request_msg">With out permission app won\'t work properly.</string>
+    <string name="no_internet">Check internet connection!</string>
+    <string name="authentication_failed">Authentication failed.</string>
+
+    <string name="single_frame">Single Frames</string>
+    <string name="blend_frame">Blend Frames</string>
+    <string name="double_frame">Double Frames</string>
+
+
+    <!--admob ads-->
+    <string name="admob_app_id" translatable="false">ca-app-pub-1243010554847983~9315418285</string>
+    <string name="native_ob1" translatable="false">ca-app-pub-1243010554847983/6927848300</string>
+    <string name="native_ob2" translatable="false">ca-app-pub-1243010554847983/4279594112</string>
+    <string name="native_ob3" translatable="false">ca-app-pub-1243010554847983/9386490680</string>
+    <string name="language_n" translatable="false">ca-app-pub-1243010554847983/5260920139</string>
+    <string name="native_ob1_n" translatable="false">ca-app-pub-1243010554847983/5309037503</string>
+    <string name="native_ob2_n" translatable="false">ca-app-pub-1243010554847983/7648853285</string>
+    <string name="native_ob3_n" translatable="false">ca-app-pub-1243010554847983/6335771618</string>
+    <string name="native_full" translatable="false">ca-app-pub-1243010554847983/1369792493</string>
+    <string name="home_n" translatable="false">ca-app-pub-1243010554847983/1230784596</string>
+    <string name="home_back" translatable="false">ca-app-pub-1243010554847983/2080238934</string>
+    <string name="save_img_n" translatable="false">ca-app-pub-1243010554847983/4998639214</string>
+    <string name="in_app" translatable="false">ca-app-pub-1243010554847983/8917702924</string>
+    <string name="crop_n" translatable="false">ca-app-pub-1243010554847983/2682874169</string>
+    <string name="processing_n" translatable="false">ca-app-pub-1243010554847983/7332565615</string>
+    <string name="result_back" translatable="false">ca-app-pub-1243010554847983/7624802552</string>
+    <string name="choose_img" translatable="false">ca-app-pub-1243010554847983/1250965894</string>
+    <string name="download_img" translatable="false">ca-app-pub-1243010554847983/4910400490</string>
+    <string name="share_frame_n" translatable="false">ca-app-pub-1243010554847983/9056710820</string>
+    <string name="common_n" translatable="false">ca-app-pub-1243010554847983/9056710820</string>
+    <string name="splash_lang" translatable="false">ca-app-pub-1243010554847983/7762142159</string>
+    <string name="splash_home" translatable="false">ca-app-pub-1243010554847983/8078655169</string>
+    <string name="result_inter_n" translatable="false">ca-app-pub-1243010554847983/6694864263</string>
+    <string name="frame_sec" translatable="false">ca-app-pub-1243010554847983/5135978810</string>
+    <string name="select_img" translatable="false">ca-app-pub-1243010554847983/8645647289</string>
+    <string name="common_inter" translatable="false">ca-app-pub-1243010554847983/7536563838</string>
+    <string name="splash_bottom" translatable="false">ca-app-pub-1243010554847983/7474805885</string>
+    <string name="reward_n" translatable="false">ca-app-pub-1243010554847983/8821208421</string>
+    <string name="language_high" translatable="false">ca-app-pub-1243010554847983/8267934805</string>
+    <string name="splash_lang_high" translatable="false">ca-app-pub-1243010554847983/3387127307</string>
+    <string name="splash_home_high" translatable="false">ca-app-pub-1243010554847983/1227065491</string>
+    <string name="native_ob1_high" translatable="false">ca-app-pub-1243010554847983/4508637283</string>
+    <string name="native_full_high" translatable="false">ca-app-pub-1243010554847983/6943228931</string>
+    <string name="native_ob2_high" translatable="false">ca-app-pub-1243010554847983/9389444784</string>
+    <string name="native_ob3_high" translatable="false">ca-app-pub-1243010554847983/5450199775</string>
+    <string name="in_app_high" translatable="false">ca-app-pub-1243010554847983/7825065761</string>
+    <string name="result_inter_high" translatable="false">ca-app-pub-1243010554847983/6887388613</string>
+    <string name="reward_n_high" translatable="false">ca-app-pub-1243010554847983/3119565814</string>
+    <string name="splash_bottom_high" translatable="false">ca-app-pub-1243010554847983/7078960308</string>
+
+
+    <!--<string name="ad_unit_id" translatable="false">ca-app-pub-1243010554847983/2022693022</string>
+    <string name="interstitial_ad" translatable="false">ca-app-pub-1243010554847983/6034638964</string>
+    <string name="admob_banner_id" translatable="false">ca-app-pub-1243010554847983/9901183042</string>
+    <string name="admob_reward_id" translatable="false">ca-app-pub-1243010554847983/3938958661</string>
+     <string name="collapcing_banner_ad" translatable="false" >ca-app-pub-1243010554847983/5514654042</string>-->
+
+
+    <string name="facebook_native_id" translatable="false">YOUR_PLACEMENT_ID</string>
+    <string name="facebook_interstitial" translatable="false">YOUR_PLACEMENT_ID</string>
+
+    <string name="icon_desc" translatable="false">Ad icon</string>
+    <string name="image_desc" translatable="false">Ad image</string>
+    <string name="app_email" translatable="false">siriramisetty1255@gmail.com</string>
+    <string name="title_activity_main2" translatable="false">MainActivity</string>
+    <string name="action_settings" translatable="false">Settings</string>
+    <string name="interstitial_ad_sample" translatable="false">Interstitial Ad Sample</string>
+    <string name="start_level" translatable="false">Level 1</string>
+    <string name="next_level" translatable="false">Next Level</string>
+    <string name="error_img_not_found" translatable="false">Oops! please try again.</string>
+    <string name="internal_storage" translatable="false">Internal storage</string>
+    <string name="error_apply_effect" translatable="false">Oops! please try again.</string>
+    <string name="no_whatsapp_app" translatable="false">No Whatsup app</string>
+    <string name="no_facebook_app" translatable="false">No Facebook app</string>
+    <string name="no_instagram_app" translatable="false">No Instagram App</string>
+    <string name="saved_image_message" translatable="false">Photo saved successfully</string>
+    <string name="tab_title_stores" translatable="false">Share</string>
+    <string name="garden_frames" translatable="false">Garden Frames</string>
+    <string name="wild_frames" translatable="false">Wild Frames</string>
+    <string name="waterfall_frames" translatable="false">Waterfall Frames</string>
+    <string name="settings_default_color_confirm" translatable="false">Default Color</string>
+    <string name="settings_bg_color_confirm" translatable="false">Tap here to Confirm</string>
+    <string name="settings_bg_color_dialog" translatable="false">Pick a Color</string>
+    <string name="cancel_btn" translatable="false">Cancel</string>
+    <string name="select_btn" translatable="false">Select</string>
+    <string name="okay_text" translatable="false">Ok</string>
+    <string name="camera_permission_required_msg" translatable="false">Camera Permission Required</string>
+    <string name="camera_permission_granted_msg" translatable="false">Camera Permission Granted</string>
+    <string name="camera_permission_not_granted_msg" translatable="false">Camera permission not granted</string>
+    <string name="canvas_text_color" translatable="false">Color</string>
+    <string name="preview_text" translatable="false">Preview Text</string>
+    <string name="canvas_text_hint" translatable="false">Preview Text</string>
+    <string name="canvas_text_enter_text" translatable="false">Please enter text</string>
+    <string name="directory" translatable="false">Collage Photo Editor</string>
+    <string name="select_more_apps" translatable="false">Select more apps</string>
+    <string name="save_image_directory_error_message" translatable="false">image errror</string>
+    <string name="loading_image" translatable="false">Loading image</string>
+    <string name="effect_parameter_bundle_name" translatable="false">global_parameter</string>
+    <string name="tilt_none" translatable="false">None</string>
+    <string name="tilt_radial" translatable="false">Radial</string>
+    <string name="tilt_linear" translatable="false">Linear</string>
+    <string name="gallery_select_an_album" translatable="false">Select Album</string>
+    <string name="gallery_no_more" translatable="false">No More %d item</string>
+    <string name="gallery_select_one" translatable="false">Select %d item</string>
+    <string name="changelog_full_title" translatable="false">Full Title</string>
+    <string name="changelog_title" translatable="false">Change Log</string>
+    <string name="changelog_show_full" translatable="false">Show Full</string>
+    <string name="changelog_ok_button" translatable="false">Ok</string>
+    <string name="crop_getting_image" translatable="false">Getting the cropped image!</string>
+    <string name="hashtag_twitter" translatable="false">#tag</string>
+    <string name="gallery_lib_max" translatable="false">Max %d</string>
+    <string name="crop_file_name" translatable="false">.appdata</string>
+    <string name="permission_education_message" translatable="false">"Photo access permission is required to create photo collages and to edit photos. Without this permission, application won't work!"</string>
+    <string name="permission_education_title" translatable="false">Permission Denied</string>
+    <string name="save_image_lib_no_camera" translatable="false">There is no Camera app to handle this request!</string>
+    <string name="save_image_lib_no_gallery" translatable="false">There are no gallery applications installed.</string>
+    <string name="collage_lib_delete_message" translatable="false">Do you want to delete image?</string>
+    <string name="recommand_message" translatable="false">Let me recommend you this application!</string>
+
+
+    <string name="bullet_points" translatable="false">&#8226; Click On Frame To Add Image.\n<br />
+                                 &#8226; Double Click To Replace Image.\n<br />
+                                 &#8226; Drag image to whole if not visible fully.<br />
+    </string>
+
+    <string name="exit_msg">Thanks for using our app.</string>
+    <string name="exit_msg_dis">How was your experience with our \n Nature Photo Frames!.</string>
+    <string name="exit">Exit</string>
+    <string name="rate_us">Rate Us</string>
+
+    <!--<string name="admob_app_id" translatable="false">ca-app-pub-1243010554847983~9315418285</string>
+    <string name="ad_unit_id" translatable="false">ca-app-pub-1243010554847983/2399776244</string>
+    <string name="interstitial_ad" translatable="false">ca-app-pub-1243010554847983/6189086712</string>
+    <string name="mid_interstitial_ad" translatable="false">ca-app-pub-1243010554847983/6189086712</string>
+    <string name="high_interstitial_ad" translatable="false">ca-app-pub-1243010554847983/2336498386</string>
+    <string name="all_interstitial_ad" translatable="false">ca-app-pub-1243010554847983/2765811595</string>
+    <string name="admob_banner_id" translatable="false">ca-app-pub-1243010554847983/4063091606</string>
+    <string name="splash_admob_banner_id" translatable="false">ca-app-pub-1243010554847983/1034723685</string>
+    <string name="admob_reward_id" translatable="false">ca-app-pub-1243010554847983/9630618754</string>
+    <string name="admob_reward_high" translatable="false">ca-app-pub-1243010554847983/7760456706</string>
+    <string name="admob_reward_mid" translatable="false">ca-app-pub-1243010554847983/3355584638</string>
+    <string name="admob_reward_all" translatable="false">ca-app-pub-1243010554847983/9630618754</string>
+    <string name="native_high" translatable="false">ca-app-pub-1243010554847983/1449472877</string>
+    <string name="native_mid" translatable="false">ca-app-pub-1243010554847983/3562923379</string>
+    <string name="native_all" translatable="false">ca-app-pub-1243010554847983/2399776244</string>
+    <string name="banner_high" translatable="false">ca-app-pub-1243010554847983/8682672045</string>
+    <string name="banner_mid" translatable="false">ca-app-pub-1243010554847983/4063091606</string>
+    <string name="banner_all" translatable="false">ca-app-pub-1243010554847983/1034723685</string>-->
+
+    <string name="double_frames">Double Frames</string>
+    <string name="album">Album</string>
+    <string name="share">Share</string>
+    <string name="save">Save</string>
+    <string name="text">Text</string>
+    <string name="filters">Filters</string>
+    <string name="border">Border</string>
+    <string name="stickers">Stickers</string>
+    <string name="frames">Frames</string>
+    <string name="add">Add</string>
+    <string name="creations">Creations</string>
+    <string name="more">More</string>
+    <string name="check_our_more_applications_here">Check our more applications here</string>
+    <string name="please_encourage_us_by_giving_5_star_rating">Please encourage us by giving 5 star rating</string>
+    <string name="blend_your_photos_in_the_frame">Blend your photos in the frame</string>
+    <string name="collection_of_your_creations">Collection of your creations</string>
+    <string name="make_good_frames_with_your_photos">Make good frames with your photos</string>
+    <string name="language_settings">Language Settings</string>
+    <string name="select_language">Select Language</string>
+
+    <string name="enter_text">Enter Text..</string>
+    <string name="style">Style :</string>
+    <string name="color">Color :</string>
+    <string name="shadow">Shadow :</string>
+    <string name="update">UPDATE</string>
+    <string name="update_msg">New version available. Update app for more features and bug fixes.</string>
+    <string name="blend">Blend</string>
+    <string name="download_msg">Are you sure, you want to download ?</string>
+    <string name="require_attention">Download Image!</string>
+    <string name="require_change_image">Change Image!</string>
+    <string name="facebook">Facebook</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="twitter">Twitter</string>
+    <string name="instagram">Instagram</string>
+    <string name="my_album">My Album</string>
+    <string name="no_imgaes">No Images to show</string>
+    <string name="downloading_frame">Downloading Frame</string>
+    <string name="change_image">Change Image!</string>
+    <string name="change_img_msg">If you want to change your image, double click on your image!</string>
+    <string name="change_msg">Are you sure, Do you want to change the image?</string>
+    <string name="ok">OK</string>
+
+    <string name="my_creations">My\nCreations</string>
+
+
+    <string name="tutHead1" translatable="false">Welcome to The Gateway</string>
+    <string name="tutHead2" translatable="false">Unleash your Imagination</string>
+    <string name="tutHead3" translatable="false">Tailor your AI Experience</string>
+
+
+    <string name="tutSub1">Face Swap AI adds a whimsical twist to the serene beauty of the natural world.</string>
+    <string name="tutSub2">Frame your memories with the colors of the great outdoors.</string>
+    <string name="tutSub3">Where your photos become one with the beauty of the natural world.</string>
+
+    <string-array name="lang_arr">
+        <item>English</item>
+        <item>Français</item>
+        <item>Español</item>
+        <item>Deutsch</item>
+        <item>Gaeilge</item>
+        <item>Brasil</item>
+        <item>हिंदी</item>
+        <item>తెలుగు</item>
+        <item>اردو</item>
+        <item>বাংলা</item>
+        <item>عربي</item>
+        <item>नेपाली</item>
+        <item>Melayu</item>
+        <item>italiana</item>
+        <item>मराठी</item>
+        <item>தமிழ்</item>
+        <item>ગુજરાતી</item>
+        <item>ಕನ್ನಡ</item>
+        <item>മലയാളം</item>
+        <item>ଓଡିଆ</item>
+    </string-array>
+
+    <!-- -
+        This is an ad unit ID for an interstitial test ad. Replace with your own interstitial ad unit id.
+        For more information, see https://support.google.com/admob/answer/3052638
+    <!- -->
+    <string name="mark_text">Are you sure want to save with a watermark or no watermark. To get no watermark proceed to reward video.</string>
+    <string name="mark_true">Mark</string>
+    <string name="mark_false">No Mark</string>
+    <string name="occasion_frames">Occasion Frames</string>
+    <string name="vertical">Other Creations</string>
+    <string name="horizontal">Nature Creations</string>
+
+    <string name="photo_mixer">Photo Mixer</string>
+    <string name="mix_your_photos_with_your_background">Mix your photos with your background</string>
+    <string name="blend_frames">Blend Frames</string>
+    <string name="photo_blend">Photo Blend</string>
+    <string name="start_mixing">Start Mixing</string>
+    <string name="photo_collage">Photo Collage</string>
+    <string name="make_amazing_photos_with_college">Make amazing Photos with college.</string>
+    <string name="our_apps">Our Apps</string>
+    <string name="explore_more_apps_form_us">Explore more apps form us.</string>
+    <string name="add_foreground">Add Foreground</string>
+    <string name="add_background">Add Background</string>
+    <string name="back">Back</string>
+    <string name="fore">Fore</string>
+    <string name="single_photo_frame">Single Photo Frames</string>
+    <string name="blend_photo_frame">Backgrounds</string>
+    <string name="double_photo_frame">Double Photo Frames</string>
+    <string name="trending">Trending</string>
+    <string name="mountain">Mountain</string>
+    <string name="cake">Cake</string>
+    <string name="bike">Bike</string>
+    <string name="cup">Cup</string>
+    <string name="village">Village</string>
+    <string name="beach">Beach</string>
+    <string name="hoarding">Hoarding</string>
+    <string name="waterfall">Waterfall</string>
+    <string name="wild">Wild</string>
+    <string name="romantic">Romantic</string>
+    <string name="garden">Garden</string>
+    <string name="hor_frames">Horizontal Frames</string>
+    <string name="ver_frames">Vertical Frames</string>
+    <string name="add_new">Add</string>
+    <string name="swap">Swap</string>
+    <string name="delete">Delete</string>
+    <string name="fill">Fill</string>
+    <string name="inside">Inside</string>
+    <string name="horizontal_b">Horizontal</string>
+    <string name="vertical_b">Vertical</string>
+    <string name="zoom_in">Zoom In</string>
+    <string name="zoom_out">Zoom Out</string>
+    <string name="select_a_grid_to_edit">Select a grid to edit.</string>
+    <string name="select_another_grid_to_swap">Select another grid to swap!</string>
+    <string name="right">Right</string>
+    <string name="up">Up</string>
+    <string name="down">Down</string>
+    <string name="left">Left</string>
+    <string name="layout">Layout</string>
+    <string name="blur">Blur</string>
+    <string name="background">Background</string>
+    <string name="space">Space</string>
+    <string name="ratio">Ratio</string>
+    <string name="text_c">Text</string>
+    <string name="filter">Filter</string>
+    <string name="corner">Corner</string>
+    <string name="space_sp">Space</string>
+    <string name="size_sp">Size</string>
+    <string name="save_cimg">Would you like to save image ?</string>
+    <string name="no">No</string>
+    <string name="cancel_ne">Cancel</string>
+    <string name="yes">Yes</string>
+    <string name="saving_img">Saving image...</string>
+    <string name="please_rate_us_5_star">Please Rate Us 5 Star</string>
+    <string name="choose_an_action">Choose an Action</string>
+    <string name="share_beautiful_fram">Share Your Beautiful Photo Frame</string>
+    <string name="try_now">Try Now</string>
+    <string name="home">Home</string>
+    <string name="loading_ad">Loading AD . . .</string>
+    <string name="loading">Loading...</string>
+    <string name="let_s_start">Let\'s Start</string>
+    <string name="blend_your_photos_nin_frames">Blend your photos \nin frames</string>
+    <string name="make_beautiful_single_nphoto_frames">Make beautiful single \nphoto frames</string>
+    <string name="make_beautiful_double_nphoto_frames">Make beautiful double \nphoto frames</string>
+    <string name="please_select_photo_with_nhuman_faces">Please select photo with \nhuman faces</string>
+    <string name="single_frame_categories">Single Frame Categories</string>
+    <string name="double_frame_categories">Double Frame Categories</string>
+    <string name="photo_blend_categories">Photo Blend Categories</string>
+    <string name="explore_more_apps_from_us">Explore more apps from us</string>
+    <string name="preview">Preview</string>
+    <string name="the_transparency_will_be_off_once_the_image_identified_adjusted">The transparency will be off once the image identified/Adjusted</string>
+    <string name="no_creations_to_show">No creations to show.</string>
+    <string name="languages">Languages</string>
+    <string name="nature_photo_editor_side">Nature\nPhoto Editor</string>
+    <string name="nature_photo_editor_head">Nature Photo Editor</string>
+    <string name="frame_categories">Frame Categories</string>
+    <string name="single_frame_frames">Single\nFrames</string>
+    <string name="double_frame_frames">Double\nFrames</string>
+    <string name="blend_frame_frames">Blend\nFrames</string>
+    <string name="see_all">See all</string>
+    <string name="font_new">Font</string>
+    <string name="shadow_new">Shadow</string>
+    <string name="color_new">Color</string>
+    <string name="nter_text">Enter Text</string>
+    <string name="add_image">Add Image</string>
+    <string name="saved_succesfully_album">Saved successfully in Album</string>
+    <string name="try_again">Try Again</string>
+
+
+    <string name="try_demo_images">Try Demo Images</string>
+    <string name="choose_image_from">Choose image from</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="are_you_sure_want_to_cancel">Are you sure want to cancel?</string>
+    <string name="s">Yes</string>
+    <string name="n">No</string>
+    <string name="_2d_cartoon">3D Cartoon</string>
+    <string name="caricature">Caricature</string>
+    <string name="arcane">Arcane</string>
+    <string name="pixar">Pixar</string>
+    <string name="comic">Comic</string>
+    <string name="illustration">Illustration</string>
+    <string name="hello">Hello</string>
+    <string name="inconvenience_acknowledged">Inconvenience acknowledged</string>
+    <string name="sorry_for_the_inconvenience_please_try_again_later">Sorry for the inconvenience. Please try again later.</string>
+    <string name="got_it">Got it</string>
+    <string name="choose_a_clear_photo">Choose a clear photo</string>
+    <string name="noface_warning">Please upload a clear photo with human face</string>
+    <string name="applying_filter_to_you_image">Applying Filter to you Image</string>
+    <string name="preparing_your_toonify_image">Cartoonize your image with AI</string>
+    <string name="loading_ad_please_wait">Loading AD Please Wait</string>
+    <string name="before">Before</string>
+    <string name="after">After</string>
+    <string name="share_image">Share Image</string>
+    <string name="remove_watermark">Remove Watermark</string>
+    <string name="watch_ad_to_remove_watermark">Watch video to remove Watermark</string>
+    <string name="remove_watermarkk">Remove Watermark</string>
+    <string name="cart">Cartoon Frames</string>
+    <string name="cartoon_types">Cartoon Types</string>
+    <string name="toonify_yourself">Toonify Yourself</string>
+    <string name="make_cartoon">Make your own\ncartoon character</string>
+    <string name="arcane_card">Arcane</string>
+    <string name="caricature_card">Caricature</string>
+    <string name="pixar_card">Pixar</string>
+    <string name="illustration_card">Illustration</string>
+    <string name="comic_card">Comic</string>
+    <string name="cartoon_card">3D Cartoon</string>
+    <string name="set_frame">Set Frame</string>
+    <string name="cartoonizer_limits_reached">Cartoonizer limits reached</string>
+    <string name="request_msg">Presently, I\'m engaged with ongoing requests, Try after sometime</string>
+    <string name="choose_frame_type">Choose Frame Type</string>
+    <string name="ai_cartoon">AI Features</string>
+    <string name="your_changes_will_be_lost">Your changes will be lost</string>
+    <string name="do_you_want_to_exit">Do you want to exit?</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment" translatable="false">Hello blank fragment</string>
+    <string name="done_erase">done</string>
+    <string name="zoom_erase">Zoom Image</string>
+    <string name="eraser_erase">Eraser</string>
+    <string name="erase_background">Erase Background</string>
+    <string name="remg_background">Removing Background</string>
+    <string name="next">Next</string>
+    <string name="try_another">Try another</string>
+    <string name="creations_my">My creations</string>
+    <string name="upgrade_to">Upgrade to</string>
+    <string name="week_new">Weekly</string>
+    <string name="week">/Week</string>
+    <string name="year_new">Yearly</string>
+    <string name="new_1799_00_year">₹1799.00/Year</string>
+    <string name="_3_days_free_trial">7 Days Free Trial</string>
+    <string name="most_popular">Most Popular</string>
+    <string name="renews_automatically_cancle_anytime">Renews automatically.Cancle anytime</string>
+    <string name="terms_of_use">Terms of use</string>
+    <string name="restore">Restore</string>
+    <string name="iap_continue">Continue</string>
+    <string name="no_purchases_found">No Purchases Found</string>
+    <string name="you_have_not_made_any">You have not made any</string>
+    <string name="subcriptions_yet">Subcriptions yet.</string>
+    <string name="year">/Year</string>
+    <string name="ai_enhancer">AI Enhancer</string>
+    <string name="choose_sticker">Choose Stickers</string>
+    <string name="done">Done</string>
+    <string name="save_image">Saving Image</string>
+    <string name="warning">Warning !</string>
+    <string name="changes_will_lost_if_you_go_back">Changes will lost, if you go back</string>
+    <string name="enhancer_card">Enhancer</string>
+    <string name="you_ve_hit_your_daily_limit">Oops! it looks like you\'ve reached</string>
+    <string name="your_limit">your daily limit of usage</string>
+    <string name="upgrade_topreme">Upgrade to Premium for Unlimited Access</string>
+    <string name="go_photo_frames_pro">Go Photo Frames Pro</string>
+    <string name="backgrounds">Backgrounds</string>
+    <string name="select_backgrounds">Selected Background</string>
+    <string name="take_a_picture">Take a picture</string>
+    <string name="choose_from_gallery">Choose from gallery</string>
+    <string name="congratulation">Congratulations</string>
+    <string name="your_pic_saved_sucessfully">Your picture is saved \nsuccessfully</string>
+    <string name="set_as_wallpaper">Set as Wallpaper</string>
+    <string name="change">Change</string>
+    <string name="pro">Pro</string>
+    <string name="crop">Crop</string>
+    <string name="server_unavailable">Oops! Something went wrong.</string>
+    <string name="face_swap">Faceswap</string>
+    <string name="try_this">Try this</string>
+    <string name="try_this_style">Try this style</string>
+    <string name="add_your_photo">Add your photo</string>
+    <string name="your_image">Your Image</string>
+    <string name="style_you_picked">Style you picked</string>
+    <string name="replace_image">Replace image</string>
+    <string name="generate_your_avatar">Generate your avatar</string>
+    <string name="processing">Processing</string>
+    <string name="your_artwork_being_generated">Your artwork is being generated...</string>
+    <string name="result">Result</string>
+    <string name="save_to_gallery">Save to gallery</string>
+    <string name="saved_image">Saved Image</string>
+    <string name="share_on_social_media">Share on social media</string>
+    <string name="image_will_not_save_ru_back">Image will not be saved \n Are you sure to go back?</string>
+    <string name="no_face_found">No face found</string>
+    <string name="please_select_image_with_one_face">Please select Image with one face</string>
+    <string name="more_than_one_face">More than one face in Image</string>
+    <string name="no_internet_connection">No Internet Connection</string>
+    <string name="you_re_offline_n_internet_is_off_turn_on_your_internet_to_continue">You\'re offline\n Internet is off - turn on your internet to continue.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="upload_photo_example">Upload photo example</string>
+    <string name="the_best_photo_upload">The best chances of achieving optimal results are \nby uploading the best photo</string>
+    <string name="good_photo_example">Good Photo Example</string>
+    <string name="bad_photo_example">Bad Photo Example</string>
+    <string name="watch_ad_for_enhance">Watch video for enhance photo</string>
+    <string name="enhance_photo">Enhance photo</string>
+    <string name="language">Language</string>
+    <string name="upload_your_image">Upload your image</string>
+    <string name="with_enhance">With enhance</string>
+    <string name="without_enhance">Without enhance</string>
+    <string name="photo_frame_saved">Photo Frame Saved</string>
+    <string name="running_face_detection">Running Face Detection...</string>
+    <string name="download_hd">Download HD</string>
+    <string name="standard_download">Standard Download</string>
+
+    <string name="notification_1">Transform your look, rewrite your story. New face, new possibilities!</string>
+    <string name="notification_2">Erase ordinary, embrace extraordinary – swap faces, spread smiles!</string>
+    <string name="notification_3">Unlock a world of faces – where every swap tells a new tale.</string>
+    <string name="notification_4">Revamp reality with a simple tap – new face, endless adventures!</string>
+    <string name="notification_5">Dual frames, dual faces – redefine reality with every tap!</string>
+
+    <string name="notification_6">wo faces, one moment – double the frames, double the excitement!</string>
+    <string name="notification_7">Merge and emerge – where faces blend into a masterpiece of expression!</string>
+    <string name="notification_8">In the realm of faces, be the master of your own swapstory</string>
+    <string name="notification_9">Faces in fusion, expressions in harmony – welcome to the single frame revolution!</string>
+
+    <string name="click_to_open">Click to open</string>
+    <string name="go_premium">Go Premium</string>
+    <string name="faceIssue">Image Not Identified</string>
+    <string name="faceIssue_two">Please select Image with proper face</string>
+    <string name="unlicenced_copy_detected">Unlicensed Copy Detected</string>
+    <string name="the_copy_of_the">The copy of Nature photo frames is unlicensed</string>
+    <string name="please_visit_playstore">Please visit play store and download licensed copy\"</string>
+    <string name="go_play_store">Go play store</string>
+    <string name="trending_frames">Trending Frames</string>
+    <string name="daily_limit_reached">Daily Linit Reached</string>
+    <string name="daily_limit_reached_new">Daily Limit Reached</string>
+    <string name="you_ve_hit_your_daily_limit_new">You\'ve hit your daily limit</string>
+    <string name="erveryday_you_can_generate">You can generate images on a daily basis. Upgrade to Pro for limitless access.</string>
+    <string name="get_nature_photo_editor_pro">Get Nature photo Editor Pro</string>
+    <string name="please_give_us_some_feedback">Please give us some feedback</string>
+    <string name="best_we_can_get">Best we can get</string>
+    <string name="no_thanks">No, Thanks</string>
+    <string name="get_pro">Get pro</string>
+    <string name="processing_notify">Please wait we are processing you image and we will notify you</string>
+    <string name="processing_completed">Processing Completed</string>
+    <string name="are_you_sure_see_your_pic">Are you interested in viewing a representation of yourself?</string>
+    <string name="image_is_processing">Image processing in progress. You can wait or opt for a notification.</string>
+    <string name="wait">Wait</string>
+    <string name="notify">Notify</string>
+    <string name="instantly_swap_faces_for_endless_laugh">"Instantly swap faces for endless \nlaughs! Faceswap, your fun \ncompanion "</string>
+    <string name="single_frame_frames_main">Single Frames</string>
+    <string name="elevate_your_photos_with_dual_frames">Elevate Your Photos With \nDual Frames</string>
+    <string name="blend_your_photos_with_backgrounds">Blend Your Photos With \nBackgrounds</string>
+    <string name="face_swap_new">Face Swap</string>
+    <string name="multiple">Multiple</string>
+    <string name="please_wait">Please wait...</string>
+    <string name="transform_your_saved_images">Transform your \nsaved images into \na curated gallery of inspiration.</string>
+    <string name="my_creations_new">My Creations</string>
+    <string name="multiple_faces">multifaces</string>
+    <string name="continue_new">Continue</string>
+    <string name="select_image">Select Image</string>
+    <string name="do_you_want_really_exit">Do you really want to exit\nour application?</string>
+    <string name="go_back">Go Back</string>
+    <string name="ai_frames">AI Frames</string>
+    <string name="dual_ai_frames">Dual AI Frames</string>
+    <string name="transform_memories">Transform moments with \nDual AI Frames.</string>
+    <string name="thanks_for_using_our_app">Thanks for using our app</string>
+    <string name="selected_frame">Selected Frame</string>
+    <string name="select_category">Select Category</string>
+    <string name="effortlessly_enhance">Effortlessly enhance individual \nimage frames with precision \nediting tools.</string>
+    <string name="effortlessly_two">Effortlessly edit two image \nframes simultaneously for \nsynchronized enhancements.</string>
+    <string name="individual_moment">Individual Moments</string>
+    <string name="dual_frames">Dual Frames</string>
+
+    <string name="subscribe_now">Subscribe Now</string>
+    <string name="your_subscription_is_auto_renewable_and_you_will_be_charged">Your subscription is Auto-renewable and you will be charged</string>
+    <string name="at_each_billing_cycle_cancel_anytime">at each billing cycle. Cancel anytime</string>
+    <string name="remind_me_later">Remind me later</string>
+    <string name="unlimited_access">Unlimited Access</string>
+    <string name="ad_free_content">Ad Free Content</string>
+    <string name="watermark_free_result">Watermark Free Result</string>
+    <string name="dual_faceswap">Dual Face Swap</string>
+    <string name="f_swap">Face Swap</string>
+    <string name="try_premium">Try Premium</string>
+    <string name="single">Single</string>
+    <string name="doublessss">Double</string>
+    <string name="are_you_sure_want_to_exit">Are you sure want to exit?</string>
+    <string name="close">Close</string>
+    <string name="confirm_delete">Confirm Delete...</string>
+    <string name="are_sure_delete_image">Are you sure you want to delete the image from album</string>
+    <string name="face_swap_n_amp_nsingle_frames"><![CDATA[Face Swap\n& \nSingle Frames]]></string>
+    <string name="choose_language">Choose Language</string>
+    <string name="face_swap_magic">Face swap magic</string>
+    <string name="see_the_world_through_a_different_face">See the world through a different face</string>
+    <string name="let_nature_frame_your_beauty">Let nature frame your beauty.</string>
+    <string name="blend_photo">Blend Photo</string>
+    <string name="merge_memories_create_magic">Merge memories, create magic.</string>
+    <string name="unlimited_faceswaps_and_frames">Unlimited Faceswaps and Frames</string>
+    <string name="overall_app_no_ads_experience">Overall App No Ads Experience</string>
+    <string name="faster_result_and_more_enhancement">Faster Result and more Enhancement</string>
+    <string name="export_avatar_into_high_resolution">Export Avatar into High Resolution</string>
+    <string name="onboarding_slide1_title">Tittle 1</string>
+    <string name="onboarding_slide1_subtitle">Future Baby Predictor</string>
+    <string name="onboarding_slide1_desc">Create your dream baby in seconds!</string>
+
+    <string name="onboarding_slide2_title">Tittle 2</string>
+    <string name="onboarding_slide2_subtitle">Nature vibes</string>
+    <string name="onboarding_slide2_desc">Face scan reveals your true age!</string>
+
+    <string name="onboarding_slide3_title">Tittle 3</string>
+    <string name="onboarding_slide3_subtitle">AI Age Transformer</string>
+    <string name="onboarding_slide3_desc">Watch yourself age in seconds!</string>
+    <string name="face_grouping">Face Grouping</string>
+    <string name="only_upload_your_own_photos_or_authorizeda">Only upload your own photos or authorized</string>
+    <string name="please_grant_storage_access_to_faceswap_magic_go_to_settings_faceswap_magic_permissions_storage"><![CDATA[Please grant storage access to FaceSwap Magic. Go to Settings > FaceSwap Magic > Permissions > Storage.]]></string>
+    <string name="oops_it_looks_like_we_don_t_have_permission_to_access_your_storage">Oops! It looks like we don\'t have permission to access your storage</string>
+    <string name="grant_gallery_permission">Grant Gallery Permission</string>
+
+    <string name="please_grant_storage_access_to_ai_baby_maker_go_to_settings_faceswap_magic_permissions_storage"><![CDATA[Please grant storage access to AI Baby Maker. Go to Settings > FaceSwap Magic > Permissions > Storage.]]></string>
+    <string name="upload_another_photo">Upload Another Photo</string>
+
+    <string name="please_upload_an_image_with_a_face">Please upload an image with a face</string>
+    <string name="face_is_too_small">Face is too small</string>
+    <string name="please_upload_an_photo_with_a_clear_face_for_best_results_provide_a_close_up_with_a_close_face">Please upload an photo with a clear face.\nFor best results, provide a close-up with a close face.</string>
+    <string name="more_people_in_image">More people in image</string>
+    <string name="this_image_exceeds_the_limit_of_4_faces_please_upload_a_photo_with_4_people_or_fewer">This image exceeds the limit of 4 faces\nPlease upload a photo with 4 people or fewer.</string>
+
+    <string name="try_another_image">Try another image</string>
+    <string name="tip_find_the_image_that_best_captures_your_essence_select_one_image_to_swap_your_face">Tip : Find the image that best captures your essence\nSelect one image to swap your face</string>
+    <string name="face_detection_failed">Face detection failed</string>
+    <string name="wellcome_to_gateway">Welcome to the Gateway</string>
+    <string name="faceswap_ai_ads">Face Swap Ai Adds a whimsical twist to the \nserene beauty of the natural world</string>
+    <string name="unleash_your_imagination">Unleash your imagination</string>
+    <string name="frame_your_memories">"Frame your memories with the colors of \n the great outdoors "</string>
+    <string name="tailor_your_ai">Tailor your AI Experience</string>
+    <string name="where_your_photos">Where your photos become one with the \nbeauty of the natural world</string>
+
+    <string name="Single_Face_Swap_Frames">Single Face Swap &amp; \n Frames</string>
+    <string name="Double_Face_Swap_Frames">Double Face Swap &amp; \nFrames</string>
+    <string name="Blend_Photo_Frames">Blend Photo\nFrames</string>
+    <string name="Creations">Creations</string>
+    <string name="Pro">Pro</string>
+    <string name="Choose_photo">Choose photo</string>
+    <string name="Recently_Used">Recently Used</string>
+    <string name="Camera_Roll">Camera Roll</string>
+    <string name="Background">Background</string>
+
+    <string name="Demo">Demo</string>
+    <string name="Gallery_permission_denied">Gallery permission denied</string>
+    <string name="No_Internet_Connection">No Internet Connection</string>
+    <string name="deleted">deleted</string>
+    <string name="Facebook_not_found">Facebook not found</string>
+    <string name="WhatsApp_not_found">WhatsApp not found</string>
+    <string name="Twitter">Twitter not found</string>
+    <string name="Instagram">Instagram not found</string>
+    <string name="Not_Supported">Not Supported</string>
+    <string name="Wallpaper_set_successfully">Wallpaper set successfully</string>
+    <string name="Failed_wallpaper">Failed to set wallpaper</string>
+    <string name="Failed_image">Failed to save image</string>
+    <string name="No_imag">No image to save</string>
+    <string name="Gallery_denied">Gallery permission denied</string>
+    <string name="Please_select">Please select an image</string>
+    <string name="Camera_permission">Camera permission denied</string>
+    <string name="Permission_denied">Permission denied</string>
+    <string name="Please_select_image_first">Please select an image first</string>
+    <string name="Please_upload">Please upload Image</string>
+    <string name="Upload_Another_Image">Upload Another Image</string>
+
+</resources>

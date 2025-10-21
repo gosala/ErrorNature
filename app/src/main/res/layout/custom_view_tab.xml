@@ -1,0 +1,44 @@
+<!-- res/layout/custom_tab_layout.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        app:cardElevation="0dp"
+        android:backgroundTint="@color/transparent"
+        app:cardBackgroundColor="@color/transparent"
+        android:visibility="gone"
+        android:background="@color/transparent"
+        app:cardCornerRadius="20dp">
+
+        <ImageView
+            android:id="@+id/tabIcon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:scaleType="fitXY"
+            android:src="@drawable/single_frame" />
+
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/tabText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:textAlignment="center"
+         android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:fontFamily="@font/shanrp_s_bold"
+        android:textColor="@color/white"
+        android:textSize="18sp" />
+
+</LinearLayout>

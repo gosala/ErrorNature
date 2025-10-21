@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.motion.widget.MotionLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/onboardingRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layoutDescription="@xml/oboarding_main_scene">
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/slider"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.8" />
+
+    <!-- Dots Indicator positioned above nativeAD -->
+    <com.tbuonomo.viewpagerdotsindicator.DotsIndicator
+        android:id="@+id/page_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:layout_marginStart="10dp"
+        android:outlineAmbientShadowColor="@color/white"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/nativeAD"
+        app:layout_constraintStart_toStartOf="parent"
+        app:dotsClickable="true"
+        app:dotsColor="#D4D4D4"
+        app:dotsCornerRadius="10dp"
+        app:visibilityMode="ignore"
+        app:dotsSize="10dp"
+        app:dotsSpacing="3dp"
+        app:dotsStrokeColor="#FFD3D3D3"
+        app:dotsStrokeWidth="2dp"
+        app:selectedDotColor="#EB2727" />
+
+    <!-- Next Button positioned above nativeAD and aligned to end -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/nextBtn"
+        style="@style/Widget.MaterialComponents.Button.TextButton.OnBoardTextButton"
+        android:layout_width="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/shanrp_s_semibold"
+        android:letterSpacing="0"
+        android:maxLines="1"
+        android:visibility="visible"
+        android:text="@string/next"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@+id/nativeAD"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:visibilityMode="ignore" />
+
+    <!-- Skip Button stays aligned with DotsIndicator -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/skipBtn"
+        style="@style/Widget.MaterialComponents.Button.TextButton.OnBoardTextButton"
+        android:layout_marginStart="16dp"
+        android:text="Skip"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/nativeAD"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/page_indicator" />
+
+    <!-- Native Ad FrameLayout at bottom -->
+    <FrameLayout
+        android:id="@+id/nativeAD"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@color/red"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <include
+            android:id="@+id/layoutShimmer"
+            layout="@layout/layout_loading_ads_native" />
+    </FrameLayout>
+
+</androidx.constraintlayout.motion.widget.MotionLayout>

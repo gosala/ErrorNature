@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--    xmlns:tools="http://schemas.android.com/tools"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    android:background="@color/colorPrimary"-->
+<!--    tools:context=".activity.SelectImageActivity">-->
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="@dimen/_10sdp"-->
+<!--        android:layout_marginStart="@dimen/_10sdp"-->
+<!--        android:layout_marginEnd="@dimen/_10sdp"-->
+<!--        android:orientation="vertical">-->
+<!--        <LinearLayout-->
+<!--            android:id="@+id/head"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginBottom="5dp"-->
+<!--            android:background="@drawable/ic_toolbar_design_all"-->
+<!--            android:elevation="5dp"-->
+<!--            android:orientation="horizontal"-->
+<!--            android:translationZ="5dp">-->
+
+<!--            <ImageView-->
+<!--                android:id="@+id/background_back"-->
+<!--                android:layout_width="30dp"-->
+<!--                android:layout_height="30dp"-->
+<!--                android:src="@drawable/ic_arrow_back_black_24dp"-->
+<!--                app:tint="@color/white">-->
+
+<!--            </ImageView>-->
+
+<!--            <TextView-->
+<!--                android:id="@+id/share_frame"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="match_parent"-->
+<!--                android:ellipsize="marquee"-->
+<!--                android:marqueeRepeatLimit="marquee_forever"-->
+<!--                android:singleLine="true"-->
+<!--                android:layout_marginStart="@dimen/_10sdp"-->
+<!--                android:gravity="center"-->
+<!--                android:fontFamily="@font/shanrp_s_semibold"-->
+<!--                android:text="@string/backgrounds"-->
+<!--                android:textAlignment="center"-->
+<!--                android:textColor="#fff"-->
+<!--                android:textSize="20sp"-->
+<!--                android:textStyle="bold" />-->
+
+<!--        </LinearLayout>-->
+<!--        <ScrollView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content">-->
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:orientation="vertical">-->
+
+
+<!--                <androidx.cardview.widget.CardView-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:id="@+id/landscape_frame"-->
+<!--                    android:visibility="gone"-->
+<!--                    app:cardBackgroundColor="@color/colorPrimary"-->
+<!--                    android:layout_marginTop="20dp"-->
+<!--                    android:layout_marginLeft="20dp"-->
+<!--                    android:layout_marginRight="20dp"-->
+<!--                    android:layout_marginBottom="5dp"-->
+<!--                    app:cardCornerRadius="10dp">-->
+<!--                    <RelativeLayout-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content">-->
+<!--                        <androidx.cardview.widget.CardView-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="180dp"-->
+<!--                            app:cardCornerRadius="10dp"-->
+<!--                            app:cardBackgroundColor="@color/colorPrimary"-->
+<!--                            android:id="@+id/card_land">-->
+<!--                            <ImageView-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="match_parent"-->
+<!--                                android:scaleType="centerCrop"-->
+<!--                                android:id="@+id/landscape_image">-->
+<!--                            </ImageView>-->
+<!--                        </androidx.cardview.widget.CardView>-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_marginBottom="10dp"-->
+<!--                            android:layout_marginTop="10dp"-->
+<!--                            android:layout_below="@+id/card_land"-->
+<!--                            android:text="@string/select_backgrounds"-->
+<!--                            android:textColor="@color/white"-->
+<!--                            android:textSize="14sp"-->
+<!--                            android:layout_centerHorizontal="true"-->
+<!--                            android:fontFamily="@font/poppins"-->
+<!--                            >-->
+<!--                        </TextView>-->
+<!--                    </RelativeLayout>-->
+<!--                </androidx.cardview.widget.CardView>-->
+<!--                <androidx.cardview.widget.CardView-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_gravity="center_horizontal"-->
+<!--                    android:id="@+id/portrait_frame"-->
+<!--                    android:layout_marginTop="5dp"-->
+<!--                    app:cardBackgroundColor="@color/colorPrimary"-->
+<!--                    android:layout_marginLeft="20dp"-->
+<!--                    android:layout_marginRight="20dp"-->
+<!--                    android:layout_marginBottom="5dp"-->
+<!--                    app:cardCornerRadius="10dp">-->
+<!--                    <RelativeLayout-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content">-->
+<!--                        <androidx.cardview.widget.CardView-->
+<!--                            android:layout_width="180dp"-->
+<!--                            android:layout_height="280dp"-->
+<!--                            app:cardCornerRadius="10dp"-->
+<!--                            app:cardBackgroundColor="@color/colorPrimary"-->
+<!--                            android:id="@+id/card_portrait">-->
+<!--                            <ImageView-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="match_parent"-->
+<!--                                android:scaleType="centerCrop"-->
+<!--                                android:id="@+id/portrait_image">-->
+<!--                            </ImageView>-->
+<!--                        </androidx.cardview.widget.CardView>-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_marginBottom="10dp"-->
+<!--                            android:layout_marginTop="10dp"-->
+<!--                            android:layout_below="@+id/card_portrait"-->
+<!--                            android:text="@string/select_backgrounds"-->
+<!--                            android:textColor="@color/white"-->
+<!--                            android:textSize="14sp"-->
+<!--                            android:layout_centerHorizontal="true"-->
+<!--                            android:fontFamily="@font/shanrp_s_semibold"-->
+<!--                            >-->
+<!--                        </TextView>-->
+<!--                    </RelativeLayout>-->
+<!--                </androidx.cardview.widget.CardView>-->
+<!--                <LinearLayout-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="horizontal"-->
+<!--                    android:weightSum="2">-->
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="0dp"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_weight="1"-->
+<!--                        android:id="@+id/take_picture"-->
+<!--                        android:layout_gravity="center_horizontal"-->
+<!--                        android:paddingTop="12dp"-->
+<!--                        android:paddingBottom="12dp"-->
+<!--                        android:layout_marginLeft="5dp"-->
+<!--                        android:layout_marginRight="5dp"-->
+<!--                        android:gravity="center_horizontal"-->
+
+<!--                        android:background="@drawable/app_primary_button"-->
+<!--                        android:orientation="horizontal">-->
+<!--                        <ImageView-->
+<!--                            android:layout_width="35dp"-->
+<!--                            android:layout_height="35dp"-->
+<!--                            android:padding="4dp"-->
+<!--                            android:src="@drawable/camera">-->
+<!--                        </ImageView>-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:text="@string/camera"-->
+<!--                            android:layout_gravity="center_vertical"-->
+<!--                            android:fontFamily="@font/shanrp_s_semibold"-->
+<!--                            android:textSize="16sp"-->
+<!--                           android:layout_marginLeft="10dp"-->
+<!--                            android:textColor="@color/white">-->
+<!--                        </TextView>-->
+
+<!--                    </LinearLayout>-->
+
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="0dp"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_weight="1"-->
+<!--                        android:id="@+id/choose_from_gallery"-->
+<!--                        android:layout_gravity="center_horizontal"-->
+<!--                        android:paddingTop="12dp"-->
+<!--                        android:paddingBottom="12dp"-->
+<!--                        android:gravity="center_horizontal"-->
+<!--                        android:layout_marginRight="5dp"-->
+<!--                        android:layout_marginLeft="5dp"-->
+<!--                        android:background="@drawable/app_primary_button"-->
+<!--                        android:orientation="horizontal">-->
+<!--                        <ImageView-->
+<!--                            android:layout_width="35dp"-->
+<!--                            android:layout_height="35dp"-->
+<!--                            android:padding="4dp"-->
+<!--                            android:src="@drawable/image_gallery">-->
+<!--                        </ImageView>-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:text="@string/gallery"-->
+<!--                            android:fontFamily="@font/shanrp_s_semibold"-->
+<!--                            android:layout_gravity="center_vertical"-->
+<!--                            android:textSize="16sp"-->
+<!--                            android:layout_marginLeft="10dp"-->
+<!--                            android:textColor="@color/white">-->
+<!--                        </TextView>-->
+
+<!--                    </LinearLayout>-->
+<!--                </LinearLayout>-->
+
+
+
+<!--               &lt;!&ndash; <TextView-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_gravity="center_horizontal"-->
+<!--                    android:text="Choose from gallery"-->
+<!--                    android:textColor="@color/white"-->
+<!--                   >-->
+<!--                </TextView>&ndash;&gt;-->
+
+<!--            </LinearLayout>-->
+<!--        </ScrollView>-->
+<!--        <FrameLayout-->
+<!--            android:id="@+id/adAtSelectImage"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_gravity="center"-->
+<!--            android:layout_marginTop="15dp"-->
+<!--            android:visibility="visible"-->
+<!--            app:layout_constraintBottom_toBottomOf="parent"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="parent">-->
+<!--            <include-->
+<!--                android:id="@+id/layoutShimmer"-->
+<!--                layout="@layout/layout_loading_ads_native" />-->
+<!--        </FrameLayout>-->
+<!--    </LinearLayout>-->
+<!--</RelativeLayout>-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorPrimary"
+    tools:context=".activity.SelectImageActivity">
+
+    <!-- Main Content Layout -->
+    <LinearLayout
+        android:id="@+id/contentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_above="@+id/adAtSelectImage"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:layout_marginEnd="@dimen/_10sdp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:id="@+id/head"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="5dp"
+            android:background="@drawable/ic_toolbar_design_all"
+            android:elevation="5dp"
+            android:orientation="horizontal"
+            android:translationZ="5dp">
+
+            <ImageView
+                android:id="@+id/background_back"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:padding="2dp"
+                android:src="@drawable/back_n_new"
+                app:tint="@color/white" />
+
+            <TextView
+                android:id="@+id/share_frame"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="2dp"
+                android:ellipsize="marquee"
+                android:gravity="center"
+                android:marqueeRepeatLimit="marquee_forever"
+                android:singleLine="true"
+                android:fontFamily="@font/shanrp_s_semibold"
+                android:text="@string/Background"
+                android:textAlignment="center"
+                android:textColor="#fff"
+                android:textSize="20sp"
+                />
+        </LinearLayout>
+
+        <!-- Scrollable Content -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Landscape Card -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/landscape_frame"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="20dp"
+                    android:layout_marginBottom="5dp"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="@color/colorPrimary"
+                    app:cardCornerRadius="10dp">
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content">
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/card_land"
+                            android:layout_width="match_parent"
+                            android:layout_height="180dp"
+                            app:cardBackgroundColor="@color/colorPrimary"
+                            app:cardCornerRadius="10dp">
+
+                            <ImageView
+                                android:id="@+id/landscape_image"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="centerCrop" />
+                        </androidx.cardview.widget.CardView>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/card_land"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginBottom="10dp"
+                            android:fontFamily="@font/poppins"
+                            android:text="@string/select_backgrounds"
+                            android:textColor="@color/white"
+                            android:textSize="14sp" />
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Portrait Card -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/portrait_frame"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_margin="20dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="5dp"
+                    app:cardBackgroundColor="@color/colorPrimary"
+                    app:cardCornerRadius="10dp">
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content">
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/card_portrait"
+                            android:layout_width="180dp"
+                            android:layout_height="280dp"
+                            app:cardBackgroundColor="@color/colorPrimary"
+                            app:cardCornerRadius="10dp">
+
+                            <ImageView
+                                android:id="@+id/portrait_image"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="centerCrop" />
+                        </androidx.cardview.widget.CardView>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/card_portrait"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginBottom="10dp"
+                            android:fontFamily="@font/shanrp_s_semibold"
+                            android:text="@string/select_backgrounds"
+                            android:textColor="@color/white"
+                            android:textSize="14sp" />
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Buttons Row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="2">
+
+                    <!-- Camera -->
+                    <LinearLayout
+                        android:id="@+id/take_picture"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:background="@drawable/app_primary_button"
+                        android:gravity="center_horizontal"
+                        android:orientation="horizontal"
+                        android:paddingTop="12dp"
+                        android:paddingBottom="12dp">
+
+                        <ImageView
+                            android:layout_width="35dp"
+                            android:layout_height="35dp"
+                            android:padding="4dp"
+                            android:src="@drawable/camera" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginLeft="10dp"
+                            android:fontFamily="@font/shanrp_s_semibold"
+                            android:text="@string/camera"
+                            android:textColor="@color/white"
+                            android:textSize="16sp" />
+                    </LinearLayout>
+
+                    <!-- Gallery -->
+                    <LinearLayout
+                        android:id="@+id/choose_from_gallery"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:background="@drawable/app_primary_button"
+                        android:gravity="center_horizontal"
+                        android:orientation="horizontal"
+                        android:paddingTop="12dp"
+                        android:paddingBottom="12dp">
+
+                        <ImageView
+                            android:layout_width="35dp"
+                            android:layout_height="35dp"
+                            android:padding="4dp"
+                            android:src="@drawable/image_gallery" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_vertical"
+                            android:layout_marginLeft="10dp"
+                            android:fontFamily="@font/shanrp_s_semibold"
+                            android:text="@string/gallery"
+                            android:textColor="@color/white"
+                            android:textSize="16sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+    <!-- Bottom Ad Layout -->
+    <FrameLayout
+        android:id="@+id/adAtSelectImage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_alignParentBottom="true"
+        android:background="@color/colorPrimary"
+        android:visibility="visible">
+
+        <include
+            android:id="@+id/layoutShimmer"
+            layout="@layout/layout_loading_ads_native" />
+    </FrameLayout>
+</RelativeLayout>

@@ -1,0 +1,338 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimary</item>
+        <item name="colorAccent">@color/rose_light</item>
+    </style>
+
+    <style name="AdTheme" parent="@android:style/Theme.Translucent">
+        <!-- No title bar so app name doesn't appear -->
+        <item name="windowActionBar">false</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <!-- Do NOT use fullscreen here -->
+        <item name="android:windowFullscreen">false</item>
+        <!-- Keep system bars behavior normal -->
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+
+    <style name="AppThemeLight" parent="Theme.MaterialComponents.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimary</item>
+        <item name="colorAccent">@color/rose_light</item>
+    </style>
+
+    <style name="NoTintButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@null</item>
+        <!-- Optional: clear any default tint mode -->
+        <item name="backgroundTintMode">src_in</item>
+    </style>
+
+
+    <style name="Widget.MaterialComponents.Button.TextButton.OnBoardTextButton" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@font/nunito_semibold</item>
+        <item name="android:textColor">#A5A5A5</item>
+    </style>
+
+
+    <style name="MyCard">
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:translationZ">3dp</item>
+        <item name="android:layout_margin">5dp</item>
+        <item name="android:elevation">5dp</item>
+        <item name="cardCornerRadius">10dp</item>
+    </style>
+
+    <style name="AppTheme.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="MyTheme" parent="@android:style/Theme.Dialog">
+        <item name="android:alertDialogStyle">@style/CustomAlertDialogStyle</item>
+        <item name="android:textColorPrimary">@color/white</item>
+    </style>
+
+    <style name="CustomAlertDialogStyle">
+        <item name="android:bottomBright">@color/colorPrimary</item>
+        <item name="android:bottomDark">@color/colorPrimary</item>
+        <item name="android:bottomMedium">@color/colorPrimary</item>
+        <item name="android:centerBright">@color/colorPrimary</item>
+        <item name="android:centerDark">@color/colorPrimary</item>
+        <item name="android:centerMedium">@color/colorPrimary</item>
+        <item name="android:fullBright">@color/colorPrimary</item>
+        <item name="android:fullDark">@color/colorPrimary</item>
+        <item name="android:topBright">@color/colorPrimary</item>
+        <item name="android:topDark">@color/colorPrimary</item>
+    </style>
+
+    <style name="shadowBlack" parent="Widget.MaterialComponents.Button">
+        <item name="android:shadowColor">#11333333</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">2</item>
+        <item name="android:shadowRadius">2</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="shadowBlackedit" parent="Widget.MaterialComponents.Button">
+        <item name="android:shadowColor">#11333333</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">6sp</item>
+    </style>
+
+    <style name="DialogAnimations">
+        <item name="android:windowEnterAnimation">@anim/slide_in_up</item>
+        <item name="android:windowExitAnimation">@anim/slide_out_down</item>
+    </style>
+
+    <style name="RatingDialogAnimation">
+        <item name="android:windowEnterAnimation">@anim/scale_in_center</item>
+        <item name="android:windowExitAnimation">@anim/scale_out_center</item>
+    </style>
+
+<style name="AppDialogTheme" parent="Theme.AppCompat.Light.Dialog">
+<!-- Customize your theme here. -->
+<item name="windowActionBar">false</item>
+<item name="android:windowNoTitle">true</item>
+<item name="windowNoTitle">true</item>
+<item name="android:windowBackground">@android:color/transparent</item>
+<!--<item name="windowMinWidthMajor">100%</item>
+<item name="windowMinWidthMinor">65%</item>-->
+</style>
+
+
+    <!-- res/values/styles.xml -->
+<style name="CustomMenuTextStyle" parent="TextAppearance.AppCompat.Body1">
+<item name="android:fontFamily">@font/shanrp_s_semibold</item>
+</style>
+
+
+<style name="tallerBarStyle" parent="@android:style/Widget.SeekBar">
+<item name="android:indeterminateOnly">false</item>
+<item name="android:progressDrawable">@drawable/progress_horizontal_modified</item>
+<item name="android:indeterminateDrawable">@drawable/progress_horizontal_modified</item>
+<item name="android:minHeight">4dip</item>
+<item name="android:maxHeight">10dip</item>
+</style>
+
+
+<style name="AppTheme.Borderless">
+<item name="android:textSize">16sp</item>
+<item name="android:textColor">@color/colorPrimary</item>
+<item name="android:gravity">left|center_horizontal|clip_horizontal</item>
+<item name="android:background">?attr/selectableItemBackground</item>
+<item name="android:minHeight">48dp</item>
+</style>
+
+<style name="btn_custom_style">
+<item name="android:textColor">@color/text_white</item>
+<item name="android:padding">0dp</item>
+<item name="android:drawablePadding">5dp</item>
+<item name="android:background">@color/primary</item>
+</style>
+
+<style name="FullscreenTheme" parent="android:Theme.NoTitleBar">
+<item name="android:windowContentOverlay">@null</item>
+<item name="android:windowBackground">@null</item>
+<item name="metaButtonBarStyle">@style/ButtonBar</item>
+<item name="metaButtonBarButtonStyle">@style/ButtonBarButton</item>
+</style>
+
+    <!-- Backward-compatible version of ?android:attr/buttonBarStyle -->
+<style name="ButtonBar">
+<item name="android:paddingLeft">2dp</item>
+<item name="android:paddingTop">5dp</item>
+<item name="android:paddingRight">2dp</item>
+<item name="android:paddingBottom">0dp</item>
+<item name="android:background">@android:drawable/bottom_bar</item>
+</style>
+
+    <!-- Backward-compatible version of ?android:attr/buttonBarButtonStyle -->
+<style name="ButtonBarButton" />
+
+<style name="AppBaseTheme" parent="android:Theme.Light">
+<item name="colorPrimary">@color/primary</item>
+<item name="colorPrimaryDark">@color/primary_dark</item>
+<item name="colorAccent">@color/accent</item>
+</style>
+
+<style name="canvas_text_toolbar_button_style">
+<item name="android:textSize">@dimen/text_size_medium</item>
+<item name="android:textStyle">bold</item>
+<item name="android:textColor">@color/black</item>
+<item name="android:layout_width">0.0dip</item>
+<item name="android:background">@color/white</item>
+<item name="android:layout_height">wrap_content</item>
+<item name="android:layout_weight">1.0</item>
+</style>
+
+<dimen name="lib_footer_button_padding">10dp</dimen><dimen name="lib_button_style_min_width">80dp
+</dimen><dimen name="lib_button_style_min_height">47dp
+</dimen><dimen name="collage_context_button_style_min_width">50dp</dimen>
+
+    <!-- <style name="mirror_ratio_button_style">
+         <item name="android:textSize">@dimen/_10sdp</item>
+         <item name="android:textStyle">bold</item>
+         <item name="android:textColor">#ffffffff</item>
+         <item name="android:gravity">center</item>
+         <item name="android:background">@drawable/selector_collage_ratio_button</item>
+         <item name="android:layout_width">50dp</item>
+         <item name="android:layout_height">50dp</item>
+         <item name="android:layout_weight">1.0</item>
+         <item name="android:onClick">myClickHandler</item>
+     </style>-->
+<style name="mirror_button_style">
+<item name="android:gravity">bottom|center</item>
+<item name="android:background">@color/primary</item>
+<item name="android:padding">@dimen/padding_small</item>
+<item name="android:layout_width">50.0dip</item>
+<item name="android:layout_height">match_parent</item>
+<item name="android:onClick">myClickHandler</item>
+</style>
+
+<style name="mirror_footer_imagebutton_style">
+<item name="android:textSize">@dimen/text_size_very_small</item>
+<item name="android:textStyle">bold</item>
+<item name="android:textColor">#ffffffff</item>
+<item name="android:gravity">bottom|center</item>
+<item name="android:background">@drawable/collage_footer_button</item>
+<item name="android:paddingTop">@dimen/padding_extra_normal</item>
+<item name="android:paddingBottom">@dimen/padding_small</item>
+<item name="android:layout_width">0.0dip</item>
+<item name="android:layout_height">fill_parent</item>
+<item name="android:singleLine">true</item>
+<item name="android:layout_weight">1.0</item>
+<item name="android:onClick">myClickHandler</item>
+</style><!--<style name="effect_footer_imagebutton_style">
+        <item name="android:textSize">@dimen/_8sdp</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:background">@color/white</item>
+        <item name="android:tint">@color/black</item>
+        <item name="android:paddingTop">@dimen/padding_small</item>
+        <item name="android:paddingBottom">@dimen/padding_small</item>
+        <item name="android:layout_width">0.0dip</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minWidth">@dimen/collage_context_button_style_min_width</item>
+        <item name="android:minHeight">@dimen/collage_context_button_style_min_width</item>
+        <item name="android:drawablePadding">@dimen/padding_small</item>
+        <item name="android:layout_weight">1.0</item>
+        <item name="android:onClick">myClickHandler</item>
+    </style>-->
+
+<style name="effect_header_button_style">
+<item name="android:textColor">@color/black</item>
+<item name="android:layout_width">0.0dip</item>
+<item name="android:layout_height">fill_parent</item>
+<item name="android:layout_weight">1.0</item>
+<item name="android:onClick">myClickHandler</item>
+</style>
+
+    <!--<style name="collage_footer_imagebutton_style">
+        <item name="android:textSize">@dimen/_6sdp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@android:color/black</item>
+        <item name="android:gravity">bottom|center</item>
+        <item name="android:tint">@color/black</item>
+        <item name="android:background">@color/white</item>
+        <item name="android:paddingTop">15dp</item>
+        <item name="android:paddingBottom">15dp</item>
+       &lt;!&ndash; <item name="android:padding">20dp</item>&ndash;&gt;
+       &lt;!&ndash; <item name="android:gravity">center</item>&ndash;&gt;
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        &lt;!&ndash;<item name="android:minWidth">@dimen/_50sdp</item>&ndash;&gt;
+        <item name="android:singleLine">true</item>
+        <item name="android:layout_weight">1.0</item>
+        <item name="android:onClick">myClickHandler</item>
+    </style>
+    <style name="collage_footer_context_imagebutton_style">
+        <item name="android:textSize">@dimen/_6sdp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:gravity">bottom|center</item>
+        <item name="android:background">@drawable/collage_footer_button_context</item>
+        &lt;!&ndash;<item name="android:padding">10dp</item>&ndash;&gt;
+        <item name="android:paddingTop">15dp</item>
+        <item name="android:paddingBottom">15dp</item>
+       &lt;!&ndash; <item name="android:paddingBottom">@dimen/padding_small</item>&ndash;&gt;
+        <item name="android:layout_width">0.0dip</item>
+        <item name="android:layout_height">fill_parent</item>
+        <item name="android:minWidth">@dimen/collage_context_button_style_min_width</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:layout_weight">1.0</item>
+        <item name="android:onClick">myClickHandler</item>
+    </style>-->
+
+<style name="collage_ratio_button_style">
+<item name="android:textSize">@dimen/collage_ratio_text_size</item>
+<item name="android:textStyle">bold</item>
+<item name="android:textColor">#ffffffff</item>
+<item name="android:gravity">center</item>
+<item name="android:background">@drawable/selector_collage_ratio_button</item>
+<item name="android:padding">12.0dip</item>
+<item name="android:layout_width">@dimen/collage_ratio_button_width</item>
+<item name="android:layout_height">@dimen/collage_ratio_button_height</item>
+<item name="android:layout_weight">1.0</item>
+<item name="android:onClick">myClickHandler</item>
+</style>
+
+<style name="gallery_tool_text_style">
+<item name="android:textSize">16sp</item>
+<item name="android:textStyle">bold</item>
+<item name="android:textColor">@color/dark_grey</item>
+<item name="android:gravity">center</item>
+<item name="android:padding">5dp</item>
+<item name="android:clickable">true</item>
+<item name="android:layout_width">wrap_content</item>
+<item name="android:layout_height">fill_parent</item>
+<item name="android:layout_centerVertical">true</item>
+</style>
+
+<style name="effect_seek_bar_style">
+<item name="android:paddingLeft">18.0dip</item>
+<item name="android:paddingRight">18.0dip</item>
+<item name="android:layout_width">fill_parent</item>
+<item name="android:layout_height">wrap_content</item>
+<item name="android:maxHeight">12.0dip</item>
+<item name="android:progress">50</item>
+<item name="android:minHeight">12.0dip</item>
+</style>
+
+<style name="AppTheme.AdAttribution">
+<item name="android:layout_width">wrap_content</item>
+<item name="android:layout_height">wrap_content</item>
+<item name="android:layout_gravity">left</item>
+<item name="android:textColor">#FFFFFF</item>
+<item name="android:textSize">12sp</item>
+<item name="android:text">Ad</item>
+<item name="android:background">#FFCC66</item>
+<item name="android:width">15dp</item>
+<item name="android:height">15dp</item>
+</style>
+
+<style name="TabLayoutStyle" parent="Base.Widget.Design.TabLayout">
+<item name="android:textSize">14sp</item>
+<item name="android:textAllCaps">false</item>
+<item name="fontFamily">@font/shanrp_s_semibold</item>
+</style>
+
+<style name="InsideTabLayout" parent="Base.Widget.Design.TabLayout">
+<item name="android:textSize">14sp</item>
+<item name="android:textAllCaps">false</item>
+<item name="android:textStyle">normal</item>
+<item name="android:titleMarginStart">10dp</item>
+<item name="android:titleMarginEnd">10dp</item>
+
+<item name="fontFamily">@font/shanrp_s_semibold</item>
+</style>
+
+
+    </resources>

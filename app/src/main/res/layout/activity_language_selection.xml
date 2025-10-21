@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorPrimary"
+    tools:context=".activity.LanguageSelectionActivity">
+
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/ic_toolbar_design_all"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/backLanguage"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_alignParentLeft="true"
+            android:padding="5dp"
+            android:src="@drawable/ic_arrow_back_black_24dp"
+            android:visibility="gone"
+            app:tint="@color/white" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:layout_marginStart="10dp"
+            android:fontFamily="@font/shanrp_s_medium"
+            android:gravity="center|start"
+            android:text="@string/choose_language"
+            android:textColor="@color/white"
+            android:textSize="20sp" />
+
+        <ImageView
+            android:id="@+id/languageCheck"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="2dp"
+            android:layout_marginLeft="12dp"
+            android:layout_marginBottom="12dp"
+            android:layout_marginRight="12dp"
+            android:src="@drawable/go_nxt"
+            android:tint="@color/white"
+            tools:ignore="ContentDescription" />
+
+    </RelativeLayout>
+
+    <ScrollView
+        android:id="@+id/scrollViewLang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/native_ad_language_selection"
+        android:layout_below="@id/header"
+        android:layout_marginBottom="10dp"
+        android:scrollbarThumbVertical="@color/white"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/englishLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="English"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/english"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/hindiLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="हिंदी"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/hindi"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/frenchLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="Français"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/french"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/spanishLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="Español"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/spanish"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/germanLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="Deutsch"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/german"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/gaeilgeLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="Gaeilge"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/gaeilge"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/brasilLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="Brasil"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/brasil"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/teluguLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="తెలుగు"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/telugu"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:id="@+id/urduLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="اردو"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/urdu"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/bengaliLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="বাংলা"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/bengali"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:id="@+id/arabicLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="عربي"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/arabic"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/nepaliLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="नेपाली"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/nepali"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/malayLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="Melayu"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/malay"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/italiLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="italiana"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/itali"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/maratiLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="मराठी"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/marati"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/tamilLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="தமிழ்"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/tamil"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/gujaratiLinear"
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="ગુજરાતી"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/gujarati"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/kannadaLinear"
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="ಕನ್ನಡ"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/kannada"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/malayalamLinear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="മലയാളം"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/malayalam"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/oriaLinear"
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:background="@drawable/app_primary_tab_unselected"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:padding="5dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/shanrp_s_medium"
+                    android:gravity="start|center_vertical"
+                    android:text="ଓଡିଆ"
+                    android:textColor="@color/black_text_lan"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/oria"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/radio_button_selector" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <FrameLayout
+        android:id="@+id/native_ad_language_selection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="10dp"
+        android:background="#1B1D21">
+
+        <include
+            android:id="@+id/layoutShimmer"
+            layout="@layout/layout_loading_ads_native" />
+    </FrameLayout>
+
+</RelativeLayout>

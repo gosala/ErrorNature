@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/gift" android:icon="@drawable/ic_gift" app:showAsAction="always"   android:title="@string/add"/>
+
+    <item
+        android:id="@+id/lang" android:iconTint="@color/white" android:icon="@drawable/language" app:showAsAction="always"   android:title="@string/add"/>
+
+</menu>

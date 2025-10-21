@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nature Photo Frames and Editor</string>
+	<string name = "app_name_new" translatable = "false"> إطارات صور الطبيعة </string>
+	<string name = "take_camera"> خذ من الكاميرا </string>
+	<string name = "select_gallery"> حدد من المعرض </string>
+	<string name = "new_picture"> صورة جديدة </string>
+	<string name = "from_camera"> من الكاميرا </string>
+	<string name="choose_language">اختر اللغة</string>
+	<string name="face_swap_magic">سحر تبديل الوجه</string>
+	<string name="see_the_world_through_a_different_face">شاهد العالم من خلال وجه مختلف</string>
+	<string name="let_nature_frame_your_beauty">دع الطبيعة تبرز جمالك.</string>
+	<string name="blend_photo">دمج الصور</string>
+	<string name="merge_memories_create_magic">ادمج الذكريات واصنع السحر.</string>
+	<string name="unlimited_faceswaps_and_frames">تبديلات وجه غير محدودة وإطارات</string>
+	<string name="overall_app_no_ads_experience">تجربة خالية من الإعلانات تمامًا</string>
+	<string name="faster_result_and_more_enhancement">نتائج أسرع وتحسينات أكثر</string>
+	<string name="export_avatar_into_high_resolution">تصدير الصورة الرمزية بدقة عالية</string>
+
+	<string name="onboarding_slide1_title">العنوان 1</string>
+	<string name="onboarding_slide1_subtitle">توقع شكل الطفل المستقبلي</string>
+	<string name="onboarding_slide1_desc">اصنع طفل أحلامك في ثوانٍ!</string>
+
+	<string name="onboarding_slide2_title">العنوان 2</string>
+	<string name="onboarding_slide2_subtitle">أجواء الطبيعة</string>
+	<string name="onboarding_slide2_desc">يكشف فحص الوجه عن عمرك الحقيقي!</string>
+
+	<string name="onboarding_slide3_title">العنوان 3</string>
+	<string name="onboarding_slide3_subtitle">محول العمر بالذكاء الاصطناعي</string>
+	<string name="onboarding_slide3_desc">شاهد نفسك تكبر في ثوانٍ!</string>
+
+	<string name="face_grouping">تجميع الوجوه</string>
+	<string name="only_upload_your_own_photos_or_authorizeda">قم بتحميل صورك أو الصور المصرح بها فقط</string>
+
+	<string name="please_grant_storage_access_to_faceswap_magic_go_to_settings_faceswap_magic_permissions_storage"><![CDATA[يرجى منح FaceSwap Magic إذن الوصول إلى التخزين. انتقل إلى الإعدادات > FaceSwap Magic > الأذونات > التخزين.]]></string>
+
+	<string name="oops_it_looks_like_we_don_t_have_permission_to_access_your_storage">عذرًا! لا نملك إذن الوصول إلى التخزين الخاص بك</string>
+	<string name="grant_gallery_permission">منح إذن المعرض</string>
+
+	<string name="please_grant_storage_access_to_ai_baby_maker_go_to_settings_faceswap_magic_permissions_storage"><![CDATA[يرجى منح AI Baby Maker إذن الوصول إلى التخزين. انتقل إلى الإعدادات > FaceSwap Magic > الأذونات > التخزين.]]></string>
+
+	<string name="upload_another_photo">تحميل صورة أخرى</string>
+	<string name="please_upload_an_image_with_a_face">يرجى تحميل صورة تحتوي على وجه</string>
+	<string name="face_is_too_small">الوجه صغير جدًا</string>
+
+	<string name="please_upload_an_photo_with_a_clear_face_for_best_results_provide_a_close_up_with_a_close_face">يرجى تحميل صورة بوجه واضح.\nللحصول على أفضل النتائج، قم بتوفير صورة مقربة</string>
+
+	<string name="more_people_in_image">أشخاص كثيرون في الصورة</string>
+	<string name="this_image_exceeds_the_limit_of_4_faces_please_upload_a_photo_with_4_people_or_fewer">تتجاوز هذه الصورة حد 4 وجوه\nيرجى تحميل صورة تحتوي على 4 أشخاص أو أقل.</string>
+
+	<string name="try_another_image">جرّب صورة أخرى</string>
+	<string name="tip_find_the_image_that_best_captures_your_essence_select_one_image_to_swap_your_face">نصيحة: اختر الصورة التي تعكس شخصيتك بأفضل شكل\nاختر صورة واحدة لتبديل الوجه</string>
+
+	<string name="face_detection_failed">فشل اكتشاف الوجه</string>
+
+	<string name="subscribe_now">اشترك الآن</string>
+	<string name="your_subscription_is_auto_renewable_and_you_will_be_charged">اشتراكك قابل للتجديد تلقائيًا وسيتم تحصيل الرسوم منك</string>
+	<string name="at_each_billing_cycle_cancel_anytime">في كل دورة فوترة. يمكنك إلغاء الاشتراك في أي وقت</string>
+	<string name="remind_me_later">ذكرني لاحقًا</string>
+	<string name="unlimited_access">وصول غير محدود</string>
+	<string name="ad_free_content">محتوى خالي من الإعلانات</string>
+	<string name="watermark_free_result">نتيجة خالية من العلامات المائية</string>
+	<string name="dual_faceswap">مبادلة الوجوه المزدوجة</string>
+	<string name="f_swap">مبادلة الوجوه</string>
+
+	<string name = "select_option"> حدد خيار </string>
+	<string name = "cancel"> إلغاء </string>
+	<string name = "permission_request"> طلب الإذن. </string>
+	<string name = "permission_request_msg"> بدون إذن التطبيق لن يعمل بشكل صحيح. </string>
+	<string name = "no_internet"> تحقق من الاتصال بالإنترنت! </string>
+	<string name = "authentication_failed"> فشلت المصادقة. </string>
+	<string name = "single_frame"> إطارات مفردة </string>
+	<string name = "blend_frame"> دمج الإطارات </string>
+	<string name = "double_frame"> إطارات مزدوجة </string>
+	<string name = "exit_msg"> شكرًا لاستخدام تطبيقنا. </string>
+	<string name = "exit_msg_dis"> كيف كانت تجربتك مع \ n إطارات صور الطبيعة !. </string>
+	<string name = "exit"> خروج </string>
+	<string name = "rate_us"> قيمنا </string>
+	<string name = "double_frames"> إطارات مزدوجة </string>
+	<string name = "album"> الألبوم </string>
+	<string name = "share"> مشاركة </string>
+	<string name = "save"> حفظ </string>
+	<string name = "text"> نص </string>
+	<string name = "filters"> عوامل التصفية </string>
+	<string name = "border"> الحدود </string>
+	<string name = "stickers"> ملصقات </string>
+	<string name = "frames"> الإطارات </string>
+	<string name = "add"> Add </string>
+	<string name = "creations"> إبداعات </string>
+	<string name = "more"> المزيد </string>
+	<string name = "check_our_more_applications_here"> تحقق من المزيد من التطبيقات هنا </string>
+	<string name = "please_encourage_us_by_giving_5_star_rating"> يرجى تشجيعنا بإعطاء تقييم 5 نجوم </string>
+	<string name = "blend_your_photos_in_the_frame"> امزج صورك في الإطار </string>
+	<string name = "collection_of_your_creations"> مجموعة من إبداعاتك </string>
+	<string name = "make_good_frames_with_your_photos"> أنشئ إطارات جيدة لصورك </string>
+	<string name = "language_settings"> إعدادات اللغة </string>
+	<string name = "select_language"> حدد اللغة </string>
+	<string name = "enter_text"> أدخل النص .. </string>
+	<string name = "style"> النمط: </string>
+	<string name = "color"> اللون: </string>
+	<string name = "shadow"> الظل: </string>
+	<string name = "update"> UPDATE </string>
+	<string name = "update_msg"> يتوفر إصدار جديد. تحديث التطبيق لمزيد من الميزات وإصلاحات الأخطاء. </string>
+	<string name = "blend"> مزيج </string>
+	<string name = "download_msg"> هل أنت متأكد أنك تريد التنزيل؟ </string>
+	<string name = "require_attention"> تنزيل الصورة! </string>
+	<string name = "require_change_image"> تغيير الصورة! </string>
+	<string name = "facebook"> Facebook </string>
+	<string name = "whatsapp"> WhatsApp </string>
+	<string name = "twitter"> Twitter </string>
+	<string name = "instagram"> Instagram </string>
+	<string name = "my_album"> ألبومي </string>
+	<string name = "my_creations"> ألبومي </string>
+	<string name = "no_imgaes"> لا توجد صور للعرض </string>
+	<string name = "downloading_frame"> تنزيل الإطار </string>
+	<string name = "change_image"> تغيير الصورة! </string>
+	<string name = "change_img_msg"> إذا كنت تريد تغيير صورتك ، فانقر نقرًا مزدوجًا على صورتك! </string>
+	<string name = "change_msg"> هل أنت متأكد ، هل تريد تغيير الصورة؟ </string>
+	<string name = "ok"> موافق </string>
+	<string name = "mark_text"> هل تريد بالتأكيد الحفظ بعلامة مائية أو بدون علامة مائية. للحصول على أي علامة مائية ، انتقل إلى مكافأة الفيديو. </string>
+	<string name = "mark_true"> تمييز </string>
+	<string name = "mark_false"> بلا علامة </string>
+	<string name = "occasion_frames"> إطارات المناسبات </string>
+	<string name = "vertical"> إبداعات أخرى </string>
+	<string name = "horizontal"> إبداعات الطبيعة </string>
+
+	<string name = "photo_mixer"> برنامج دمج الصور </string>
+	<string name = "mix_your_photos_with_your_background"> امزج صورك مع الخلفية </string>
+	<string name = "blend_frames"> دمج الإطارات </string>
+	<string name = "photo_blend"> مزيج الصور </string>
+	<string name = "start_mixing"> بدء الخلط </string>
+	<string name = "photo_collage"> صورة مجمعة </string>
+	<string name = "make_amazing_photos_with_college"> اصنع صورًا مذهلة مع الكلية. </string>
+	<string name = "our_apps"> تطبيقاتنا </string>
+	<string name = "explore_more_apps_form_us"> استكشف المزيد من التطبيقات منا. </string>
+	<string name = "add_foreground"> إضافة مقدمة </string>
+	<string name = "add_background"> إضافة خلفية </string>
+	<string name = "back"> للخلف </string>
+	<string name = "fore"> المقدمة </string>
+	<string name = "single_photo_frame"> إطارات الصور الفردية </string>
+	<string name = "blend_photo_frame"> دمج إطارات الصور </string>
+	<string name = "double_photo_frame"> إطارات صور مزدوجة </string>
+	<string name = "trending"> الشائع </string>
+	<string name = "mountain"> جبل </string>
+	<string name = "cake"> كعكة </string>
+	<string name = "bike"> الدراجة </string>
+	<string name = "cup"> كأس </string>
+	<string name = "village"> القرية </string>
+	<string name = "beach"> الشاطئ </string>
+	<string name = "hoarding"> اكتناز </string>
+	<string name = "waterfall"> الشلال </string>
+	<string name = "wild"> Wild </string>
+	<string name = "romantic"> رومانسي </string>
+	<string name = "garden"> حديقة </string>
+	<string name = "hor_frames"> إطارات أفقية </string>
+	<string name = "ver_frames"> إطارات عمودية </string>
+	<string name = "add_new"> إضافة </string>
+	<string name = "swap"> مبادلة </string>
+	<string name = "delete"> حذف </string>
+	<string name = "fill"> تعبئة </string>
+	<string name = "inside"> داخل </string>
+	<string name = "horizontal_b"> أفقي </string>
+	<string name = "vertical_b"> عمودي </string>
+	<string name = "zoom_in"> تكبير </string>
+	<string name = "zoom_out"> تصغير </string>
+	<string name = "select_a_grid_to_edit"> حدد شبكة لتحريرها. </string>
+	<string name = "select_another_grid_to_swap"> حدد شبكة أخرى للتبديل! </string>
+	<string name = "right"> اليمين </string>
+	<string name = "up"> Up </string>
+	<string name = "down"> أسفل </string>
+	<string name = "left"> يسار </string>
+	<string name = "layout"> التخطيط </string>
+	<string name = "blur"> Blur </string>
+	<string name = "background"> الخلفية </string>
+	<string name = "space"> مسافة </string>
+	<string name = "ratio"> نسبة </string>
+	<string name = "text_c"> نص </string>
+	<string name = "filter"> عامل التصفية </string>
+	<string name = "corner"> ركن </string>
+	<string name = "space_sp"> مسافة </string>
+	<string name = "size_sp"> الحجم </string>
+	<string name = "save_cimg"> هل ترغب في حفظ الصورة؟ </string>
+	<string name = "no"> لا </string>
+	<string name = "cancel_ne"> إلغاء </string>
+	<string name = "yes"> نعم </string>
+	<string name = "saving_img"> حفظ الصورة ... </string>
+	<string name = "please_rate_us_5_star"> يرجى تقييمنا بـ 5 نجوم </string>
+	<string name = "choose_an_action"> اختر إجراءً </string>
+	<string name = "share_beautiful_fram"> شارك إطار صورتك الجميلة </string>
+	<string name = "try_now"> جرب الآن </string>
+	<string name = "home"> الصفحة الرئيسية </string>
+	<string name = "loading_ad"> تحميل AD. . . </string>
+	<string name = "loading"> جارٍ التحميل ... </string>
+	<string name = "let_s_start"> فلنبدأ </string>
+	<string name = "blend_your_photos_nin_frames"> امزج صورك \ تسعة إطارات </string>
+	<string name = "make_beautiful_single_nphoto_frames"> اصنع إطارات صور فردية \ n جميلة </string>
+	<string name = "make_beautiful_double_nphoto_frames"> إنشاء إطارات صور مزدوجة \ n جميلة </string>
+	<string name = "please_select_photo_with_nhuman_faces"> يُرجى تحديد صورة \ n بوجوه بشرية </string>
+	<string name = "single_frame_categories"> فئات الإطار الفردي </string>
+	<string name = "double_frame_categories"> فئات الإطار المزدوج </string>
+	<string name = "photo_blend_categories"> فئات مزيج الصور </string>
+	<string name = "explore_more_apps_from_us"> استكشف المزيد من التطبيقات منا </string>
+	<string name = "preview"> معاينة </string>
+    <string name="the_transparency_will_be_off_once_the_image_identified_adjusted">سيتم إيقاف الشفافية بمجرد تحديد الصورة / تعديلها</string>
+    <string name="no_creations_to_show">لا توجد إبداعات للعرض</string>
+	<string name="languages">اللغات</string>
+	<string name="nature_photo_editor_side">الطبيعة محرر الصور</string>
+	<string name="nature_photo_editor_head">محرر صور الطبيعة</string>
+	<string name="frame_categories">فئات الإطارات</string>
+	<string name="single_frame_frames">إطارات \ n مفردة</string>
+	<string name="double_frame_frames">إطارات \ n مزدوجة</string>
+	<string name="blend_frame_frames">دمج \ n الإطارات</string>
+	<string name="see_all">اظهار الكل</string>
+	<string name="font_new">الخط</string>
+	<string name="shadow_new">ظل</string>
+	<string name="color_new">لون</string>
+	<string name="nter_text">أدخل النص</string>
+
+	<string name="add_image">إضافة صورة</string>
+	<string name="saved_succesfully_album">تم الحفظ بنجاح في الألبوم</string>
+	<string name="try_again">حاول ثانية</string>
+
+	<string name = "try_demo_images"> جرب الصور التجريبية </string>
+	<string name = "choose_image_from"> اختر صورة من </string>
+	<string name = "camera"> الكاميرا </string>
+	<string name = "gallery"> المعرض </string>
+	<string name = "are_you_sure_want_to_cancel"> هل أنت متأكد من أنك تريد الإلغاء؟ </string>
+	<string name = "s"> نعم </string>
+	<string name = "n"> لا </string>
+	<string name = "_2d_cartoon"> كارتون ثلاثي الأبعاد </string>
+	<string name = "caricature"> كاريكاتير </string>
+	<string name = "arcane"> Arcane </string>
+	<string name = "pixar"> Pixar </string>
+	<string name = "comic"> فكاهي </string>
+	<string name = "illustration"> توضيح </string>
+	<string name = "hello"> مرحبًا </string>
+	<string name = "inconvenience_acknowledged"> الإقرار بالإزعاج </string>
+	<string name = "sorry_for_the_inconvenience_please_try_again_later"> نأسف للإزعاج. يرجى المحاولة مرة أخرى في وقت لاحق. </string>
+	<string name = "got_it"> حسنًا </string>
+	<string name = "choose_a_clear_photo"> اختر صورة واضحة </string>
+	<string name = "noface_warning"> يرجى تحميل صورة واضحة ذات وجه بشري </string>
+	<string name = "applying_filter_to_you_image"> تطبيق مرشح على صورتك </string>
+	<string name = "preparing_your_toonify_image"> تحضير صورتك toonify </string>
+	<string name = "loading_ad_please_wait"> تحميل إعلان الرجاء الانتظار </string>
+	<string name = "before"> قبل </string>
+	<string name = "after"> بعد </string>
+	<string name = "share_image"> مشاركة الصورة </string>
+	<string name = "remove_watermark"> إزالة العلامة المائية </string>
+	<string name = "watch_ad_to_remove_watermark"> شاهد الفيديو لإزالة العلامة المائية </string>
+	<string name = "remove_watermarkk"> إزالة العلامة المائية </string>
+	<string name = "cart"> إطارات الرسوم المتحركة </string>
+	<string name = "cartoon_types"> أنواع الرسوم المتحركة </string>
+	<string name = "toonify_yourself"> توحد نفسك </string>
+	<string name = "make_cartoon"> اصنع شخصية الكارتون الخاصة بك </string>
+	<string name = "arcane_card"> غامض </string>
+	<string name = "caricature_card"> كاريكاتير </string>
+	<string name = "pixar_card"> بيكسار </string>
+	<string name = "illustration_card"> توضيح </string>
+	<string name = "comic_card"> فكاهي </string>
+	<string name = "cartoon_card"> كارتون ثلاثي الأبعاد </string>
+	<string name = "set_frame"> تعيين الإطار </string>
+	<string name = "cartoonizer_limits_reached"> تم بلوغ حدود رسام الكارتون </string>
+	<string name = "request_msg"> في الوقت الحالي ، أنا منخرط في الطلبات الجارية ، حاول بعد قليل </string>
+	<string name = "choose_frame_type"> اختر نوع الإطار </string>
+	<string name = "ai_cartoon"> ميزات الذكاء الاصطناعي </string>
+    <string name="your_changes_will_be_lost">سيتم فقدان التغييرات الخاصة بك</string>
+	<string name="do_you_want_to_exit">هل تريد الخروج؟</string>
+    <string name="done_erase">منتهي</string>
+    <string name="zoom_erase">تكبير الصورة</string>
+	<string name="eraser_erase">ممحاة</string>
+	<string name="erase_background">محو الخلفية</string>
+    <string name="remg_background">إزالة الخلفية</string>
+    <string name="next">التالي</string>
+    <string name="try_another">جرب شئ اخر</string>
+    <string name="creations_my">إبداعات بلادي</string>
+    <string name="upgrade_to">ترقية الى</string>
+    <string name="week_new">أسبوعي</string>
+    <string name="week">/أسبوع</string>
+    <string name="year_new">سنوي</string>
+	<string name="new_1799_00_year">1799.00 دولارًا سنويًا</string>
+    <string name="_3_days_free_trial">7 أيام تجريبية مجانية</string>
+	<string name="most_popular">الأكثر شعبية</string>
+    <string name="renews_automatically_cancle_anytime">يتم التجديد تلقائيًا. يمكنك الإلغاء في أي وقت</string>
+    <string name="terms_of_use">شروط الاستخدام</string>
+	<string name="restore">يعيد</string>
+    <string name="iap_continue">يكمل</string>
+    <string name="no_purchases_found">لم يتم العثور على مشتريات</string>
+    <string name="you_have_not_made_any">لم تقم بأي</string>
+	<string name="subcriptions_yet">الاشتراكات حتى الآن.</string>
+    <string name="year">/سنة</string>
+    <string name="ai_enhancer">محسن الذكاء الاصطناعي</string>
+    <string name="choose_sticker">اختر الملصقات</string>
+    <string name="done">منتهي</string>
+    <string name="save_image">حفظ الصورة</string>
+    <string name="warning">تحذير !</string>
+    <string name="changes_will_lost_if_you_go_back">سيتم فقدان التغييرات، إذا عدت</string>
+    <string name="enhancer_card">محسن</string>
+    <string name="you_ve_hit_your_daily_limit">أُووبس! يبدو أنك وصلت</string>
+    <string name="your_limit">الحد اليومي من الاستخدام</string>
+    <string name="upgrade_topreme">الترقية إلى Premium للوصول غير المحدود</string>
+    <string name="go_photo_frames_pro">الذهاب إطارات الصور برو</string>
+    <string name="backgrounds">الخلفيات</string>
+	<string name="select_backgrounds">الخلفية المحددة</string>
+	<string name="Demo">عرض توضيحي</string>
+	<string name="Gallery_permission_denied">تم رفض إذن المعرض</string>
+	<string name="No_Internet_Connection">لا يوجد اتصال بالإنترنت</string>
+	<string name="deleted">تم الحذف</string>
+	<string name="Facebook_not_found">لم يتم العثور على فيسبوك</string>
+	<string name="WhatsApp_not_found">لم يتم العثور على واتساب</string>
+	<string name="Twitter">لم يتم العثور على تويتر</string>
+	<string name="Instagram">لم يتم العثور على إنستغرام</string>
+	<string name="Not_Supported">غير مدعوم</string>
+	<string name="Wallpaper_set_successfully">تم تعيين الخلفية بنجاح</string>
+	<string name="Failed_wallpaper">فشل في تعيين الخلفية</string>
+	<string name="Failed_image">فشل في حفظ الصورة</string>
+	<string name="No_imag">لا توجد صورة للحفظ</string>
+	<string name="Gallery_denied">تم رفض إذن المعرض</string>
+	<string name="Please_select">يرجى اختيار صورة</string>
+	<string name="Camera_permission">تم رفض إذن الكاميرا</string>
+	<string name="Permission_denied">تم رفض الإذن</string>
+	<string name="Please_select_image_first">يرجى اختيار صورة أولاً</string>
+	<string name="Please_upload">يرجى تحميل الصورة</string>
+	<string name="Upload_Another_Image">تحميل صورة أخرى</string>
+
+	<string name="take_a_picture">التقط صوره</string>
+	<string name="choose_from_gallery">اختر من المعرض</string>
+    <string name="congratulation">تهانينا</string>
+	<string name="your_pic_saved_sucessfully"> تم حفظ صورتك\nبنجاح </string>
+	<string name="set_as_wallpaper">جلس مثل\n ورق الجدران </string>
+    <string name="change">يتغير</string>
+    <string name="pro">طليعة</string>
+	<string name="crop">اقتصاص</string>
+    <string name="server_unavailable">أُووبس! هناك خطأ ما.</string>
+    <string name="face_swap">تبديل الوجه</string>
+    <string name="try_this">جرب هذا</string>
+	<string name="try_this_style">جرب هذا النمط</string>
+	<string name="add_your_photo">أضف صورتك</string>
+    <string name="your_image">صورتك</string>
+	<string name="style_you_picked">النمط الذي اخترته</string>
+	<string name="replace_image">استبدال الصورة</string>
+	<string name="generate_your_avatar">قم بإنشاء الصورة الرمزية الخاصة بك</string>
+	<string name="processing">يعالج</string>
+	<string name="your_artwork_being_generated">يتم إنشاء عملك الفني...</string>
+	<string name="result">نتيجة</string>
+	<string name="save_to_gallery">حفظ في المعرض</string>
+	<string name="saved_image">الصورة المحفوظة</string>
+	<string name="share_on_social_media">شارك على وسائل التواصل الاجتماعي</string>
+	<string name="image_will_not_save_ru_back">هل أنت متأكد من العودةn\؟ لن يتم حفظ الصورة</string>
+	<string name="no_face_found">لم يتم العثور على وجه</string>
+	<string name="please_select_image_with_one_face">الرجاء تحديد صورة ذات وجه واحد</string>
+	<string name="more_than_one_face">أكثر من وجه في الصورة</string>
+    <string name="no_internet_connection">لا يوجد اتصال بالإنترنت</string>
+    <string name="you_re_offline_n_internet_is_off_turn_on_your_internet_to_continue">أنت غير متصل بالإنترنت. الإنترنت متوقف - قم بتشغيل الإنترنت للمتابعة.</string>
+    <string name="open_settings">أفتح الإعدادات</string>
+    <string name="upload_photo_example">تحميل مثال الصورة</string>
+    <string name="the_best_photo_upload">أفضل فرصة لتحقيق أفضل النتائج هي n\عن طريق تحميل أفضل صورة</string>
+	<string name="good_photo_example">مثال جيد للصور</string>
+	<string name="bad_photo_example">مثال للصور السيئة</string>
+	<string name="watch_ad_for_enhance">شاهد الفيديو لتعزيز الصورة</string>
+	<string name="enhance_photo">تعزيز الصورة</string>
+    <string name="language">لغة</string>
+    <string name="upload_your_image">قم بتحميل صورتك</string>
+    <string name="with_enhance">مع تعزيز</string>
+	<string name="without_enhance">دون تعزيز</string>
+	<string name="tutSub1" >يضيف Face Swap AI لمسة غريبة إلى الجمال الهادئ للعالم الطبيعي.</string>
+	<string name="tutSub2" >قم بتأطير ذكرياتك بألوان الهواء الطلق الرائعة.</string>
+	<string name="tutSub3" >حيث تصبح صورك واحدة مع جمال العالم الطبيعي.</string>
+	<string name="photo_frame_saved">تم حفظ إطار الصورة</string>
+	<string name="running_face_detection">جارٍ تشغيل ميزة اكتشاف الوجه...</string>
+    <string name="download_hd">تحميل HD</string>
+	<string name="standard_download">التنزيل القياسي</string>
+	<string name="notification_1">قم بتحويل مظهرك، أعد كتابة قصتك. وجه جديد، إمكانيات جديدة!</string>
+	<string name="notification_2">امحو العادي، احتضن الاستثنائي – قم بتبديل الوجوه، وانشر الابتسامات!</string>
+	<string name="notification_3">افتح عالم الوجوه – حيث يحكي كل تبديل قصة جديدة.</string>
+	<string name="notification_4">حدث الواقع بلمسة بسيطة – وجه جديد، مغامرات لا نهاية لها!</string>
+	<string name="notification_5">إطارات مزدوجة، وجوه مزدوجة – قم بإعادة تعريف الواقع بكل لمسة!</string>
+	<string name="notification_6">وجهان، لحظة واحدة – ضعف الإطارات، ضعف الإثارة!</string>
+	<string name="notification_7">اندمج وظهر – حيث تمتزج الوجوه في تحفة فنية من التعبير!</string>
+	<string name="notification_8">في عالم الوجوه، كن سيد قصتك الخاصة بالتبديل</string>
+	<string name="notification_9">وجوه في انصهار، تعابير في انسجام – مرحبًا بك في ثورة الإطار الواحد!</string>
+	<string name="click_to_open">انقر للفتح</string>
+	<string name="go_premium">انتقل إلى النسخة المدفوعة</string>
+	<string name="faceIssue">الصورة غير معروفة</string>
+	<string name="faceIssue_two">يرجى تحديد الصورة بوجه مناسب</string>
+	<string name="unlicenced_copy_detected">تم الكشف عن نسخة غير مرخصة</string>
+	<string name="the_copy_of_the">النسخة من إطارات الصور الطبيعية غير مرخصة</string>
+	<string name="please_visit_playstore">يرجى زيارة متجر اللعب وتنزيل نسخة مرخصة</string>
+	<string name="go_play_store">انتقل إلى متجر اللعب</string>
+    <string name="trending_frames">الإطارات الرائجة</string>
+    <string name="daily_limit_reached">Daily Linit Reached</string>
+	<string name="daily_limit_reached_new">تجاوز الحد اليومي</string>
+	<string name="you_ve_hit_your_daily_limit_new">لقد وصلت إلى الحد اليومي الخاص بك</string>
+	<string name="erveryday_you_can_generate">يمكنك إنشاء صور يوميًا. قم بالترقية إلى النسخة الاحترافية للوصول غير المحدود.</string>
+	<string name="get_nature_photo_editor_pro">احصل على محرر الصور الطبيعية برو</string>
+	<string name="please_give_us_some_feedback">يرجى إعطائنا بعض التعليقات</string>
+	<string name="best_we_can_get">الأفضل ما يمكننا الحصول عليه</string>
+	<string name="no_thanks">لا، شكرًا</string>
+	<string name="get_pro">احصل على برو</string>
+    <string name="processing_notify">please wait we are processing you image and we will notify you</string>
+	<string name="processing_completed">اكتملت المعالجة</string>
+	<string name="are_you_sure_see_your_pic">هل ترغب في رؤية تمثيل لنفسك؟</string>
+	<string name="image_is_processing">جاري معالجة الصورة. يمكنك الانتظار أو اختيار الإشعار.</string>
+	<string name="wait">انتظر</string>
+	<string name="notify">إعلام</string>
+	<string name="instantly_swap_faces_for_endless_laugh">ابدأ في تبديل الوجوه للضحك \nبلا توقف! تطبيق FaceSwap، \nصديقك الممتع</string>
+	<string name="single_frame_frames_main">إطارات فردية</string>
+	<string name="elevate_your_photos_with_dual_frames">تحسين صورك مع \nالإطارات المزدوجة</string>
+	<string name="blend_your_photos_with_backgrounds">مزج صورك مع \nالخلفيات</string>
+	<string name="face_swap_new">تبديل الوجوه</string>
+	<string name="multiple">متعدد</string>
+	<string name="please_wait">يرجى الانتظار...</string>
+	<string name="transform_your_saved_images">حوّل صورك المحفوظة \nإلى معرض مكرّس للإلهام.</string>
+	<string name="my_creations_new">إبداعاتي</string>
+	<string name="multiple_faces">وجوه متعددة</string>
+	<string name="continue_new">متابعة</string>
+	<string name="select_image">اختر صورة</string>
+	<string name="do_you_want_really_exit">هل تريد حقا الخروج من تطبيقنا؟\n</string>
+	<string name="go_back">العودة</string>
+	<string name="ai_frames">إطارات الذكاء الاصطناعي</string>
+	<string name="dual_ai_frames">الإطارات المزدوجة للذكاء الصناعي</string>
+	<string name="transform_memories">قم بتحويل اللحظات مع \nالإطارات المزدوجة للذكاء الصناعي.</string>
+	<string name="thanks_for_using_our_app">شكرًا لاستخدام تطبيقنا</string>
+	<string name="selected_frame">الإطار المحدد</string>
+	<string name="select_category">حدد الفئة</string>
+	<string name="effortlessly_enhance">تحسين إطارات الصور الفردية بدقة مع أدوات التحرير الدقيقة بسهولة.</string>
+	<string name="effortlessly_two">تحرير اثنين من إطارات الصور بسهولة في وقت واحد للتحسينات المتزامنة.</string>
+	<string name="individual_moment">لحظات فردية</string>
+	<string name="dual_frames">إطارات مزدوجة</string>
+	<string name="try_premium">جرب بريميوم</string>
+	<string name="single">فردي</string>
+	<string name="doublessss">مزدوج</string>
+	<string name="are_you_sure_want_to_exit">هل أنت متأكد أنك تريد الخروج؟</string>
+    <string name="close">إغلاق</string>
+	<string name="confirm_delete">تأكيد الحذف...</string>
+	<string name="are_sure_delete_image">هل أنت متأكد أنك تريد حذف الصورة من الألبوم</string>
+	<string name="face_swap_n_amp_nsingle_frames"><![CDATA[تبديل الوجوه\n& \nإطارات فردية]]></string>
+	<string name="wellcome_to_gateway">مرحبًا بك في البوابة</string>
+	<string name="faceswap_ai_ads">يضيف Face Swap Ai لمسة خيالية إلى \nالجمال الهادئ للطبيعة</string>
+	<string name="unleash_your_imagination">أطلق العنان لخيالك</string>
+	<string name="frame_your_memories">"أطر ذكرياتك بألوان \nالعالم الطبيعي"</string>
+	<string name="tailor_your_ai">صمم تجربة الذكاء الاصطناعي الخاصة بك</string>
+	<string name="where_your_photos">حيث تصبح صورك جزءًا من \nجمال العالم الطبيعي</string>
+	<string name="Single_Face_Swap_Frames">تبديل وجه واحد &amp; \n إطارات</string>
+	<string name="Double_Face_Swap_Frames">تبديل وجهين &amp; \nإطارات</string>
+	<string name="Blend_Photo_Frames">دمج الصور\nإطارات</string>
+	<string name="Creations">إبداعات</string>
+	<string name="Pro">احترافي</string>
+	<string name="Choose_photo">اختر صورة</string>
+	<string name="Recently_Used">المستخدمة مؤخراً</string>
+	<string name="Camera_Roll">ألبوم الكاميرا</string>
+	<string name="Background">الخلفية</string>
+
+
+
+
+	<string-array name="lang_arr">
+		<item>English</item>
+		<item>Français</item>
+		<item>Español</item>
+		<item>Deutsch</item>
+		<item>Gaeilge</item>
+		<item>Brasil</item>
+		<item>हिंदी</item>
+		<item>తెలుగు</item>
+		<item>اردو</item>
+		<item>বাংলা</item>
+		<item>عربي</item>
+		<item>नेपाली</item>
+		<item>Melayu</item>
+		<item>italiana</item>
+		<item>मराठी</item>
+		<item>தமிழ்</item>
+		<item>ગુજરાતી</item>
+		<item>ಕನ್ನಡ</item>
+		<item>മലയാളം</item>
+		<item>ଓଡିଆ</item>
+	</string-array>
+</resources>
